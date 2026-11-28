@@ -1,0 +1,20 @@
+{
+  "title": "Solicitudes de inmigración | Fillvisa",
+  "description": "Encuentre una solicitud de inmigración para su situación y explore los formularios correspondientes.",
+  "heading": "Solicitudes de inmigración",
+  "intro": "Encuentre una solicitud para su situación y explore los formularios correspondientes.",
+  "search": "Buscar solicitudes",
+  "placeholder": "Título, palabra clave o formulario...",
+  "known_form": "¿Ya conoce el número de su formulario?",
+  "browse": "Explorar todos los formularios",
+  "note": "Los formularios enumerados reflejan nuestro catálogo actual, no una lista completa de presentación. Los formularios y requisitos adicionales dependen de su situación y de la etapa de la solicitud.",
+  "forms": "Formularios:",
+  "view": "Ver solicitud",
+  "soon": "Próximamente",
+  "empty": "No se encontraron solicitudes. Pruebe otra palabra clave o número de formulario.",
+  "singular": "solicitud",
+  "plural": "solicitudes",
+  "found": "encontradas",
+  "count": "{count} solicitudes",
+  "count_one": "1 solicitud"
+}

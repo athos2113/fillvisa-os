@@ -1,0 +1,82 @@
+{
+  "ar-11": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "usa-ds160": {
+    "output": "bookmarklet",
+    "storage": "ds160_save"
+  },
+  "g-1145": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "g-1450": {
+    "output": "pdf",
+    "storage": "payment_save"
+  },
+  "g-1650": {
+    "output": "pdf",
+    "storage": "payment_save"
+  },
+  "g-28": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-129": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-129f": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-130": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-130a": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-140": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-485": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-539": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-751": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-765": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-864": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-90": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-907": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "i-912": {
+    "output": "pdf",
+    "storage": "local_save"
+  },
+  "n-400": {
+    "output": "pdf",
+    "storage": "local_save"
+  }
+}

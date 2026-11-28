@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+
+
+<title>{{ formCopy['meta.title.processing-info'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+
+<meta content="{{ formCopy['meta.title.processing-info'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+
+
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.processing-info'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+
+
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-90/processing-info.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-90/processing-info.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+
+{% include "header.njk" %}
+<main>
+
+<div class="container-fluid">
+<div class="row">
+
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-about-you.html" id="nav-personal-1">{{ formCopy['nav-personal-1'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="application-type.html" id="nav-personal-2">{{ formCopy['nav-personal-2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="processing-info.html" id="nav-personal-2">{{ formCopy['copy.unique_2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="disabilities.html" id="nav-personal-2">{{ formCopy['copy.unique_3'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="applicant-info.html" id="nav-personal-2">{{ formCopy['copy.unique_4'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="interpreter-info.html" id="nav-personal-2">{{ formCopy['copy.unique_5'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="preparer-info.html" id="nav-personal-2">{{ formCopy['copy.unique_6'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.text_7'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.text_8'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+
+<section class="">
+<nav aria-label="{{ formCopy['copy.text_9'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_10'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_338'] }}</li>
+</ol>
+</nav>
+</section>
+
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.shared_578'] }}">
+<option data-page="1" value="info-about-you.html">{{ formCopy['nav-personal-1'] }}</option>
+<option data-page="2" value="application-type.html">{{ formCopy['nav-personal-2'] }}</option>
+<option data-page="3" selected="" value="processing-info.html">{{ formCopy['copy.unique_2'] }}</option>
+<option data-page="4" value="disabilities.html">{{ formCopy['copy.text_13'] }}</option>
+<option data-page="5" value="applicant-info.html">{{ formCopy['copy.text_14'] }}</option>
+<option data-page="6" value="interpreter-info.html">{{ formCopy['copy.text_15'] }}</option>
+<option data-page="7" value="preparer-info.html">{{ formCopy['copy.text_16'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.text_7'] }}">
+<option value="download.html">{{ formCopy['copy.text_8'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.text_109'] }}</h2>
+
+<div class="form-section">
+<div class="mb-3">
+<label class="form-label" for="visa_location">{{ formCopy['visa_location'] }}</label>
+<div class="input-group">
+<input class="form-control" id="visa_location" name="visa_location" type="text"/>
+</div>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_340'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label" for="uscis_office">{{ formCopy['uscis_office'] }}</label>
+<div class="input-group">
+<input class="form-control" id="uscis_office" name="uscis_office" type="text"/>
+</div>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_342'] }}</div>
+</div>
+
+<div class="my-5">
+<label class="form-label" for="">{{ formCopy['copy.text_343'] }}<br/>{{ formCopy['copy.text_344'] }}</label>
+<div class="form-check my-3 px-4">
+<input class="form-check-input" id="entry_immigrant" name="entry_type" type="radio" value="immigrant"/>
+<label class="form-check-label" for="entry_immigrant">{{ formCopy['entry_immigrant'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="entry_adjustment" name="entry_type" type="radio" value="adjustment"/>
+<label class="form-check-label" for="entry_adjustment">{{ formCopy['entry_adjustment'] }}</label>
+</div>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_347'] }}</div>
+</div>
+
+<div class="d-none mb-5" id="section_3">
+<div class="mb-3">
+<label class="form-label fw-bold" for="destination_us">{{ formCopy['destination_us'] }}</label>
+<input class="form-control" id="destination_us" name="destination_us" type="text"/>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_349'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label fw-bold" for="poe_city">{{ formCopy['poe_city'] }}<br/><small class="text-muted">{{ formCopy['reason_2h1_a_city'] }}</small>
+</label>
+<input class="form-control" id="poe_city" name="poe_city" type="text"/>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_351'] }}</div>
+</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label d-block mb-2 fw-bold">{{ formCopy['copy.text_352'] }}</label>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="removal_yes" name="removal_status" type="radio" value="yes"/>
+<label class="form-check-label" for="removal_yes">{{ formCopy['accommodation_yes'] }}</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="removal_no" name="removal_status" type="radio" value="no"/>
+<label class="form-check-label" for="removal_no">{{ formCopy['accommodation_no'] }}</label>
+</div>
+
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_88'] }}</div>
+
+<div class="d-none mt-3" id="removal_explain">
+<label class="form-label fw-bold" for="removal_explain_text">{{ formCopy['removal_explain_text'] }}</label>
+<textarea class="form-control" id="removal_explain_text" name="removal_explain_text" rows="3"></textarea>
+
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_354'] }}</div>
+</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label d-block mb-2 fw-bold">{{ formCopy['copy.text_355'] }}</label>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="abandon_yes" name="abandon" type="radio" value="yes"/>
+<label class="form-check-label" for="abandon_yes">{{ formCopy['accommodation_yes'] }}</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="abandon_no" name="abandon" type="radio" value="no"/>
+<label class="form-check-label" for="abandon_no">{{ formCopy['accommodation_no'] }}</label>
+</div>
+
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_88'] }}</div>
+
+<div class="d-none mt-3" id="abandon_explain">
+<label class="form-label fw-bold" for="abandon_explain_text">{{ formCopy['removal_explain_text'] }}</label>
+<textarea class="form-control" id="abandon_explain_text" name="abandon_explain_text" rows="3"></textarea>
+
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_356'] }}</div>
+</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label fw-bold d-block mb-2">{{ formCopy['copy.text_357'] }}<small>{{ formCopy['copy.text_358'] }}<strong>{{ formCopy['copy.text_359'] }}</strong>{{ formCopy['copy.text_360'] }}</small>
+</label>
+<div class="form-check mb-3">
+<input class="form-check-input" id="ethnicity_hispanic" name="ethnicity" type="radio" value="hispanic"/>
+<label class="form-check-label" for="ethnicity_hispanic">{{ formCopy['ethnicity_hispanic'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="ethnicity_not_hispanic" name="ethnicity" type="radio" value="not_hispanic"/>
+<label class="form-check-label" for="ethnicity_not_hispanic">{{ formCopy['ethnicity_not_hispanic'] }}</label>
+</div>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_363'] }}</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label fw-bold d-block mb-2">{{ formCopy['copy.text_364'] }}<small>{{ formCopy['copy.text_358'] }}<strong>{{ formCopy['copy.text_365'] }}</strong>{{ formCopy['copy.text_366'] }}</small>
+</label>
+<div class="form-check mb-3">
+<input class="form-check-input" id="race_white" name="race" type="checkbox" value="white"/>
+<label class="form-check-label" for="race_white">{{ formCopy['race_white'] }}</label>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="race_asian" name="race" type="checkbox" value="asian"/>
+<label class="form-check-label" for="race_asian">{{ formCopy['race_asian'] }}</label>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="race_black" name="race" type="checkbox" value="black"/>
+<label class="form-check-label" for="race_black">{{ formCopy['race_black'] }}</label>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="race_native" name="race" type="checkbox" value="native"/>
+<label class="form-check-label" for="race_native">{{ formCopy['race_native'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="race_pacific" name="race" type="checkbox" value="pacific"/>
+<label class="form-check-label" for="race_pacific">{{ formCopy['race_pacific'] }}</label>
+</div>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_372'] }}</div>
+</div>
+
+<div class="mb-4" id="height_group">
+<label class="form-label fw-bold d-block mb-2">{{ formCopy['copy.text_373'] }}</label>
+<div class="d-flex align-items-center flex-wrap gap-4">
+
+<div class="mb-3" style="width: 120px;">
+<label class="form-label" for="height_feet">{{ formCopy['height_feet'] }}</label>
+<select class="form-select" id="height_feet" name="height_feet">
+<option value="">--</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+</select>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_375'] }}</div>
+</div>
+
+<div class="mb-3" style="width: 120px;">
+<label class="form-label" for="height_inches">{{ formCopy['height_inches'] }}</label>
+<select class="form-select" id="height_inches" name="height_inches">
+<option value="">--</option>
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+</select>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_377'] }}</div>
+</div>
+</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label fw-bold d-block mb-2">{{ formCopy['copy.text_378'] }}</label>
+<div class="d-flex align-items-center flex-wrap gap-3">
+<label class="me-2" for="weight">{{ formCopy['weight'] }}</label>
+<input class="form-control" id="weight" max="999" min="1" name="weight" placeholder="" style="width: 100px;" type="number"/>
+</div>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_380'] }}</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label fw-bold d-block mb-2" for="eye_color">{{ formCopy['eye_color'] }}<small>{{ formCopy['copy.text_358'] }}<strong>{{ formCopy['copy.text_359'] }}</strong>{{ formCopy['copy.text_382'] }}</small>
+</label>
+<select class="form-select" id="eye_color" name="eye_color">
+<option value="">{{ formCopy['copy.text_383'] }}</option>
+<option value="Black">{{ formCopy['copy.text_384'] }}</option>
+<option value="Blue">{{ formCopy['copy.text_385'] }}</option>
+<option value="Brown">{{ formCopy['copy.text_386'] }}</option>
+<option value="Gray">{{ formCopy['copy.text_387'] }}</option>
+<option value="Green">{{ formCopy['copy.text_388'] }}</option>
+<option value="Hazel">{{ formCopy['copy.text_389'] }}</option>
+<option value="Maroon">{{ formCopy['copy.text_390'] }}</option>
+<option value="Pink">{{ formCopy['copy.text_391'] }}</option>
+<option value="Unknown/Other">{{ formCopy['copy.text_392'] }}</option>
+</select>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_393'] }}</div>
+</div>
+
+<div class="mb-4">
+<label class="form-label fw-bold d-block mb-2" for="hair_color">{{ formCopy['hair_color'] }}<small>{{ formCopy['copy.text_358'] }}<strong>{{ formCopy['copy.text_359'] }}</strong>{{ formCopy['copy.text_382'] }}</small>
+</label>
+<select class="form-select" id="hair_color" name="hair_color">
+<option value="">{{ formCopy['copy.text_395'] }}</option>
+<option value="Bald (No hair)">{{ formCopy['copy.text_396'] }}</option>
+<option value="Black">{{ formCopy['copy.text_384'] }}</option>
+<option value="Blond">{{ formCopy['copy.text_397'] }}</option>
+<option value="Brown">{{ formCopy['copy.text_386'] }}</option>
+<option value="Gray">{{ formCopy['copy.text_387'] }}</option>
+<option value="Red">{{ formCopy['copy.text_398'] }}</option>
+<option value="Sandy">{{ formCopy['copy.text_399'] }}</option>
+<option value="White">{{ formCopy['race_white'] }}</option>
+<option value="Unknown/Other">{{ formCopy['copy.text_392'] }}</option>
+</select>
+<div class="valid-feedback">{{ formCopy['copy.text_25'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.text_400'] }}</div>
+</div>
+</div>
+
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center">
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()">{{ formCopy['copy.text_43'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="disabilities.html">{{ formCopy['copy.text_401'] }}</a>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">{{ formCopy['copy.shared_446'] }}</span>
+      ❗
+   </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+
+<script src="{{ rootPath }}form/i-90/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+
+<script src="{{ rootPath }}form/i-90/maps/processing-info-field-map.js"></script>
+
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+
+<script>
+      // Part 1:  I entered the United States with an immigrant visa
+      const radios = document.querySelectorAll('input[name="entry_type"]');
+      const section3 = document.getElementById('section_3');
+
+      radios.forEach(radio => {
+         radio.addEventListener('change', () => {
+            section3.classList.toggle('d-none', radio.value !== 'immigrant');
+         });
+      });
+
+
+      // Toggle Item 4 textarea
+      document.querySelectorAll('input[name="removal_status"]').forEach(radio => {
+         radio.addEventListener('change', () => {
+            document.getElementById('removal_explain')
+               .classList.toggle('d-none', radio.value !== 'yes');
+         });
+      });
+
+      // Toggle Item 5 textarea
+      document.querySelectorAll('input[name="abandon"]').forEach(radio => {
+         radio.addEventListener('change', () => {
+            document.getElementById('abandon_explain')
+               .classList.toggle('d-none', radio.value !== 'yes');
+         });
+      });
+   </script>
+
+<script>
+      document.addEventListener("DOMContentLoaded", function () {
+         const currentPage = window.location.pathname.split("/").pop(); // e.g. "family.html"
+
+         document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+               // Clear any previous "active"
+               document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+
+               // Set current page active
+               link.classList.add("active");
+
+               // Optional: Scroll to make it visible
+               link.scrollIntoView({
+                  behavior: "smooth",
+                  block: "center"
+               });
+            }
+         });
+      });
+   </script>
+<script>
+      // === 1. Setup Autosave Toast ===
+      const autosaveToast = document.createElement("div");
+      autosaveToast.id = "autosave-toast";
+      autosaveToast.style.cssText =
+         "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+      autosaveToast.innerText = "✅ Autosaved";
+      document.body.appendChild(autosaveToast);
+
+      function showAutosaveToast() {
+         autosaveToast.style.display = "block";
+         setTimeout(() => {
+            autosaveToast.style.display = "none";
+         }, 1500);
+      }
+
+      // === 2. Form Data Handling ===
+      function getFormData() {
+         return {
+            visa_location: document.getElementById("visa_location").value,
+            uscis_office: document.getElementById("uscis_office").value,
+            entry_immigrant: document.getElementById("entry_immigrant").checked,
+            entry_adjustment: document.getElementById("entry_adjustment").checked,
+            destination_us: document.getElementById("destination_us").value,
+            poe_city: document.getElementById("poe_city").value,
+            removal_yes: document.getElementById("removal_yes").checked,
+            removal_no: document.getElementById("removal_no").checked,
+            removal_explain_text: document.getElementById("removal_explain_text").value,
+
+            abandon_yes: document.getElementById("abandon_yes").checked,
+            abandon_no: document.getElementById("abandon_no").checked,
+            abandon_explain_text: document.getElementById("abandon_explain_text").value,
+
+            //  ethnicity_hispanic: document.getElementById("ethnicity_hispanic").value,
+            //  ethnicity_not_hispanic: document.getElementById("ethnicity_not_hispanic").value,
+
+            ethnicity: document.querySelector('input[name="ethnicity"]:checked') ?.value,
+
+            race: Array.from(document.querySelectorAll('input[name="race"]:checked'))
+               .map(cb => cb.value),
+
+            height_feet: document.getElementById("height_feet").value,
+            height_inches: document.getElementById("height_inches").value,
+            weight: document.getElementById("weight").value,
+            eye_color: document.getElementById("eye_color").value,
+            hair_color: document.getElementById("hair_color").value,
+
+
+
+
+
+
+         };
+      }
+
+      let lastSavedData = {};
+      let isRestoring = false; // NEW
+      let pageLoaded = false; // NEW
+
+      // === 3. Save to localStorage if data changed ===
+      function saveFormToLocalStorage() {
+         const currentData = getFormData();
+
+         const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+         if (!hasChanged) return;
+
+         localStorage.setItem("i90-3", JSON.stringify(currentData));
+         lastSavedData = currentData;
+         showAutosaveToast();
+      }
+
+      // === 4. Load saved data from localStorage ===
+      function loadFormFromLocalStorage() {
+         const saved = JSON.parse(localStorage.getItem("i90-3") || "null");
+         if (!saved) {
+            pageLoaded = true; // NEW
+            updateSidebarStatus(); // NEW
+            updateMobileNavStatus(); // NEW
+            return;
+         }
+
+         isRestoring = true; // NEW
+
+         document.getElementById("visa_location").value = saved.visa_location || "";
+         document.getElementById("uscis_office").value = saved.uscis_office || "";
+
+         document.getElementById("entry_immigrant").checked = saved.entry_immigrant;
+         document.getElementById("entry_adjustment").checked = saved.entry_adjustment;
+
+         if (saved.entry_immigrant) document.getElementById("section_3").classList.remove("d-none");
+
+         document.getElementById("destination_us").value = saved.destination_us || "";
+         document.getElementById("poe_city").value = saved.poe_city || "";
+
+         document.getElementById("removal_yes").checked = saved.removal_yes;
+         document.getElementById("removal_no").checked = saved.removal_no;
+         if (saved.removal_yes) document.getElementById("removal_explain").classList.remove("d-none");
+         document.getElementById("removal_explain_text").value = saved.removal_explain_text || "";
+
+
+         document.getElementById("abandon_yes").checked = saved.abandon_yes;
+         document.getElementById("abandon_no").checked = saved.abandon_no;
+         if (saved.abandon_yes) document.getElementById("abandon_explain").classList.remove("d-none");
+         document.getElementById("abandon_explain_text").value = saved.abandon_explain_text || "";
+
+
+         // document.getElementById("ethnicity_hispanic").checked = saved.ethnicity_hispanic;
+         // document.getElementById("ethnicity_not_hispanic").checked = saved.ethnicity_not_hispanic;
+
+         savedEthnicity = saved.ethnicity;
+         if (savedEthnicity) {
+            document.querySelector(`input[name="ethnicity"][value="${savedEthnicity}"]`).checked = true;
+         }
+
+         // === Restore Race checkboxes ===
+         if (Array.isArray(saved.race)) {
+            // First uncheck all
+            document.querySelectorAll('input[name="race"]').forEach(cb => {
+               cb.checked = false;
+            });
+
+            // Then check those stored in localStorage
+            saved.race.forEach(value => {
+               const checkbox = document.querySelector(`input[name="race"][value="${value}"]`);
+               if (checkbox) checkbox.checked = true;
+            });
+         }
+
+
+         document.getElementById("height_feet").value = saved.height_feet || "";
+         document.getElementById("height_inches").value = saved.height_inches || "";
+         document.getElementById("weight").value = saved.weight || "";
+         document.getElementById("eye_color").value = saved.eye_color || "";
+         document.getElementById("hair_color").value = saved.hair_color || "";
+
+
+
+
+         // Set in-memory tracker
+         lastSavedData = saved;
+
+         isRestoring = false; // NEW
+         pageLoaded = true; // NEW
+
+         updateSidebarStatus(); // NEW
+         updateMobileNavStatus(); // NEW
+
+
+      }
+
+
+
+      function validateFieldById(fieldId) {
+         const config = fields.find(f => f.id === fieldId);
+         if (!config) return "";
+
+         // ================================
+         //  RADIO GROUPS
+         // ================================
+         const radios = document.querySelectorAll(`input[type="radio"][name="${fieldId}"]`);
+         if (radios.length > 0) {
+            const isValid = config.validate();
+
+            // find correct wrapper (the .mb-3 that holds the radios)
+            const groupContainer = radios[0].closest(".mb-3, .form-section");
+            if (groupContainer) {
+               groupContainer.classList.toggle("is-invalid", !isValid);
+               groupContainer.classList.toggle("is-valid", isValid);
+
+               const validFeedback = groupContainer.querySelector(".valid-feedback");
+               const invalidFeedback = groupContainer.querySelector(".invalid-feedback");
+
+               if (isValid) {
+                  if (validFeedback) validFeedback.style.display = "block";
+                  if (invalidFeedback) invalidFeedback.style.display = "none";
+               } else {
+                  if (validFeedback) validFeedback.style.display = "none";
+                  if (invalidFeedback) invalidFeedback.style.display = "block";
+               }
+            }
+
+            // Do NOT apply per-radio classes, only group-level.
+            radios.forEach(r => {
+               r.classList.remove("is-valid", "is-invalid");
+            });
+
+            return isValid ? "" : config.message;
+         }
+
+
+         // ================================
+         //  CHECKBOX GROUPS (e.g., race)
+         // ================================
+         const checkboxes = document.querySelectorAll(`input[type="checkbox"][name="${fieldId}"]`);
+         if (checkboxes.length > 0) {
+            const isValid = config.validate();
+
+            const groupContainer = checkboxes[0].closest(".mb-3, .form-section, .mb-4");
+            if (groupContainer) {
+               groupContainer.classList.toggle("is-invalid", !isValid);
+               groupContainer.classList.toggle("is-valid", isValid);
+
+               const validFeedback = groupContainer.querySelector(".valid-feedback");
+               const invalidFeedback = groupContainer.querySelector(".invalid-feedback");
+
+               if (isValid) {
+                  if (validFeedback) validFeedback.style.display = "block";
+                  if (invalidFeedback) invalidFeedback.style.display = "none";
+               } else {
+                  if (validFeedback) validFeedback.style.display = "none";
+                  if (invalidFeedback) invalidFeedback.style.display = "block";
+               }
+            }
+
+            // Remove per-checkbox indicators
+            checkboxes.forEach(c => c.classList.remove("is-valid", "is-invalid"));
+
+            return isValid ? "" : config.message;
+         }
+
+
+         // ================================
+         //  TEXT, SELECT, TEXTAREA
+         // ================================
+         const el = document.getElementById(fieldId);
+         if (!el) return "";
+
+         // Skip disabled or conditional fields
+         if (el.disabled || (config.condition && !config.condition())) {
+            el.classList.remove("is-invalid", "is-valid");
+            return "";
+         }
+
+         const value = el.value.trim();
+         const isValid = config.validate(value);
+
+         el.classList.toggle("is-invalid", !isValid);
+         el.classList.toggle("is-valid", isValid);
+
+         const parent = el.closest(".mb-3, .form-check, .form-section, .mb-4");
+         if (parent) {
+            const validFeedback = parent.querySelector(".valid-feedback");
+            const invalidFeedback = parent.querySelector(".invalid-feedback");
+
+            if (isValid) {
+               if (validFeedback) validFeedback.style.display = "block";
+               if (invalidFeedback) invalidFeedback.style.display = "none";
+            } else {
+               if (validFeedback) validFeedback.style.display = "none";
+               if (invalidFeedback) invalidFeedback.style.display = "block";
+            }
+         }
+
+         return isValid ? "" : config.message;
+      }
+
+
+
+
+
+
+
+
+      // === 5. Debounced Input Listener ===
+      let debounceTimer;
+
+      document.querySelectorAll("input, select, textarea").forEach(el => {
+
+         // --- Live validation while typing ---
+         el.addEventListener("input", () => {
+            runLiveValidation(el);
+
+            localStorage.setItem("i90Valid-3", "false");
+
+            // Debounced autosave
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 500);
+         });
+
+         // --- Autosave + validation on change (radios, selects, textareas) ---
+         el.addEventListener("change", () => {
+            localStorage.setItem("i90Valid-3", "false");
+
+            runLiveValidation(el);
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 500);
+         });
+      });
+
+
+      // === Separate handling for radio groups ===
+      document.querySelectorAll("input[type='radio']").forEach(radio => {
+         radio.addEventListener("change", () => {
+
+            // Validate by group name (e.g. "status", "ethnicity", "entry_type")
+            validateFieldById(radio.name);
+
+            // Debounced autosave
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 500);
+         });
+      });
+
+
+
+
+      // === 6. Load on Page Ready ===
+      window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+
+      function runLiveValidation(el) {
+         validateFieldById(el.id);
+      }
+   </script>
+<script>
+      function submitForm() {
+         const errors = [];
+
+         // Validate all fields based on config
+         fields.forEach(f => {
+            const error = validateFieldById(f.id);
+            if (error) errors.push(error);
+         });
+
+         // If any errors, block submission
+         if (errors.length > 0) {
+            i90Alert("Please fix the following issues:\n\n" + errors.join("\n"));
+            return;
+         }
+
+         // === Form is correct ===
+         localStorage.setItem("i90Valid-3", "true");
+         i90Alert("✅ Form validated successfully.");
+         updateSidebarStatus()
+         updateMobileNavStatus();
+      }
+   </script>
+<script>
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`i90Valid-${page}`) === "true";
+
+            // Remove existing ✅
+            el.textContent = (el.dataset.navigationLabel ||= el.textContent).replace(" ✅", "");
+
+            if (isValid) {
+               el.textContent += " ✅";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+   </script>
+<script>
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            // Remove existing ✅
+            option.textContent = (option.dataset.navigationLabel ||= option.textContent).replace(" ✅", "");
+
+            const isValid = localStorage.getItem(`i90Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " ✅";
+            }
+         });
+      }
+   </script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-90/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+ const link = event.target.closest('a[href]');
+ if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

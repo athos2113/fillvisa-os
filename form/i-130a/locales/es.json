@@ -398,5 +398,13 @@
   "completion.2": "Explore SimpleCitizen y compruebe si sus servicios se ajustan a sus necesidades de trámites de inmigración.",
   "completion.3": "Explorar SimpleCitizen",
   "completion.4": "Utilice el código FILLVISA para obtener un 10 % de descuento.",
-  "completion.5": "Fillvisa sigue siendo gratuito."
+  "completion.5": "Fillvisa sigue siendo gratuito.",
+  "meta.title.info-about-you": "Información personal | I-130A | Fillvisa",
+  "meta.title.employment": "Empleo | I-130A | Fillvisa",
+  "meta.title.employment-abroad": "Empleo fuera de Estados Unidos | I-130A | Fillvisa",
+  "meta.title.beneficiary-info": "Declaración del cónyuge beneficiario | I-130A | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-130A | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-130A | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-130A | Fillvisa",
+  "meta.description": "Complete el formulario I-130A en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

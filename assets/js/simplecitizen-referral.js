@@ -7,7 +7,8 @@
     title: "Want a guided review before filing?",
     body: "Fillvisa stays free for DIY form prep. If you want guided filing support, SimpleCitizen packages include attorney review through their platform.",
     note: "Use code FILLVISA for 10% off.",
-    cta: "Explore SimpleCitizen"
+    cta: "Explore SimpleCitizen",
+    freeNote: "Fillvisa remains free to use."
   };
 
   function escapeHtml(value) {
@@ -348,7 +349,7 @@
                         </li>
                         <li class="list-inline-item">
                           <i class="bi bi-check-circle-fill"></i>
-                          <span class="ms-1">Fillvisa remains free to use.</span>
+                          <span class="ms-1">${escapeHtml(copy.freeNote)}</span>
                         </li>
                       </ul>
                     </div>

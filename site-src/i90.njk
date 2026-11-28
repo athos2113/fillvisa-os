@@ -1,0 +1,16 @@
+---
+pagination:
+  data: i90Locales
+  size: 1
+  alias: version
+permalink: "{{ version.output }}"
+---
+{% set locale = version.locale %}
+{% set copy = version.copy %}
+{% set landing = version.landing %}
+{% set rootPath = version.rootPath %}
+{% set homePath = version.homePath %}
+{% set catalogPath = version.catalogPath %}
+{% set englishPath = rootPath + 'form/i-90/' %}
+{% set spanishPath = rootPath + 'es/form/i-90/' %}
+{% include "i90.njk" %}

@@ -597,5 +597,12 @@
   "copy.runtime_595": "Optional guided support",
   "copy.runtime_596": "Explore SimpleCitizen",
   "copy.runtime_597": "Use code FILLVISA for 10% off.",
-  "copy.runtime_598": "Fillvisa remains free to use."
+  "copy.runtime_598": "Fillvisa remains free to use.",
+  "meta.title.reason": "Form I-765 – Page 1: Reason for Applying | Fillvisa",
+  "meta.title.info-about-you": "Form I-765 – Page 2: Information About You | Fillvisa",
+  "meta.title.applicant-info": "Form I-765 – Page 3: Applicant Information | Fillvisa",
+  "meta.title.interpreter-info": "Form I-765 – Page 4: Interpreter’s Information | Fillvisa",
+  "meta.title.preparer-info": "Form I-765 – Page 5: Preparer’s Information | Fillvisa",
+  "meta.title.download": "Download Your Form I-765 PDF | Fillvisa",
+  "meta.description": "Complete Form I-765 in your browser, then review and download the USCIS PDF."
 }

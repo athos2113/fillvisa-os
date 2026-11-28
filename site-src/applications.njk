@@ -1,0 +1,16 @@
+---
+permalink: false
+pagination:
+  data: applicationLocales
+  size: 1
+  alias: version
+---
+{% set locale = version.locale %}
+{% set copy = version.copy %}
+{% set applicationCopy = version.applicationCopy %}
+{% set rootPath = version.rootPath %}
+{% set homePath = version.homePath %}
+{% set catalogPath = homePath + 'form/' %}
+{% set englishPath = rootPath + 'applications/' %}
+{% set spanishPath = rootPath + 'es/applications/' %}
+{% include "applications.njk" %}

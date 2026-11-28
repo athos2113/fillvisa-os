@@ -7,6 +7,28 @@
 
 (function () {
 
+  const locale = /(?:^|\/)es(?:\/|$)/i.test(location.pathname)
+    || /^es(?:-|$)/i.test(document.documentElement.lang || '') ? 'es' : 'en';
+  const spanish = {
+    "Dismiss": "Cerrar",
+    "Generating…": "Generando…",
+    "Generate PDF": "Generar PDF",
+    "Try Again": "Volver a intentar",
+    "Details:": "Detalles:",
+    "An unknown error occurred.": "Se produjo un error desconocido.",
+    "PDF generation failed": "No se pudo generar el PDF",
+    "Something went wrong while building your PDF.": "Se produjo un problema al generar tu PDF.",
+    "PDF ready!": "¡PDF listo!",
+    "Your filled form is downloading now. Check your downloads folder.": "Tu formulario completado se está descargando. Revisa tu carpeta de descargas.",
+    "If this project helped you": "Si este proyecto te ayudó",
+    "Your PDF is ready. Fillvisa is a one-person project, and a coffee helps me keep making these forms a little less painful.": "Tu PDF está listo. Fillvisa es un proyecto de una sola persona, y un café me ayuda a seguir haciendo que estos formularios sean un poco más fáciles.",
+    "Want help reviewing before you file?": "¿Quieres ayuda para revisar antes de presentar?",
+    "Your Fillvisa PDF is ready. If you want guided filing support, SimpleCitizen packages include attorney review through their platform.": "Tu PDF de Fillvisa está listo. Si quieres asistencia guiada para la presentación, los paquetes de SimpleCitizen incluyen revisión por un abogado a través de su plataforma.",
+    "Please use the <strong>chat widget</strong> to report this — copy the error detail above and paste it to our support team.": "Usa el <strong>chat</strong> para informar de este problema: copia los detalles del error que aparecen arriba y envíalos a nuestro equipo de asistencia."
+};
+  const t = text => locale === 'es' ? (spanish[text] || text) : text;
+
+
   // ── Inject toast container once ──────────────────────────────────────────
   function getOrCreateContainer() {
     let container = document.getElementById("fv-toast-container");
@@ -62,7 +84,7 @@
         <button onclick="this.closest('.fv-toast').remove()" style="
           background:none; border:none; cursor:pointer;
           font-size:1rem; color:#888; line-height:1; padding:0;
-        " aria-label="Dismiss">✕</button>
+        " aria-label="${t("Dismiss")}">✕</button>
       </div>
       <div style="font-size:0.82rem; color:#333; line-height:1.45; word-break:break-word;">
         ${message}
@@ -101,7 +123,7 @@
     btn._originalText = btn.innerHTML;
     btn.innerHTML = `
       <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
-      Generating…
+      ${t("Generating…")}
     `;
   }
 
@@ -109,7 +131,7 @@
     const btn = document.getElementById("generatePdfBtn");
     if (!btn) return;
     btn.disabled = false;
-    btn.innerHTML = forceLabel || btn._originalText || "Generate PDF";
+    btn.innerHTML = forceLabel || btn._originalText || t("Generate PDF");
   }
 
 
@@ -122,21 +144,20 @@
   window.catchError = function (err) {
     console.error("❌ fillForm error:", err);
 
-    setButtonReady("Try Again");
+    setButtonReady(t("Try Again"));
 
     // Friendly message + raw detail for support
     const userMessage = err?.message
-      ? `<strong>Details:</strong> <code style="font-size:0.78rem;">${escapeHtml(err.message)}</code>`
-      : "An unknown error occurred.";
+      ? `<strong>${t("Details:")}</strong> <code style="font-size:0.78rem;">${escapeHtml(err.message)}</code>`
+      : t("An unknown error occurred.");
 
     showToast({
       type: "error",
-      title: "PDF generation failed",
+      title: t("PDF generation failed"),
       message: `
-        Something went wrong while building your PDF.<br><br>
+        ${t("Something went wrong while building your PDF.")}<br><br>
         ${userMessage}<br><br>
-        Please use the <strong>chat widget</strong> to report this —
-        copy the error detail above and paste it to our support team.
+        ${t("Please use the <strong>chat widget</strong> to report this — copy the error detail above and paste it to our support team.")}
       `,
       autoDismiss: false,
     });
@@ -151,16 +172,17 @@
 
     showToast({
       type: "success",
-      title: "PDF ready!",
-      message: "Your filled form is downloading now. Check your downloads folder.",
+      title: t("PDF ready!"),
+      message: t("Your filled form is downloading now. Check your downloads folder."),
       autoDismiss: true,
       dismissAfter: 4000,
     });
 
     window.FillvisaDonate?.show("pdf-download-success", {
-      title: "If this project helped you",
-      body: "Your PDF is ready. Fillvisa is a one-person project, and a coffee helps me keep making these forms a little less painful."
+      title: t("If this project helped you"),
+      body: t("Your PDF is ready. Fillvisa is a one-person project, and a coffee helps me keep making these forms a little less painful.")
     });
+
   };
 
 

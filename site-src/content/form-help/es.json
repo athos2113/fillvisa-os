@@ -1,0 +1,19 @@
+{
+  "heading": "Cómo funciona esta herramienta",
+  "output_question": "¿Qué produce esta herramienta?",
+  "pdf_output": "Complete {form} en su navegador y luego genere y descargue un PDF completado para revisarlo.",
+  "bookmarklet_output": "Prepare sus respuestas del DS-160 y luego cree un marcador para ayudar a completar el sitio web oficial del DS-160. Esta herramienta no genera un PDF de solicitud de USCIS.",
+  "save_question": "¿Dónde se guardan mis respuestas?",
+  "local_save": "Las respuestas guardadas se almacenan en este navegador y en este dispositivo. Vuelva usando el mismo navegador para continuar. Borrar el almacenamiento del sitio elimina el progreso guardado; no se sincroniza con otro dispositivo.",
+  "payment_save": "Las respuestas guardadas, incluidos los datos de pago que ingresa, se almacenan en este navegador y en este dispositivo. Borrar el almacenamiento del sitio elimina el progreso guardado; no se sincroniza con otro dispositivo.",
+  "ds160_save": "Las respuestas guardadas se almacenan en este navegador y en este dispositivo. La mayoría de las secciones se guardan automáticamente; la sección de Seguridad se guarda cuando envía esa sección. Borrar el almacenamiento del sitio elimina el progreso guardado; no se sincroniza con otro dispositivo.",
+  "language_question": "¿Qué cambia cuando selecciono español?",
+  "pdf_language": "La interfaz del cuestionario cambia a español. El PDF oficial permanece en inglés y la herramienta no traduce las respuestas que escribe.",
+  "bookmarklet_language": "La interfaz de preparación cambia a español. Sus respuestas guardadas no se traducen; el marcador utiliza los valores que ingresó en el sitio web oficial del DS-160.",
+  "submit_question": "¿Fillvisa presenta mi solicitud?",
+  "pdf_submit": "No. Generar o descargar un PDF no lo presenta ante USCIS. Revise sus respuestas, siga las instrucciones de firma del formulario y preséntelo usted mismo siguiendo las instrucciones oficiales aplicables.",
+  "bookmarklet_submit": "No. Usted abre el sitio web oficial del DS-160, completa las preguntas de seguridad y el CAPTCHA y usa el marcador para ayudar a llenar los campos compatibles. Revise y complete la solicitud oficial antes de enviarla usted mismo.",
+  "edition_question": "¿Qué edición del formulario utiliza esta herramienta?",
+  "edition_answer": "El registro de formularios indica la edición {edition} para esta herramienta. Consulte las instrucciones oficiales sobre las ediciones aceptadas antes de presentar.",
+  "privacy_link": "Leer la política de privacidad"
+}

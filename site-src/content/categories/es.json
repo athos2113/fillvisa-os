@@ -1,0 +1,56 @@
+{
+  "adoption": {
+    "title": "Formularios de inmigración por adopción | Fillvisa",
+    "heading": "Formularios de inmigración por adopción",
+    "description": "Explore los formularios de USCIS relacionados con la adopción y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "citizenship-naturalization": {
+    "title": "Formularios de ciudadanía y naturalización | Fillvisa",
+    "heading": "Formularios de ciudadanía y naturalización",
+    "description": "Explore los formularios de ciudadanía y naturalización y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "employment": {
+    "title": "Formularios de inmigración por empleo | Fillvisa",
+    "heading": "Formularios de inmigración por empleo",
+    "description": "Explore los formularios de inmigración basada en el empleo y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "family": {
+    "title": "Formularios de inmigración familiar | Fillvisa",
+    "heading": "Formularios de inmigración familiar",
+    "description": "Explore los formularios de inmigración familiar y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "green-card": {
+    "title": "Formularios de tarjeta de residencia | Fillvisa",
+    "heading": "Formularios de tarjeta de residencia",
+    "description": "Explore los formularios relacionados con la tarjeta de residencia y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "humanitarian": {
+    "title": "Formularios de inmigración humanitaria | Fillvisa",
+    "heading": "Formularios de inmigración humanitaria",
+    "description": "Explore los formularios de inmigración humanitaria y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "travel-visa": {
+    "title": "Formularios de viajes y visas de EE. UU. | Fillvisa",
+    "heading": "Formularios de viajes y visas de EE. UU.",
+    "description": "Explore los formularios de viajes y visas de Estados Unidos y las herramientas disponibles en Fillvisa.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "web-form": {
+    "title": "Formularios web | Fillvisa",
+    "heading": "Formularios web",
+    "description": "Explore las herramientas de formularios web de Fillvisa para preparar sus respuestas en el navegador.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  },
+  "pdf-form": {
+    "title": "Formularios PDF | Fillvisa",
+    "heading": "Formularios PDF",
+    "description": "Explore las herramientas de Fillvisa para completar formularios PDF oficiales desde el navegador.",
+    "intro": "Explore los formularios de esta categoría. A continuación se muestran las herramientas disponibles, las opciones de Fillvisa Plus y los próximos formularios."
+  }
+}

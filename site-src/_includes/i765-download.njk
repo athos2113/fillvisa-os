@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+<style>
+      .i765-preview-frame {
+         width: 100%;
+         height: min(78vh, 900px);
+         min-height: 520px;
+         border: 1px solid rgba(17, 24, 39, 0.14);
+         border-radius: 8px;
+         background: #f8f9fa;
+      }
+
+      .i765-workflow-step {
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         width: 2rem;
+         height: 2rem;
+         border-radius: 50%;
+         background: #8b3dff;
+         color: #fff;
+         font-weight: 700;
+         flex: 0 0 auto;
+      }
+
+      @media (max-width: 575.98px) {
+         .i765-preview-frame {
+            height: 70vh;
+            min-height: 420px;
+         }
+      }
+   </style>
+
+
+<title>{{ formCopy['meta.title.download'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.download'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.download'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-765/download.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-765/download.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="reason.html">{{ formCopy['nav-personal-1'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-about-you.html">{{ formCopy['nav-personal-2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="applicant-info.html">{{ formCopy['copy.text_12'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="interpreter-info.html">{{ formCopy['copy.text_13'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="preparer-info.html">{{ formCopy['copy.text_14'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.text_5'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link active" href="download.html">{{ formCopy['copy.text_6'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="{{ formCopy['copy.text_7'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_8'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_48'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.shared_518'] }}">
+<option data-page="1" value="reason.html">{{ formCopy['nav-personal-1'] }}</option>
+<option data-page="2" value="info-about-you.html">{{ formCopy['nav-personal-2'] }}</option>
+<option data-page="3" value="applicant-info.html">{{ formCopy['copy.text_12'] }}</option>
+<option data-page="4" value="interpreter-info.html">{{ formCopy['copy.text_13'] }}</option>
+<option data-page="5" value="preparer-info.html">{{ formCopy['copy.text_14'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.text_5'] }}">
+<option selected="" value="download.html">{{ formCopy['copy.text_6'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.text_48'] }}</h2>
+<p class="text-body-secondary">{{ formCopy['copy.text_49'] }}</p>
+<div class="form-section">
+<div class="text-center mt-3">
+<div id="generatePdfContainer"></div>
+</div>
+</div>
+<div class="d-none mt-5" id="pdfPreviewSection">
+<div class="row align-items-start g-4">
+<div class="col-lg-4">
+<div class="d-flex align-items-center gap-3 mb-3">
+<span class="i765-workflow-step">1</span>
+<div>
+<small class="text-uppercase text-body-secondary fw-semibold">{{ formCopy['copy.text_50'] }}</small>
+<h3 class="h4 mb-0">{{ formCopy['copy.text_51'] }}</h3>
+</div>
+</div>
+<p class="text-body-secondary mb-3">{{ formCopy['copy.text_52'] }}</p>
+<a aria-disabled="true" class="btn btn-secondary disabled" href="#" id="openPdfPreviewBtn" rel="noopener" target="_blank">
+<i class="bi bi-box-arrow-up-right me-2"></i>{{ formCopy['copy.text_53'] }}</a>
+</div>
+<div class="col-lg-8">
+<iframe class="i765-preview-frame" id="pdfPreviewFrame" title="{{ formCopy['copy.text_54'] }}"></iframe>
+</div>
+</div>
+</div>
+<div class="d-none" id="support">
+<section class="my-lg-8 my-5">
+<div class="container">
+<div class="row mb-lg-9 mb-5">
+<div class="col-xl-10 offset-xl-1 col-md-12">
+<div class="row d-none">
+<div class="col-lg-6 offset-lg-3 col-md-12">
+<div class="text-center mb-5">
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.text_55'] }}</small>
+<h2 class="mt-3">{{ formCopy['copy.text_56'] }}</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-xl-10 offset-xl-1 col-lg-12 col-12">
+<div class="text-center mb-xl-7 mb-5 d-none">
+<p class="lead text-center">{{ formCopy['copy.text_57'] }}</p>
+</div>
+<div class="container text-center">
+<div class="d-inline-flex align-items-center gap-3 mb-3 d-none">
+<span class="i765-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.text_58'] }}</small>
+</div>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3 d-none">
+<a class="btn btn-lg btn-primary" href="https://dodo.pe/z466okphgg" rel="noopener" target="_blank">
+<i class="bi bi-cup-hot me-2"></i>{{ formCopy['copy.text_59'] }}</a>
+<a class="btn btn-lg btn-outline-primary" href="https://www.trustpilot.com/evaluate/fillvisa.com" rel="noopener" target="_blank">
+<i class="bi bi-star me-2"></i>{{ formCopy['copy.text_60'] }}</a>
+</div>
+<div class="text-center border-top pt-5">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="i765-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.text_6'] }}</small>
+</div>
+<div>
+<p class="small text-body-secondary mb-3" data-form-edition="i-765" hidden="">{{ formCopy['copy.text_61'] }}<time></time></p>
+<button class="btn btn-lg btn-success" disabled="" id="downloadPdfBtn" type="button">
+<i class="bi bi-download me-2"></i>{{ formCopy['copy.text_48'] }}</button>
+</div>
+<p class="small text-body-secondary mt-3 mb-0">{{ formCopy['copy.text_62'] }}</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">{{ formCopy['copy.shared_391'] }}</span>
+      !
+   </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}assets/js/donate-flow.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: "i-765",
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: "i765_complete",
+            preview_download: "i765_preview",
+            pdf_download_success: "i765_download_success"
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="{{ homePath }}privacy.html"></script>
+<script>
+      document.addEventListener("DOMContentLoaded", function () {
+         const currentPage = window.location.pathname.split("/").pop();
+
+         document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+               document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+               link.classList.add("active");
+               link.scrollIntoView({
+                  behavior: "smooth",
+                  block: "center"
+               });
+            }
+         });
+      });
+   </script>
+<script>
+      const I765_FILLED_PDF_FILENAME = "filled-i765-editable.pdf";
+      let i765PreviewPdfBytes = null;
+      let i765PreviewPdfUrl = "";
+
+      const i765DownloadValidationMap = {
+         "i765Valid-1": {
+            label: "Part 1: Reason for Applying",
+            href: "reason.html"
+         },
+         "i765Valid-2": {
+            label: "Part 2: Info About You",
+            href: "info-about-you.html"
+         },
+         "i765Valid-3": {
+            label: "Part 3: Applicant's Info",
+            href: "applicant-info.html"
+         },
+         "i765Valid-4": {
+            label: "Part 4: Interpreter's Info",
+            href: "interpreter-info.html"
+         },
+         "i765Valid-5": {
+            label: "Part 5: Preparer's Info",
+            href: "preparer-info.html"
+         }
+      };
+
+      function resetI765PdfPreviewWorkflow() {
+         if (i765PreviewPdfUrl) {
+            URL.revokeObjectURL(i765PreviewPdfUrl);
+         }
+
+         i765PreviewPdfBytes = null;
+         i765PreviewPdfUrl = "";
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewSection) previewSection.classList.add("d-none");
+         if (previewFrame) previewFrame.removeAttribute("src");
+
+         if (previewLink) {
+            previewLink.href = "#";
+            previewLink.classList.add("disabled");
+            previewLink.setAttribute("aria-disabled", "true");
+         }
+
+         if (supportSection) supportSection.classList.add("d-none");
+         if (downloadButton) downloadButton.disabled = true;
+      }
+
+      function setI765PreviewButtonReady() {
+         const btn = document.getElementById("generatePdfBtn");
+         if (!btn) return;
+
+         btn.disabled = false;
+         btn.classList.remove("disabled");
+         btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+      }
+
+      function showI765PdfPreview(pdfBytes) {
+         if (i765PreviewPdfUrl) {
+            URL.revokeObjectURL(i765PreviewPdfUrl);
+         }
+
+         i765PreviewPdfBytes = pdfBytes;
+         i765PreviewPdfUrl = URL.createObjectURL(new Blob([pdfBytes], {
+            type: "application/pdf"
+         }));
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewFrame) previewFrame.src = i765PreviewPdfUrl;
+
+         if (previewLink) {
+            previewLink.href = i765PreviewPdfUrl;
+            previewLink.classList.remove("disabled");
+            previewLink.removeAttribute("aria-disabled");
+         }
+
+         if (previewSection) {
+            previewSection.classList.remove("d-none");
+            previewSection.scrollIntoView({
+               behavior: "smooth",
+               block: "start"
+            });
+         }
+
+         if (supportSection) supportSection.classList.remove("d-none");
+         if (downloadButton) downloadButton.disabled = false;
+         if (supportSection) {
+            window.FillvisaSimpleCitizen?.mount({
+               form: "i-765",
+               placement: "preview_download",
+               target: supportSection,
+               copy: {
+                  title: "Not sure if it is ready to file?",
+                  body: "Review the PDF for free in Fillvisa. If you want guided filing support before you send it, SimpleCitizen packages include attorney review through their platform."
+               }
+            });
+         }
+      }
+
+      function downloadI765PreviewedPdf() {
+         if (!i765PreviewPdfBytes) {
+            i765Alert("Please preview your PDF before downloading.");
+            return;
+         }
+
+         download(i765PreviewPdfBytes, I765_FILLED_PDF_FILENAME, "application/pdf");
+         catchSuccess();
+      }
+
+      window.addEventListener("beforeunload", function () {
+         if (i765PreviewPdfUrl) {
+            URL.revokeObjectURL(i765PreviewPdfUrl);
+         }
+      });
+
+      function collectFormData(formKey, pageKeys = [1]) {
+         const result = {};
+
+         pageKeys.forEach((key) => {
+            const storageKey = `${formKey}-${key}`;
+            const data = JSON.parse(localStorage.getItem(storageKey) || "{}");
+            result[`formData-${key}`] = data;
+         });
+
+         return result;
+      }
+
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         catchStart();
+
+         try {
+            const {
+               PDFDocument,
+               StandardFonts
+            } = PDFLib;
+
+            const formUrl = "{{ rootPath }}form/i-765/fillvisa_i1765_acro.pdf";
+
+            if (!await window.FillvisaReviewInvite.beforePdf()) return;
+
+            const existingPdfBytes = await fetch(
+               `${formUrl}?v=${Date.now()}`,
+               { cache: "no-store" }
+            ).then(res => {
+               if (!res.ok) {
+                  throw new Error(`Unable to load ${formUrl}: ${res.status}`);
+               }
+               return res.arrayBuffer();
+            });
+
+            const pdfDoc = await PDFDocument.load(existingPdfBytes);
+            const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
+            const form = pdfDoc.getForm();
+
+            const i765Data_1 = JSON.parse(localStorage.getItem("i765-1") || "{}");
+            const i765Data_2 = JSON.parse(localStorage.getItem("i765-2") || "{}");
+            const i765Data_3 = JSON.parse(localStorage.getItem("i765-3") || "{}");
+            const i765Data_4 = JSON.parse(localStorage.getItem("i765-4") || "{}");
+            const i765Data_5 = JSON.parse(localStorage.getItem("i765-5") || "{}");
+            const formDataMeta = collectFormData("i765", [1, 2, 3, 4, 5]);
+
+            try {
+               const metaFormNameField = form.getTextField("meta_form_name");
+               metaFormNameField.setText("i765");
+               metaFormNameField.enableReadOnly();
+            } catch (err) {
+               console.warn("PDF text field not found: meta_form_name", err);
+            }
+
+            console.log("Loaded I-765 free-flow localStorage data:", {
+               i765Data_1,
+               i765Data_2,
+               i765Data_3,
+               i765Data_4,
+               i765Data_5
+            });
+
+            function setTextField(fieldName, value, formatter = value => value) {
+               if (value === undefined || value === null || String(value).trim() === "") return;
+
+               try {
+                  form.getTextField(fieldName).setText(formatter(String(value).trim()));
+               } catch (err) {
+                  console.warn(`PDF text field not found: ${fieldName}`, err);
+               }
+            }
+
+            function setCheckBoxField(fieldName, checked) {
+               try {
+                  const field = form.getCheckBox(fieldName);
+                  if (checked) {
+                     field.check();
+                  } else {
+                     field.uncheck();
+                  }
+               } catch (err) {
+                  console.warn(`PDF checkbox field not found: ${fieldName}`, err);
+               }
+            }
+
+            function formatDate(value) {
+               const parts = String(value || "").split("-");
+               if (parts.length === 3 && parts[0] && parts[1] && parts[2]) {
+                  return `${parts[1]}/${parts[2]}/${parts[0]}`;
+               }
+
+               return String(value || "").trim();
+            }
+
+            function digitsOnly(value) {
+               return String(value || "").replace(/\D/g, "");
+            }
+
+            function isChecked(data, id) {
+               return data?.[id] === true ||
+                  data?.[id] === 1 ||
+                  data?.[id] === "1" ||
+                  data?.[id] === "true" ||
+                  data?.[id] === "yes";
+            }
+
+            function hasStoredValue(data, id) {
+               return data?.[id] !== undefined &&
+                  data?.[id] !== null &&
+                  String(data?.[id]).trim() !== "";
+            }
+
+            function hasStoredData(data, textIds = [], checkedIds = []) {
+               return textIds.some(id => hasStoredValue(data, id)) ||
+                  checkedIds.some(id => isChecked(data, id));
+            }
+
+            function setUnitCheckboxes(prefix, unitTypeOrData, legacyGroupId) {
+               if (legacyGroupId) {
+                  const data = unitTypeOrData || {};
+                  const legacyValue = String(data?.[legacyGroupId] || "").trim();
+                  setCheckBoxField(`${prefix}_apt`, isChecked(data, `${prefix}_apt`) || legacyValue === "Apt");
+                  setCheckBoxField(`${prefix}_ste`, isChecked(data, `${prefix}_ste`) || legacyValue === "Ste");
+                  setCheckBoxField(`${prefix}_flr`, isChecked(data, `${prefix}_flr`) || legacyValue === "Flr");
+                  return;
+               }
+
+               const unitType = String(unitTypeOrData || "").trim();
+               setCheckBoxField(`${prefix}_apt`, unitType === "Apt");
+               setCheckBoxField(`${prefix}_ste`, unitType === "Ste");
+               setCheckBoxField(`${prefix}_flr`, unitType === "Flr");
+            }
+
+            function fillTextFields(data, ids, formatter = value => value) {
+               ids.forEach(id => setTextField(id, data?.[id], formatter));
+            }
+
+            async function drawSignature(fieldName, dataUrl) {
+               if (!dataUrl || !dataUrl.includes(",")) return;
+
+               try {
+                  const sigField = form.getField(fieldName);
+                  const widget = sigField.acroField.getWidgets()[0];
+                  const rect = widget.getRectangle();
+                  const widgetPageRef = widget.P();
+                  const sigPage = pdfDoc.getPages().find(page => widgetPageRef && page.ref === widgetPageRef) ||
+                     pdfDoc.getPages()[0];
+
+                  if (!sigPage) {
+                     throw new Error(`Signature page not found for ${fieldName}`);
+                  }
+
+                  const pngBytes = Uint8Array.from(
+                     atob(dataUrl.split(",")[1]),
+                     char => char.charCodeAt(0)
+                  );
+                  const pngImage = await pdfDoc.embedPng(pngBytes);
+
+                  sigPage.drawImage(pngImage, {
+                     x: rect.x,
+                     y: rect.y,
+                     width: rect.width,
+                     height: rect.height,
+                     opacity: 1
+                  });
+
+                  if (typeof sigField.setText === "function") {
+                     sigField.setText("");
+                  }
+
+                  widget.setRectangle({
+                     x: -2000,
+                     y: -2000,
+                     width: 0,
+                     height: 0
+                  });
+               } catch (err) {
+                  console.warn(`Signature embed failed for ${fieldName}`, err);
+               }
+            }
+
+            function addAdditionalInfoRow(rowNumber, pageNumber, partNumber, itemNumber, description) {
+               if (!description || String(description).trim() === "") return;
+
+               setTextField(`additional_info_pgno_${rowNumber}`, pageNumber);
+               setTextField(`additional_info_ptno_${rowNumber}`, partNumber);
+               setTextField(`additional_info_itno_${rowNumber}`, itemNumber);
+               setTextField(`additional_info_description_${rowNumber}`, description);
+            }
+
+            // Part 1: Reason for Applying
+            setCheckBoxField("reason_apply_initial", i765Data_1.reason_apply_initial);
+            setCheckBoxField("reason_apply_replacement", i765Data_1.reason_apply_replacement);
+            setCheckBoxField("reason_apply_renewal", i765Data_1.reason_apply_renewal);
+
+            // Part 2: Information About You
+            setTextField("family_name", i765Data_2.family_name);
+            setTextField("given_name", i765Data_2.given_name);
+            setTextField("middle_name", i765Data_2.middle_name);
+            setTextField("othername_familyname_1", i765Data_2.othername_familyname_1);
+            setTextField("othername_givenname_1", i765Data_2.othername_givenname_1);
+            setTextField("othername_middlename_1", i765Data_2.othername_middlename_1);
+            setTextField("othername_familyname_2", i765Data_2.othername_familyname_2);
+            setTextField("othername_givenname_2", i765Data_2.othername_givenname_2);
+            setTextField("othername_middlename_2", i765Data_2.othername_middlename_2);
+            setTextField("othername_familyname_3", i765Data_2.othername_familyname_3);
+            setTextField("othername_givenname_3", i765Data_2.othername_givenname_3);
+            setTextField("othername_middlename_3", i765Data_2.othername_middlename_3);
+
+            setTextField("incare_of_name", i765Data_2.incare_of_name);
+            setTextField("mailing_street", i765Data_2.mailing_street);
+            setUnitCheckboxes("mailing", i765Data_2.mailing_unit_type);
+            setTextField("mailing_number", i765Data_2.mailing_number);
+            setTextField("mailing_city", i765Data_2.mailing_city);
+            setTextField("mailing_state", i765Data_2.mailing_state);
+            setTextField("mailing_zip", i765Data_2.mailing_zip);
+
+            setCheckBoxField("physical_mailing_same_yes", i765Data_2.physical_mailing_same === "yes");
+            setCheckBoxField("physical_mailing_same_no", i765Data_2.physical_mailing_same === "no");
+
+            if (i765Data_2.physical_mailing_same === "no") {
+               setTextField("physical_street", i765Data_2.physical_street);
+               setUnitCheckboxes("physical", i765Data_2.physical_unit_type);
+               setTextField("physical_number", i765Data_2.physical_number);
+               setTextField("physical_city", i765Data_2.physical_city);
+               setTextField("physical_state", i765Data_2.physical_state);
+               setTextField("physical_zip", i765Data_2.physical_zip);
+            }
+
+            setTextField("a_number", i765Data_2.a_number, digitsOnly);
+            setTextField("uscis_online", i765Data_2.uscis_online, digitsOnly);
+            setCheckBoxField("sex_male", i765Data_2.sex === "male");
+            setCheckBoxField("sex_female", i765Data_2.sex === "female");
+            setCheckBoxField("maritialstatus_single", i765Data_2.marital_status === "single");
+            setCheckBoxField("maritialstatus_married", i765Data_2.marital_status === "married");
+            setCheckBoxField("maritialstatus_widowed", i765Data_2.marital_status === "widowed");
+            setCheckBoxField("maritialstatus_divorced", i765Data_2.marital_status === "divorced");
+            setCheckBoxField("filed_i765_yes", i765Data_2.filed_i765 === "yes");
+            setCheckBoxField("filed_i765_no", i765Data_2.filed_i765 === "no");
+            setTextField("social_security", i765Data_2.social_security, digitsOnly);
+            setTextField("citizen_country_1", i765Data_2.citizen_country_1);
+            setTextField("citizen_country_2", i765Data_2.citizen_country_2);
+            setTextField("city_of_birth", i765Data_2.city_of_birth);
+            setTextField("state_of_birth", i765Data_2.state_of_birth);
+            setTextField("country_of_birth", i765Data_2.country_of_birth);
+            setTextField("dob", i765Data_2.dob, formatDate);
+
+            setTextField("last_arrival_i94", i765Data_2.last_arrival_i94, digitsOnly);
+            setTextField("last_arrival_passport", i765Data_2.last_arrival_passport);
+            setTextField("last_arrival_travel_document_number", i765Data_2.last_arrival_travel_document_number);
+            setTextField("last_arrival_travel_document_country", i765Data_2.last_arrival_travel_document_country);
+            setTextField("last_arrival_arrival_date", i765Data_2.last_arrival_arrival_date, formatDate);
+            setTextField("last_arrival_expiration_date", i765Data_2.last_arrival_expiration_date, formatDate);
+            setTextField("last_arrival_place", i765Data_2.last_arrival_place);
+            setTextField("last_arrival_immigration_status", i765Data_2.last_arrival_immigration_status);
+            setTextField("current_immigration_status", i765Data_2.current_immigration_status);
+            setTextField("sevis_number", i765Data_2.sevis_number);
+
+            setTextField("eligibility_category_one", i765Data_2.eligibility_category_one);
+            setTextField("eligibility_category_two", i765Data_2.eligibility_category_two);
+            setTextField("eligibility_category_three", i765Data_2.eligibility_category_three);
+            setTextField("opt_degree", i765Data_2.opt_degree);
+            setTextField("everify_employer", i765Data_2.everify_employer);
+            setTextField("everify_company_id", i765Data_2.everify_company_id);
+            setTextField("i797_receipt_number", i765Data_2.i797_receipt_number);
+            setCheckBoxField("arrested_yes", i765Data_2.arrested === "yes");
+            setCheckBoxField("arrested_no", i765Data_2.arrested === "no");
+            setTextField("i797_number", i765Data_2.i797_number);
+            setCheckBoxField("crime_yes", i765Data_2.crime_record === "yes");
+            setCheckBoxField("crime_no", i765Data_2.crime_record === "no");
+
+            if (i765Data_2.othername_additional_info || i765Data_2.citizen_country_additional_info) {
+               setTextField("additional_info_lastname", i765Data_2.family_name);
+               setTextField("additional_info_givenname", i765Data_2.given_name);
+               setTextField("additional_info_middlename", i765Data_2.middle_name);
+               setTextField("additional_info_anumber", i765Data_2.a_number, digitsOnly);
+               addAdditionalInfoRow(1, "1", "2", "2.a", i765Data_2.othername_additional_info);
+               addAdditionalInfoRow(2, "2", "2", "14.a", i765Data_2.citizen_country_additional_info);
+            }
+
+            // Part 3: Applicant's Statement and Contact Information
+            setCheckBoxField("understand_english", i765Data_3.understand_english);
+            const hasInterpreterInfo = hasStoredData(
+               i765Data_4,
+               [
+                  "interpreter_family_name",
+                  "interpreter_given_name",
+                  "interpreter_business",
+                  "interpreter_mailing_street",
+                  "interpreter_mailing_number",
+                  "interpreter_mailing_city",
+                  "interpreter_mailing_state",
+                  "interpreter_mailing_zip",
+                  "interpreter_mailing_province",
+                  "interpreter_mailing_postal_code",
+                  "interpreter_mailing_country",
+                  "interpreter_telephone",
+                  "interpreter_mobile",
+                  "interpreter_email",
+                  "interpreter_fluent_language",
+                  "interpreter_signature"
+               ],
+               [
+                  "interpreter_mailing_apt",
+                  "interpreter_mailing_ste",
+                  "interpreter_mailing_flr"
+               ]
+            );
+            const hasPreparerInfo = hasStoredData(
+               i765Data_5,
+               [
+                  "preparer_family_name",
+                  "preparer_given_name",
+                  "preparer_business",
+                  "preparer_mailing_street",
+                  "preparer_mailing_number",
+                  "preparer_mailing_city",
+                  "preparer_mailing_state",
+                  "preparer_mailing_zip",
+                  "preparer_mailing_province",
+                  "preparer_mailing_postal_code",
+                  "preparer_mailing_country",
+                  "preparer_telephone",
+                  "preparer_mobile",
+                  "preparer_email",
+                  "preparer_status",
+                  "representation_scope",
+                  "preparer_signature"
+               ],
+               [
+                  "preparer_mailing_apt",
+                  "preparer_mailing_ste",
+                  "preparer_mailing_flr",
+                  "preparer_not_attorney",
+                  "preparer_attorney",
+                  "rep_extends",
+                  "rep_not_extends"
+               ]
+            );
+            const usedInterpreter = isChecked(i765Data_3, "interpreter_help") || hasInterpreterInfo;
+            const usedPreparer = isChecked(i765Data_3, "preparer_request") || hasPreparerInfo;
+
+            setCheckBoxField("interpreter_help", usedInterpreter);
+
+            if (usedInterpreter) {
+               setTextField("interpreter_language", i765Data_3.interpreter_language || i765Data_4.interpreter_fluent_language);
+            }
+
+            setCheckBoxField("preparer_request", usedPreparer);
+
+            if (usedPreparer) {
+               const preparerNameFallback = [
+                  i765Data_5.preparer_given_name,
+                  i765Data_5.preparer_family_name
+               ].filter(value => String(value || "").trim() !== "").join(" ");
+               setTextField("preparer_name", i765Data_3.preparer_name || preparerNameFallback);
+            }
+
+            setTextField("applicant_telephone", i765Data_3.applicant_telephone);
+            setTextField("applicant_mobile", i765Data_3.applicant_mobile);
+            setTextField("applicant_email", i765Data_3.applicant_email);
+            setCheckBoxField("applicant_salvadoran", i765Data_3.applicant_salvadoran);
+            await drawSignature("applicant_signature", i765Data_3.applicant_signature);
+
+            // Part 4: Interpreter's Information. Fill when Part 3 says interpreter was used or Part 4 has data.
+            if (usedInterpreter) {
+               fillTextFields(i765Data_4, [
+                  "interpreter_family_name",
+                  "interpreter_given_name",
+                  "interpreter_business",
+                  "interpreter_mailing_street",
+                  "interpreter_mailing_number",
+                  "interpreter_mailing_city",
+                  "interpreter_mailing_state",
+                  "interpreter_mailing_zip",
+                  "interpreter_mailing_province",
+                  "interpreter_mailing_postal_code",
+                  "interpreter_mailing_country",
+                  "interpreter_telephone",
+                  "interpreter_mobile",
+                  "interpreter_email",
+                  "interpreter_fluent_language"
+               ]);
+               setUnitCheckboxes("interpreter_mailing", i765Data_4, "interpreter_mailing_unit_type");
+               await drawSignature("interpreter_signature", i765Data_4.interpreter_signature);
+            }
+
+            // Part 5: Preparer's Information. Fill when Part 3 says preparer helped or Part 5 has data.
+            if (usedPreparer) {
+               fillTextFields(i765Data_5, [
+                  "preparer_family_name",
+                  "preparer_given_name",
+                  "preparer_business",
+                  "preparer_mailing_street",
+                  "preparer_mailing_number",
+                  "preparer_mailing_city",
+                  "preparer_mailing_state",
+                  "preparer_mailing_zip",
+                  "preparer_mailing_province",
+                  "preparer_mailing_postal_code",
+                  "preparer_mailing_country",
+                  "preparer_telephone",
+                  "preparer_mobile",
+                  "preparer_email"
+               ]);
+               setUnitCheckboxes("preparer_mailing", i765Data_5, "preparer_mailing_unit_type");
+
+               const preparerIsAttorney = isChecked(i765Data_5, "preparer_attorney") ||
+                  String(i765Data_5.preparer_status || "").trim() === "attorney";
+               const preparerIsNotAttorney = isChecked(i765Data_5, "preparer_not_attorney") ||
+                  String(i765Data_5.preparer_status || "").trim() === "not_attorney";
+
+               setCheckBoxField("preparer_not_attorney", preparerIsNotAttorney);
+               setCheckBoxField("preparer_attorney", preparerIsAttorney);
+
+               if (preparerIsAttorney) {
+                  setCheckBoxField("rep_extends", isChecked(i765Data_5, "rep_extends") ||
+                     String(i765Data_5.representation_scope || "").trim() === "extends");
+                  setCheckBoxField("rep_not_extends", isChecked(i765Data_5, "rep_not_extends") ||
+                     String(i765Data_5.representation_scope || "").trim() === "does_not_extend");
+               }
+
+               await drawSignature("preparer_signature", i765Data_5.preparer_signature);
+            }
+
+            form.updateFieldAppearances(helvetica);
+
+            const pdfBytes = await pdfDoc.save();
+            showI765PdfPreview(pdfBytes);
+
+            console.log("I-765 PDF preview generated from skeleton download flow");
+            setI765PreviewButtonReady();
+         } catch (err) {
+            catchError(err);
+         }
+      }
+
+      function renderDownloadGate() {
+         const formSection = document.querySelector(".form-section #generatePdfContainer");
+         if (!formSection) {
+            console.warn("generatePdfContainer not found");
+            return;
+         }
+
+         formSection.innerHTML = "";
+         resetI765PdfPreviewWorkflow();
+
+         const container = document.createElement("div");
+         container.classList.add("mt-4", "text-center");
+
+         const incompletePages = [];
+
+         Object.keys(i765DownloadValidationMap).forEach((key) => {
+            const status = localStorage.getItem(key);
+            if (status !== "true") {
+               const { label, href } = i765DownloadValidationMap[key];
+               const item = document.createElement("p");
+               item.innerHTML = `\u274C You need to complete and submit <a href="${href}">${label}</a>.`;
+               container.appendChild(item);
+               incompletePages.push(label);
+            }
+         });
+
+         if (incompletePages.length > 0) {
+            const header = document.createElement("h5");
+            header.textContent = "Incomplete Sections Found:";
+            header.classList.add("mb-3", "text-danger");
+
+            formSection.appendChild(header);
+            formSection.appendChild(container);
+            return;
+         }
+
+         const successMsg = document.createElement("p");
+         successMsg.textContent = "All sections are completed. Preview your PDF before downloading.";
+         successMsg.classList.add("text-success", "mb-3");
+
+         const btn = document.createElement("button");
+         btn.className = "btn btn-success glow-btn";
+         btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+         btn.id = "generatePdfBtn";
+         btn.type = "button";
+
+         btn.addEventListener("click", () => {
+            if (typeof fillForm === "function") {
+               fillForm();
+            } else {
+               i765Alert("fillForm() not defined yet.");
+            }
+         });
+
+         formSection.appendChild(successMsg);
+         formSection.appendChild(btn);
+         window.FillvisaSimpleCitizen?.mount({
+            form: "i-765",
+            placement: "download_gate",
+            target: formSection,
+            copy: {
+               title: "Want a guided review before filing?",
+               body: "You finished the I-765 flow in Fillvisa. If you want guided filing support, SimpleCitizen packages include attorney review through their platform."
+            }
+         });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+         renderDownloadGate();
+
+         const downloadButton = document.getElementById("downloadPdfBtn");
+         if (downloadButton) {
+            downloadButton.addEventListener("click", downloadI765PreviewedPdf);
+         }
+      });
+   </script>
+<script>
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`i765Valid-${page}`) === "true";
+
+            el.textContent = el.textContent.replace(" \u2705", "");
+
+            if (isValid) {
+               el.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+   </script>
+<script>
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            option.textContent = option.textContent.replace(" \u2705", "");
+
+            const isValid = localStorage.getItem(`i765Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateMobileNavStatus);
+   </script>
+
+<script src="{{ rootPath }}form/i-765/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-765/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+</body>
+</html>

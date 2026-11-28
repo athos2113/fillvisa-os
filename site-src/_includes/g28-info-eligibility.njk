@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.info-eligibility'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.info-eligibility'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.info-eligibility'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/g-28/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/g-28/info-eligibility.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/g-28/info-eligibility.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="breadcrumb" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.g_28_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.eligibility_information'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="Section">
+<option data-page="1" value="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</option>
+<option data-page="2" selected="" value="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</option>
+<option data-page="3" value="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</option>
+<option data-page="4" value="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</option>
+<option data-page="5" value="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.part_2_eligibility_information_for_attorney_or_accredited_representative'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.select_all_applicable_items'] }}</p>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.1_a_attorney_eligible_to_practice_law'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="eligible_attorney" type="checkbox"/>
+<label class="form-check-label" for="eligible_attorney">{{ formCopy['copy.i_am_an_attorney_eligible_to_practice_law_in_and_a_member_in_good_standing_of_the_bar_of_the_highest'] }}</label>
+</div>
+<div class="invalid-feedback" id="eligibilitySelectionFeedback">{{ formCopy['eligibilitySelectionFeedback'] }}</div>
+</div>
+<div class="conditional-block border-start border-primary ps-4 mb-4 d-none" id="attorneyEligibilityFields">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.licensing_authority'] }}</label>
+<input class="form-control" id="license_no" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.licensing_authority_is_required_when_attorney_eligibility_is_selected'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.if_you_need_extra_space_to_complete_this_section_use_this_section'] }}</label>
+<textarea class="form-control" id="license_additional" rows="4"></textarea>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.1_b_bar_number_if_applicable'] }}</label>
+<input class="form-control" id="bar_no" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.1_c_are_you_subject_to_any_order_suspending_enjoining_restraining_disbarring_or_otherwise_restrictin'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="not_subject" name="subject_order" type="radio" value="not_subject"/>
+<label class="form-check-label" for="not_subject">{{ formCopy['not_subject'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="am_subject" name="subject_order" type="radio" value="am_subject"/>
+<label class="form-check-label" for="am_subject">{{ formCopy['am_subject'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-3 d-none" id="subjectOrdersBlock">
+<label class="form-label">{{ formCopy['copy.if_you_are_subject_to_any_orders_use_this_area'] }}</label>
+<textarea class="form-control" id="subject_orders_explanation" rows="4"></textarea>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.1_d_name_of_law_firm_or_organization_if_applicable'] }}</label>
+<input class="form-control" id="name_law_firm" type="text"/>
+</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.2_a_accredited_representative'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="accredited_representative" type="checkbox"/>
+<label class="form-check-label" for="accredited_representative">{{ formCopy['copy.i_am_an_accredited_representative_of_a_qualified_nonprofit_religious_charitable_social_service_or_si'] }}</label>
+</div>
+</div>
+<div class="conditional-block border-start border-primary ps-4 mb-4 d-none" id="accreditedRepresentativeFields">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.2_b_name_of_recognized_organization'] }}</label>
+<input class="form-control" id="name_recognized_organization" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.name_of_recognized_organization_is_required_when_accredited_representative_is_selected'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.2_c_date_of_accreditation'] }}</label>
+<input class="form-control" id="date_accreditation" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.date_of_accreditation_is_required_when_accredited_representative_is_selected'] }}</div>
+</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.3_associated_with_attorney_or_accredited_representative'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="associated_with" type="checkbox"/>
+<label class="form-check-label" for="associated_with">{{ formCopy['copy.i_am_associated_with_the_attorney_or_accredited_representative_of_record_who_previously_filed_form_g'] }}</label>
+</div>
+</div>
+<div class="conditional-block border-start border-primary ps-4 mb-4 d-none" id="associatedWithFields">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.name_of_attorney_or_accredited_representative_of_record'] }}</label>
+<input class="form-control" id="associated_with_attorney" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.name_of_the_attorney_or_accredited_representative_you_are_associated_with_is_required'] }}</div>
+</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.4_a_law_student_or_law_graduate'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="law_student" type="checkbox"/>
+<label class="form-check-label" for="law_student">{{ formCopy['copy.i_am_a_law_student_or_law_graduate_working_under_the_direct_supervision_of_the_attorney_or_accredite'] }}</label>
+</div>
+</div>
+<div class="conditional-block border-start border-primary ps-4 mb-4 d-none" id="lawStudentFields">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.4_b_name_of_law_student_or_law_graduate'] }}</label>
+<input class="form-control" id="name_law_student" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.name_of_law_student_or_law_graduate_is_required_when_law_student_eligibility_is_selected'] }}</div>
+</div>
+</div>
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center">
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()" type="button">{{ formCopy['copy.submit'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="notice.html">{{ formCopy['copy.next_part_3_notice_of_appearance'] }}</a>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">Something not right?</span>
+        !
+    </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/g-28/maps/info-eligibility-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const currentPage = window.location.pathname.split("/").pop();
+
+            document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+                const href = link.getAttribute("href");
+
+                if (href === currentPage) {
+                    document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+                    link.classList.add("active");
+                    link.scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+                }
+            });
+        });
+    </script>
+<script>
+        function toggleConditionalSections() {
+            document.getElementById("attorneyEligibilityFields").classList.toggle(
+                "d-none",
+                !document.getElementById("eligible_attorney").checked
+            );
+            document.getElementById("accreditedRepresentativeFields").classList.toggle(
+                "d-none",
+                !document.getElementById("accredited_representative").checked
+            );
+            document.getElementById("associatedWithFields").classList.toggle(
+                "d-none",
+                !document.getElementById("associated_with").checked
+            );
+            document.getElementById("lawStudentFields").classList.toggle(
+                "d-none",
+                !document.getElementById("law_student").checked
+            );
+            document.getElementById("subjectOrdersBlock").classList.toggle(
+                "d-none",
+                !document.getElementById("am_subject").checked
+            );
+        }
+    </script>
+<script>
+        // === 1. Setup Autosave Toast ===
+        const autosaveToast = document.createElement("div");
+        autosaveToast.id = "autosave-toast";
+        autosaveToast.style.cssText =
+            "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+        autosaveToast.innerText = "\u2705 Autosaved";
+        document.body.appendChild(autosaveToast);
+
+        function showAutosaveToast() {
+            autosaveToast.style.display = "block";
+            setTimeout(() => {
+                autosaveToast.style.display = "none";
+            }, 1500);
+        }
+
+        // === 2. Form Data Handling ===
+        function getFormData() {
+            return {
+                eligible_attorney: document.getElementById("eligible_attorney").checked,
+                license_no: document.getElementById("license_no").value,
+                license_additional: document.getElementById("license_additional").value,
+                bar_no: document.getElementById("bar_no").value,
+                not_subject: document.getElementById("not_subject").checked,
+                am_subject: document.getElementById("am_subject").checked,
+                subject_orders_explanation: document.getElementById("subject_orders_explanation").value,
+                name_law_firm: document.getElementById("name_law_firm").value,
+
+                accredited_representative: document.getElementById("accredited_representative").checked,
+                name_recognized_organization: document.getElementById("name_recognized_organization").value,
+                date_accreditation: document.getElementById("date_accreditation").value,
+
+                associated_with: document.getElementById("associated_with").checked,
+                associated_with_attorney: document.getElementById("associated_with_attorney").value,
+
+                law_student: document.getElementById("law_student").checked,
+                name_law_student: document.getElementById("name_law_student").value
+            };
+        }
+
+        let lastSavedData = {};
+        let isRestoring = false;
+        let pageLoaded = false;
+
+        // === 3. Save to localStorage if data changed ===
+        function saveFormToLocalStorage() {
+            const currentData = getFormData();
+
+            const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+            if (!hasChanged) return;
+
+            localStorage.setItem("g28-2", JSON.stringify(currentData));
+            lastSavedData = currentData;
+            showAutosaveToast();
+        }
+
+        // === 4. Load saved data from localStorage ===
+        function loadFormFromLocalStorage() {
+            const saved = JSON.parse(localStorage.getItem("g28-2") || "null");
+            if (!saved) {
+                pageLoaded = true;
+                toggleConditionalSections();
+                updateSidebarStatus();
+                updateMobileNavStatus();
+                return;
+            }
+
+            isRestoring = true;
+
+            [
+                "license_no",
+                "license_additional",
+                "bar_no",
+                "subject_orders_explanation",
+                "name_law_firm",
+                "name_recognized_organization",
+                "date_accreditation",
+                "associated_with_attorney",
+                "name_law_student"
+            ].forEach(id => {
+                document.getElementById(id).value = saved[id] || "";
+            });
+
+            document.getElementById("eligible_attorney").checked = !!saved.eligible_attorney;
+            document.getElementById("not_subject").checked = !!saved.not_subject;
+            document.getElementById("am_subject").checked = !!saved.am_subject;
+            document.getElementById("accredited_representative").checked = !!saved.accredited_representative;
+            document.getElementById("associated_with").checked = !!saved.associated_with;
+            document.getElementById("law_student").checked = !!saved.law_student;
+
+            lastSavedData = saved;
+
+            isRestoring = false;
+            pageLoaded = true;
+
+            toggleConditionalSections();
+            updateSidebarStatus();
+            updateMobileNavStatus();
+        }
+
+        function validateFieldById(fieldId) {
+            const config = fields.find(f => f.id === fieldId);
+            if (!config) return "";
+
+            const el = document.getElementById(fieldId);
+            if (!el) return "";
+
+            const value = el.value.trim();
+
+            if (config.condition && !config.condition()) {
+                el.classList.remove("is-invalid", "is-valid");
+                return "";
+            }
+
+            let isValid;
+            if (!config.required && value === "") {
+                isValid = true;
+            } else {
+                isValid = config.validate(value);
+            }
+
+            if (!isValid) {
+                el.classList.remove("is-valid");
+                el.classList.add("is-invalid");
+                return window.FillvisaI18n?.t(config.message || "This field is invalid.") ?? (config.message || "This field is invalid.");
+            }
+
+            el.classList.remove("is-invalid");
+            el.classList.add("is-valid");
+            return "";
+        }
+
+        // === 5. Debounced Input Listener ===
+        let debounceTimer;
+
+        document.querySelectorAll("input, select, textarea").forEach(el => {
+
+            // === Live validation on input ===
+            el.addEventListener("input", () => {
+                runLiveValidation(el);
+
+                localStorage.setItem("g28Valid-2", "false");
+
+                // Debounced save
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus();
+                    updateMobileNavStatus();
+                }, 700);
+            });
+
+            // === Autosave + validation on change ===
+            el.addEventListener("change", () => {
+                localStorage.setItem("g28Valid-2", "false");
+
+                runLiveValidation(el);
+
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus();
+                    updateMobileNavStatus();
+                }, 700);
+            });
+        });
+
+        // === 6. Load on Page Ready ===
+        window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+
+        function runLiveValidation(el) {
+            toggleConditionalSections();
+            validateFieldById(el.id);
+
+            if (["eligible_attorney", "accredited_representative", "associated_with", "law_student"].includes(el.id)) {
+                validateFieldById("eligible_attorney");
+                validateFieldById("license_no");
+                validateFieldById("name_recognized_organization");
+                validateFieldById("date_accreditation");
+                validateFieldById("associated_with_attorney");
+                validateFieldById("name_law_student");
+            }
+
+            if (["not_subject", "am_subject"].includes(el.id)) {
+                validateFieldById("not_subject");
+            }
+        }
+
+        function submitForm() {
+            const errors = [];
+
+            // Validate all fields based on config
+            fields.forEach(f => {
+                const error = validateFieldById(f.id);
+                if (error) errors.push(error);
+            });
+
+            // If any errors, block submission
+            if (errors.length > 0) {
+                alert((window.FillvisaI18n?.t("Please fix the following issues:") ?? "Please fix the following issues:") + "\n\n" + errors.join("\n"));
+                return;
+            }
+
+            // === Form is correct ===
+            saveFormToLocalStorage();
+            localStorage.setItem("g28Valid-2", "true");
+            alert(window.FillvisaI18n?.t("\u2705 Form validated successfully.") ?? "\u2705 Form validated successfully.");
+            updateSidebarStatus()
+            updateMobileNavStatus();
+        }
+    </script>
+<script>
+        function updateSidebarStatus() {
+            document.querySelectorAll("[data-page]").forEach((el) => {
+                const page = el.getAttribute("data-page");
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+
+                // Remove existing checkmark
+                el.textContent = el.textContent.replace(" \u2705", "");
+
+                if (isValid) {
+                    el.textContent += " \u2705";
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+    </script>
+<script>
+        function updateMobileNavStatus() {
+            const select = document.getElementById("pageSelect");
+
+            if (!select) return;
+
+            Array.from(select.options).forEach(option => {
+                const page = option.dataset.page;
+                if (!page) return;
+
+                // Remove existing checkmark
+                option.textContent = option.textContent.replace(" \u2705", "");
+
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+                if (isValid) {
+                    option.textContent += " \u2705";
+                }
+            });
+        }
+    </script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href]');
+  if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

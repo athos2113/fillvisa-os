@@ -124,5 +124,8 @@
   "copy.referral_free": "Fillvisa remains free to use.",
   "copy.referral_ready": "Not sure if it is ready to file?",
   "copy.referral_preview": "Review the PDF for free in Fillvisa. If you want guided filing support before you send it, SimpleCitizen packages include attorney review through their platform.",
-  "language_label": "Select language"
+  "language_label": "Select language",
+  "meta.title": "Fill Form AR-11 Online — Change of Address for USCIS | Fillvisa",
+  "meta.description": "Complete USCIS Form AR-11 online and download the completed PDF for review.",
+  "copy.submit_pdf": "Submit PDF"
 }

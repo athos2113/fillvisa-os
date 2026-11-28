@@ -1,0 +1,25 @@
+{% set helpCopy = formHelp[locale] %}
+{% set helpSlug = version.output.split('/')[version.output.split('/').length - 2] %}
+{% set helpProfile = formHelp.profiles[helpSlug] %}
+<section class="py-6 py-lg-8" aria-labelledby="form-help-heading">
+  <div class="container">
+    <div class="row justify-content-center"><div class="col-lg-9">
+      <h2 id="form-help-heading" class="mb-4">{{ helpCopy.heading }}</h2>
+      <dl class="mb-4">
+        <dt class="h5">{{ helpCopy.output_question }}</dt>
+        <dd class="mb-4">{{ helpCopy[helpProfile.output + '_output'] | replace('{form}', helpProfile.title) }}</dd>
+        <dt class="h5">{{ helpCopy.save_question }}</dt>
+        <dd class="mb-4">{{ helpCopy[helpProfile.storage] }}</dd>
+        <dt class="h5">{{ helpCopy.language_question }}</dt>
+        <dd class="mb-4">{{ helpCopy[helpProfile.output + '_language'] }}</dd>
+        <dt class="h5">{{ helpCopy.submit_question }}</dt>
+        <dd class="mb-4">{{ helpCopy[helpProfile.output + '_submit'] }}</dd>
+        {% if version.edition %}
+        <dt class="h5">{{ helpCopy.edition_question }}</dt>
+        <dd class="mb-4">{{ helpCopy.edition_answer | replace('{edition}', version.edition.label) }}</dd>
+        {% endif %}
+      </dl>
+      <a href="{{ homePath }}privacy.html">{{ helpCopy.privacy_link }}</a>
+    </div></div>
+  </div>
+</section>

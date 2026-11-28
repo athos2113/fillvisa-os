@@ -991,5 +991,17 @@
   "copy.dynamic_989": "Invalid saved section: spouse-info",
   "copy.extra_990": "Breadcrumb",
   "copy.extra_991": "Apr 1, 2024",
-  "copy.extra_992": "Fillvisa stays free for DIY form prep. If you want guided filing support, SimpleCitizen packages include attorney review through their platform."
+  "copy.extra_992": "Fillvisa stays free for DIY form prep. If you want guided filing support, SimpleCitizen packages include attorney review through their platform.",
+  "meta.title.info-about-you": "Information About You (Conditional Resident) | I-751 | Fillvisa",
+  "meta.title.biographic-info": "Biographic Information | I-751 | Fillvisa",
+  "meta.title.basis-for-petition": "Basis for Petition | I-751 | Fillvisa",
+  "meta.title.spouse-details": "Information About the U.S. Citizen or Lawful Permanent Resident Spouse | I-751 | Fillvisa",
+  "meta.title.children-info": "Information About Your Children | I-751 | Fillvisa",
+  "meta.title.accommodations": "Accommodations for Individuals With Disabilities and/or Impairments | I-751 | Fillvisa",
+  "meta.title.petitioner-info": "Petitioner's Information | I-751 | Fillvisa",
+  "meta.title.spouse-info": "Spouse’s or Individual’s Information | I-751 | Fillvisa",
+  "meta.title.interpreter-info": "Interpreter’s Information | I-751 | Fillvisa",
+  "meta.title.preparer-info": "Preparer’s Information | I-751 | Fillvisa",
+  "meta.title.download": "Preview and Download | I-751 | Fillvisa",
+  "meta.description": "Complete the I-751 petition in your browser, then review and download the USCIS PDF."
 }

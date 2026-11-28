@@ -1,7 +1,21 @@
+
+
+
+
+
+
+
+
+
+
+
+
 <!doctype html>
 <html lang="en">
 
 <head>
+   <style>.navbar .language-switcher > .dropdown-menu.show { display: block; }</style>
+   <script>const homeMessages = {"no_changelog_posts_found":"No changelog posts found.","loading_changelog":"Loading changelog...","unable_to_load_changelog_right_now":"Unable to load changelog right now.","unable_to_load_recent_posts":"Unable to load recent posts.","untitled":"Untitled","update":"Update","article":"Article","fillvisa_team":"Fillvisa Team","avatar":"Avatar"};</script>
    <!-- Required meta tags -->
    <meta charset="utf-8" />
    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
@@ -35,42 +49,53 @@
 
 
    <!-- Custom CSS -->
-   <link rel="stylesheet" href="./assets/css/custom.css?v=os-hero-1">
+   <link rel="stylesheet" href="./assets/css/custom.css?v=consumer-hero-1">
 
 
+
+   <!-- Google tag (gtag.js) -->
+   
+   
 
 
    <!-- Primary Meta Tags -->
-   <title>Fillvisa - Free, Private Immigration Form Tools</title>
+   <title>Fillvisa - Free, Private, Open Source Immigration Form Tools</title>
    <meta name="description"
-      content="Fillvisa makes immigration paperwork easier and more accessible with free, privacy-first tools for USCIS and visa forms. No signup, no uploads, no Adobe, and 1,000+ forms filled.">
+      content="Fillvisa helps immigrants prepare official USCIS and visa PDFs in the browser with free, privacy-first, open-source tools. No signup, no uploads, no Adobe.">
    <meta name="keywords"
-      content="Fillvisa, USCIS forms, DS-160, I-90, AR-11, visa application form, immigration forms, fill immigration forms online, free visa form filler, secure form tool, browser-based form, local storage, no uploads, privacy-first form tool">
+      content="Fillvisa, USCIS forms, DS-160, I-90, AR-11, visa application form, immigration forms, fill immigration forms online, free visa form filler, open source immigration forms, secure form tool, browser-based form, local storage, no uploads, privacy-first form tool">
    <meta name="robots" content="index, follow">
 
    <!-- Open Graph / Facebook -->
-   <meta property="og:title" content="Fillvisa - Free, Private Immigration Form Tools">
+   <meta property="og:title" content="Fillvisa - Free, Private, Open Source Immigration Form Tools">
    <meta property="og:description"
-      content="Fillvisa helps immigrants prepare official USCIS and visa PDFs in the browser - free, private, and built to make immigration paperwork easier for everyone.">
+      content="Fillvisa helps immigrants prepare official USCIS and visa PDFs in the browser - free, private, open source, and built to make immigration paperwork easier for everyone.">
    <meta property="og:url" content="https://fillvisa.com/">
    <meta property="og:type" content="website">
    <!-- <meta property="og:image" content="https://fillvisa.com/assets/og/home-cover.jpg"> -->
 
    <!-- Twitter -->
    <meta name="twitter:card" content="summary_large_image">
-   <meta name="twitter:title" content="Fillvisa - Free, Private Immigration Form Tools">
+   <meta name="twitter:title" content="Fillvisa - Free, Private, Open Source Immigration Form Tools">
    <meta name="twitter:description"
-      content="Prepare USCIS and visa forms in your browser with Fillvisa. Free for immigrants, privacy-first, no uploads, and no account required.">
+      content="Prepare USCIS and visa forms in your browser with Fillvisa. Free for immigrants, privacy-first, open source, no uploads, and no account required.">
    <!-- <meta name="twitter:image" content="https://fillvisa.com/assets/og/home-cover.jpg"> -->
 
    <!-- Canonical -->
    <link rel="canonical" href="https://fillvisa.com/">
-   <script src="./assets/js/seo-structured-data.js" defer></script>
+   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Browser-based tools for preparing immigration forms.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","@id":"https://fillvisa.com/#webpage","url":"https://fillvisa.com/","name":"Fillvisa - Free, Private, Open Source Immigration Form Tools","description":"Fillvisa helps immigrants prepare official USCIS and visa PDFs in the browser with free, privacy-first, open-source tools. No signup, no uploads, no Adobe.","inLanguage":"en","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
+
 
    <link rel="stylesheet" href="./assets/css/site-navbar.css?v=1">
+   <link rel="alternate" hreflang="en" href="https://fillvisa.com/">
+   <link rel="alternate" hreflang="es" href="https://fillvisa.com/es/">
+   <link rel="alternate" hreflang="x-default" href="https://fillvisa.com/">
+   <meta property="og:locale" content="en_US">
+   <meta property="og:locale:alternate" content="es_ES">
 </head>
 
 <body>
+   <!-- Generated by Eleventy. Edit site-src templates and content, then run npm run build. -->
    <!-- Navbar -->
    <header>
       <nav class="navbar navbar-expand-lg navbar-light w-100">
@@ -78,7 +103,7 @@
             <a class="navbar-brand" href="./">
                <img class="navbar-logo" src="./assets/images/logo/logo.svg" alt />
             </a>
-            <button class="navbar-toggler offcanvas-nav-btn" type="button" aria-label="Open navigation">
+            <button class="navbar-toggler offcanvas-nav-btn" type="button">
                <i class="bi bi-list"></i>
             </button>
             <div class="offcanvas offcanvas-start offcanvas-nav" style="width: 20rem">
@@ -91,310 +116,32 @@
                <div class="offcanvas-body pt-0 align-items-center">
 
                   <ul class="navbar-nav mx-auto align-items-lg-center">
-                     <li class="nav-item dropdown dropdown-fullwidth">
-                        <a class="nav-link dropdown-toggle" href="#" id="applicationsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Applications</a>
-                        <div class="dropdown-menu dropdown-mega-menu applications-menu" aria-labelledby="applicationsDropdown">
-                           <div class="px-4 py-3">
-                              <div class="mb-4">
-                                 <h3 class="mb-2">Start with your immigration goal</h3>
-                                 <p class="text-body-secondary mb-0">Choose an application to find the forms and steps for your immigration journey.</p>
-                              </div>
-                              <div class="row g-4">
-                                 <div class="col-lg-4 col-12">
-                                    <div class="border-bottom pb-2 mb-3"><h5 class="mb-0">Family &amp; Citizenship</h5></div>
-                                    <div>
-                                       <a class="application-menu-link" href="./applications/marriage-based-green-card.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
-  <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01L8 2.748zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143c.06.055.119.112.176.171a3.12 3.12 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">Adjustment of status</small>
-                                                <h6 class="mb-0">Marriage-based green card</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/petition-by-spouse.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-people" viewBox="0 0 16 16">
-  <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1h8Zm-7.978-1A.261.261 0 0 1 7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002a.274.274 0 0 1-.014.002H7.022ZM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM6.936 9.28a5.88 5.88 0 0 0-1.23-.247A7.35 7.35 0 0 0 5 9c-4 0-5 3-5 4 0 .667.333 1 1 1h4.216A2.238 2.238 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816ZM4.92 10A5.493 5.493 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0Zm3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">I-130 &amp; I-130A</small>
-                                                <h6 class="mb-0">Petition for a spouse</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/k-1.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
-  <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01L8 2.748zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143c.06.055.119.112.176.171a3.12 3.12 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">K-1</small>
-                                                <h6 class="mb-0">Fianc&#233;(e) visa</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/removal-of-conditions.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-shield-check" viewBox="0 0 16 16">
-  <path d="M5.338 1.59a61.44 61.44 0 0 0-2.837.856.481.481 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.725 10.725 0 0 0 2.287 2.233c.346.244.652.42.893.533.12.057.218.095.293.118a.55.55 0 0 0 .101.025.615.615 0 0 0 .1-.025c.076-.023.174-.061.294-.118.24-.113.547-.29.893-.533a10.726 10.726 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.651-.213-1.75-.56-2.837-.855C9.552 1.29 8.531 1.067 8 1.067c-.53 0-1.552.223-2.662.524zM5.072.56C6.157.265 7.31 0 8 0s1.843.265 2.928.56c1.11.3 2.229.655 2.887.87a1.54 1.54 0 0 1 1.044 1.262c.596 4.477-.787 7.795-2.465 9.99a11.775 11.775 0 0 1-2.517 2.453 7.159 7.159 0 0 1-1.048.625c-.28.132-.581.24-.829.24s-.548-.108-.829-.24a7.158 7.158 0 0 1-1.048-.625 11.777 11.777 0 0 1-2.517-2.453C1.928 10.487.545 7.169 1.141 2.692A1.54 1.54 0 0 1 2.185 1.43 62.456 62.456 0 0 1 5.072.56z"/>
-  <path d="M10.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">I-751</small>
-                                                <h6 class="mb-0">Remove conditions</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/citizenship.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-flag" viewBox="0 0 16 16">
-  <path d="M14.778.085A.5.5 0 0 1 15 .5V8a.5.5 0 0 1-.314.464L14.5 8l.186.464-.003.001-.006.003-.023.009a12.435 12.435 0 0 1-.397.15c-.264.095-.631.223-1.047.35-.816.252-1.879.523-2.71.523-.847 0-1.548-.28-2.158-.525l-.028-.01C7.68 8.71 7.14 8.5 6.5 8.5c-.7 0-1.638.23-2.437.477A19.626 19.626 0 0 0 3 9.342V15.5a.5.5 0 0 1-1 0V.5a.5.5 0 0 1 1 0v.282c.226-.079.496-.17.79-.26C4.606.272 5.67 0 6.5 0c.84 0 1.524.277 2.121.519l.043.018C9.286.788 9.828 1 10.5 1c.7 0 1.638-.23 2.437-.477a19.587 19.587 0 0 0 1.349-.476l.019-.007.004-.002h.001M14 1.221c-.22.078-.48.167-.766.255-.81.252-1.872.523-2.734.523-.886 0-1.592-.286-2.203-.534l-.008-.003C7.662 1.21 7.139 1 6.5 1c-.669 0-1.606.229-2.415.478A21.294 21.294 0 0 0 3 1.845v6.433c.22-.078.48-.167.766-.255C4.576 7.77 5.638 7.5 6.5 7.5c.847 0 1.548.28 2.158.525l.028.01C9.32 8.29 9.86 8.5 10.5 8.5c.668 0 1.606-.229 2.415-.478A21.317 21.317 0 0 0 14 7.655V1.222z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">N-400</small>
-                                                <h6 class="mb-0">Apply for citizenship</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                    </div>
-                                 </div>
-                                 <div class="col-lg-4 col-12">
-                                    <div class="border-bottom pb-2 mb-3"><h5 class="mb-0">Employment-Based Green Cards</h5></div>
-                                    <div>
-                                       <a class="application-menu-link" href="./applications/eb-1a.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-star" viewBox="0 0 16 16">
-  <path d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.565.565 0 0 0-.163-.505L1.71 6.745l4.052-.576a.525.525 0 0 0 .393-.288L8 2.223l1.847 3.658a.525.525 0 0 0 .393.288l4.052.575-2.906 2.77a.565.565 0 0 0-.163.506l.694 3.957-3.686-1.894a.503.503 0 0 0-.461 0z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">EB-1A</small>
-                                                <h6 class="mb-0">Extraordinary ability</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/eb-1b.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-book" viewBox="0 0 16 16">
-  <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">EB-1B</small>
-                                                <h6 class="mb-0">Professors &amp; researchers</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/eb-1c.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-building" viewBox="0 0 16 16">
-  <path d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1Zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1Zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1ZM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1ZM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1Zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1ZM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1Zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1Zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1Z"/>
-  <path d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V1Zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3V1Z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">EB-1C</small>
-                                                <h6 class="mb-0">Managers &amp; executives</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/eb-2.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-briefcase" viewBox="0 0 16 16">
-  <path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v8A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1h-3zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5zm1.886 6.914L15 7.151V12.5a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5V7.15l6.614 1.764a1.5 1.5 0 0 0 .772 0zM1.5 4h13a.5.5 0 0 1 .5.5v1.616L8.129 7.948a.5.5 0 0 1-.258 0L1 6.116V4.5a.5.5 0 0 1 .5-.5z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">EB-2</small>
-                                                <h6 class="mb-0">Employer-sponsored green card</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/eb-2-niw.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-globe" viewBox="0 0 16 16">
-  <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm7.5-6.923c-.67.204-1.335.82-1.887 1.855A7.97 7.97 0 0 0 5.145 4H7.5V1.077zM4.09 4a9.267 9.267 0 0 1 .64-1.539 6.7 6.7 0 0 1 .597-.933A7.025 7.025 0 0 0 2.255 4H4.09zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a6.958 6.958 0 0 0-.656 2.5h2.49zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5H4.847zM8.5 5v2.5h2.99a12.495 12.495 0 0 0-.337-2.5H8.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5H4.51zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5H8.5zM5.145 12c.138.386.295.744.468 1.068.552 1.035 1.218 1.65 1.887 1.855V12H5.145zm.182 2.472a6.696 6.696 0 0 1-.597-.933A9.268 9.268 0 0 1 4.09 12H2.255a7.024 7.024 0 0 0 3.072 2.472zM3.82 11a13.652 13.652 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5H3.82zm6.853 3.472A7.024 7.024 0 0 0 13.745 12H11.91a9.27 9.27 0 0 1-.64 1.539 6.688 6.688 0 0 1-.597.933zM8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855.173-.324.33-.682.468-1.068H8.5zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.65 13.65 0 0 1-.312 2.5zm2.802-3.5a6.959 6.959 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5h2.49zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7.024 7.024 0 0 0-3.072-2.472c.218.284.418.598.597.933zM10.855 4a7.966 7.966 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4h2.355z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">EB-2 NIW</small>
-                                                <h6 class="mb-0">National interest waiver</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/eb-3.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-tools" viewBox="0 0 16 16">
-  <path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3c0-.269-.035-.53-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814L1 0Zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708ZM3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026L3 11Z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">EB-3</small>
-                                                <h6 class="mb-0">Employer-sponsored green card</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/employment-based-adjustment-of-status.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-file-earmark-check" viewBox="0 0 16 16">
-  <path d="M10.854 7.854a.5.5 0 0 0-.708-.708L7.5 9.793 6.354 8.646a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0l3-3z"/>
-  <path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2zM9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5v2z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">I-485</small>
-                                                <h6 class="mb-0">Employment-based adjustment of status</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                    </div>
-                                 </div>
-                                 <div class="col-lg-4 col-12">
-                                    <div class="border-bottom pb-2 mb-3"><h5 class="mb-0">Work, Travel &amp; Status</h5></div>
-                                    <div>
-                                       <a class="application-menu-link" href="./applications/h-1b.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-person-workspace" viewBox="0 0 16 16">
-  <path d="M4 16s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1H4Zm4-5.95a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/>
-  <path d="M2 1a2 2 0 0 0-2 2v9.5A1.5 1.5 0 0 0 1.5 14h.653a5.373 5.373 0 0 1 1.066-2H1V3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v9h-2.219c.554.654.89 1.373 1.066 2h.653a1.5 1.5 0 0 0 1.5-1.5V3a2 2 0 0 0-2-2H2Z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">H-1B</small>
-                                                <h6 class="mb-0">Specialty occupation</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/o-1.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-award" viewBox="0 0 16 16">
-  <path d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68L9.669.864zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702 1.509.229z"/>
-  <path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1 4 11.794z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">O-1</small>
-                                                <h6 class="mb-0">Extraordinary ability or achievement</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/employment-authorization-document.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-person-badge" viewBox="0 0 16 16">
-  <path d="M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
-  <path d="M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0h-7zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492V2.5z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">I-765</small>
-                                                <h6 class="mb-0">Employment authorization</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/travel-document.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-airplane" viewBox="0 0 16 16">
-  <path d="M6.428 1.151C6.708.591 7.213 0 8 0s1.292.592 1.572 1.151C9.861 1.73 10 2.431 10 3v3.691l5.17 2.585a1.5 1.5 0 0 1 .83 1.342V12a.5.5 0 0 1-.582.493l-5.507-.918-.375 2.253 1.318 1.318A.5.5 0 0 1 10.5 16h-5a.5.5 0 0 1-.354-.854l1.319-1.318-.376-2.253-5.507.918A.5.5 0 0 1 0 12v-1.382a1.5 1.5 0 0 1 .83-1.342L6 6.691V3c0-.568.14-1.271.428-1.849Zm.894.448C7.111 2.02 7 2.569 7 3v4a.5.5 0 0 1-.276.447l-5.448 2.724a.5.5 0 0 0-.276.447v.792l5.418-.903a.5.5 0 0 1 .575.41l.5 3a.5.5 0 0 1-.14.437L6.708 15h2.586l-.647-.646a.5.5 0 0 1-.14-.436l.5-3a.5.5 0 0 1 .576-.411L15 11.41v-.792a.5.5 0 0 0-.276-.447L9.276 7.447A.5.5 0 0 1 9 7V3c0-.432-.11-.979-.322-1.401C8.458 1.159 8.213 1 8 1c-.213 0-.458.158-.678.599Z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">I-131</small>
-                                                <h6 class="mb-0">Travel document</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                       <a class="application-menu-link" href="./applications/extension-of-status.html">
-                                          <div class="application-menu-item">
-                                             <div class="application-menu-icon">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor" class="bi bi-calendar-plus" viewBox="0 0 16 16">
-  <path d="M8 7a.5.5 0 0 1 .5.5V9H10a.5.5 0 0 1 0 1H8.5v1.5a.5.5 0 0 1-1 0V10H6a.5.5 0 0 1 0-1h1.5V7.5A.5.5 0 0 1 8 7z"/>
-  <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4H1z"/>
-</svg>
-                                             </div>
-                                             <div class="application-menu-copy">
-                                                <small class="text-body">I-539</small>
-                                                <h6 class="mb-0">Extend your status</h6>
-                                             </div>
-                                          </div>
-                                       </a>
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="border-top mt-4 pt-3 d-flex flex-column flex-lg-row justify-content-between gap-3">
-                                 <a class="fw-semibold" href="./applications/">View all applications &rarr;</a>
-                                 <span class="text-body-secondary">Only need one form? <a href="./form/">Browse individual forms &rarr;</a></span>
-                              </div>
-                           </div>
-                        </div>
-                     </li>
+                     
 
+                     <li class="nav-item d-none">
+                        <a class="nav-link" href="./form/">Individual Forms</a>
+                     </li>
 
                      <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Products</a>
-                        <div class="dropdown-menu dropdown-menu-md" aria-labelledby="productsDropdown">
-                              <a class="dropdown-item mb-3 text-body" href="https://fillvisa.com/">
-                                 <div class="d-flex align-items-center">
-                                    <i class="bi bi-gift-fill fs-4 text-primary"></i>
-                                    <div class="ms-3 lh-1">
-                                       <h5 class="mb-1">Fillvisa Free</h5>
-                                       <p class="mb-0 fs-6">For individuals</p>
-                                    </div>
-                                 </div>
-                              </a>
-                              <a class="dropdown-item mb-3 text-body" href="https://plus.fillvisa.com/">
-                                 <div class="d-flex align-items-center">
-                                    <i class="bi bi-cloud-plus-fill fs-4 text-primary"></i>
-                                    <div class="ms-3 lh-1">
-                                       <h5 class="mb-1">
-                                       Fillvisa Plus <span class="text-primary ms-1" id="changelog"></span>
-                                          </h5>
-                                             <p class="mb-0 fs-6">For professionals</p>
-                                    </div>
-                                 </div>
-                              </a>
-                              <a class="dropdown-item mb-3 text-body" href="https://github.com/athos2113/fillvisa-os/">
-                                 <div class="d-flex align-items-center">
-                                    <i class="bi bi-github fs-4 text-primary"></i>
-                                    <div class="ms-3 lh-1">
-                                       <h5 class="mb-1">
-                                       Fillvisa OS <span class="text-primary ms-1" id="changelog"></span>
-                                          </h5>
-                                             <p class="mb-0 fs-6">Open source</p>
-                                    </div>
-                                 </div>
-                              </a>
-                        </div>
-                     </li>
-
+<a class="nav-link dropdown-toggle" href="#" id="formsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Forms</a>
+<ul class="dropdown-menu" aria-labelledby="formsDropdown">
+<li><a class="dropdown-item" href="./form/">All Forms</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="./form/adoption.html">Adoption-based</a></li>
+<li><a class="dropdown-item" href="./form/citizenship-naturalization.html">Citizenship &amp; Naturalization</a></li>
+<li><a class="dropdown-item" href="./form/employment.html">Employment-based</a></li>
+<li><a class="dropdown-item" href="./form/family.html">Family-based</a></li>
+<li><a class="dropdown-item" href="./form/green-card.html">Green-card based</a></li>
+<li><a class="dropdown-item" href="./form/humanitarian.html">Humanitarian-based</a></li>
+<li><a class="dropdown-item" href="./form/travel-visa.html">Travel &amp; Visa</a></li>
+<li><a class="dropdown-item" href="./form/web-form.html">Web Forms</a></li>
+<li><a class="dropdown-item" href="./form/pdf-form.html">PDF Forms</a></li>
+</ul></li>
 
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Resources</a>
                         <div class="dropdown-menu dropdown-menu-md" aria-labelledby="resourcesDropdown">
-                              <a class="dropdown-item mb-3 text-body" href="https://help.fillvisa.com/">
+                              <a class="dropdown-item mb-3 text-body" href="https://help.fillvisa.com/folders/fillvisa">
                                  <div class="d-flex align-items-center">
                                     <i class="bi bi-question-circle-fill fs-4 text-primary" aria-hidden="true"></i>
                                     <div class="ms-3 lh-1">
@@ -449,6 +196,44 @@
                               </a>
                         </div>
                      </li>
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Products</a>
+                        <div class="dropdown-menu dropdown-menu-md" aria-labelledby="productsDropdown">
+                              <a class="dropdown-item mb-3 text-body" href="https://fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-gift-fill fs-4 text-primary"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">Fillvisa Free</h5>
+                                       <p class="mb-0 fs-6">For individuals</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://plus.fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-cloud-plus-fill fs-4 text-primary"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       Fillvisa Plus <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">For professionals</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://github.com/athos2113/fillvisa-os/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-github fs-4 text-primary"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       Fillvisa OS <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">Open source</p>
+                                    </div>
+                                 </div>
+                              </a>
+                        </div>
+                     </li>
+
                      <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"
                            aria-expanded="false">About</a>
@@ -456,23 +241,40 @@
                            <li class="nav-item"><a class="nav-link" href="./about.html">Why</a></li>
                            <li class="nav-item"><a class="nav-link" href="./privacy.html">Privacy Policy</a></li>
                            <li class="nav-item"><a class="nav-link" href="./support.html">Support</a></li>
-                           <li class="nav-item"><a class="nav-link" href="./update.html">Update OS</a></li>
+<li class="nav-item"><a class="nav-link" href="./update.html">Update OS</a></li>
                         </ul>
                      </li>
+
                   </ul>
-                  <div class="mt-3 mt-lg-0 d-flex align-items-center">
-                     <a class="btn btn-primary" href="https://plus.fillvisa.com/">For Professionals &#128075;</a>
+                  <div class="mt-3 mt-lg-0 d-flex flex-wrap align-items-center gap-2">
+                     <div class="dropdown language-switcher d-inline-block">
+  <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Select language">
+    English
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item active" href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
+    <li><a class="dropdown-item" href="./es/" lang="es" hreflang="es">Español</a></li>
+  </ul>
+</div>
+
+                     <a class="btn btn-primary" href="https://plus.fillvisa.com/">For Professionals 👋</a>
                   </div>
                </div>
             </div>
          </div>
       </nav>
+
+      
+
    </header>
+
 
    <main>
       <div class="pattern-square"></div>
 
       <section class="home-hero pb-10" aria-labelledby="home-hero-title">
+
+         
          <div class="container pt-4">
                   <div class="d-flex justify-content-center d-none" id="fillvisa-os-update-banner" aria-live="polite">
                      <a href="./update.html"
@@ -484,9 +286,13 @@
                      </a>
                   </div>
          </div>
-         <div class="container home-hero-layout">
+<div class="container home-hero-layout">
             <div class="home-hero-copy">
-               <span class="d-inline-flex bg-primary bg-opacity-10 text-primary border border-primary rounded-pill px-3 py-2 mb-4 fs-6 lh-1">Open Source Edition</span>
+
+               <span class="d-inline-flex bg-primary bg-opacity-10 text-primary border border-primary rounded-pill px-3 py-2 mb-4 fs-6 lh-1">
+                  Open Source Edition
+               </span>
+
                <h1 id="home-hero-title">The free way to prepare your immigration forms</h1>
                <p class="lead">Prepare official USCIS and DS-160 in your browser. No Adobe, no signup, and no timeouts</p>
                <div class="home-hero-actions">
@@ -515,7 +321,7 @@
                </ul>
             </div>
             <div class="home-hero-art" aria-hidden="true">
-               <img src="immigration-approval-animated.svg" alt="" width="464" height="580" fetchpriority="high" />
+               <img src="./immigration-approval-animated.svg" alt="" width="464" height="580" fetchpriority="high" />
             </div>
          </div>
       </section>
@@ -530,15 +336,13 @@
             <div class="row mb-6">
                <div class="col-lg-5">
                   <div>
-                     <h2 class="mb-0">A free alternative to immigration tools that cost hundreds</h2>
+                     <h2 class="mb-0">A free, open-source alternative to immigration tools that cost hundreds</h2>
                   </div>
                </div>
                <div class="offset-xl-1 col-xl-6">
                   <div>
                      <p class="mb-0">
-                        Immigration paperwork is already stressful. Paying hundreds of dollars just to prepare a form
-                        should not be another barrier. Fillvisa keeps core form filling free, private, and accessible
-                        while making official PDFs easier to complete from any device.
+                        Immigration paperwork is already stressful. Paying hundreds of dollars just to prepare a form should not be another barrier. Fillvisa keeps core form filling free, private, open source, and accessible while making official PDFs easier to complete from any device.
                      </p>
                   </div>
                </div>
@@ -557,9 +361,7 @@
                      </div>
                      <div>
                         <h3>Guided autosave</h3>
-                        <p class="mb-0 text-primary-emphasis">Never lose your progress. Fillvisa saves every change
-                           automatically
-                           so you can pause anytime and resume right where you left off - no sessions, no timeouts.</p>
+                        <p class="mb-0 text-primary-emphasis">Never lose your progress. Fillvisa saves every change automatically so you can pause anytime and resume right where you left off - no sessions, no timeouts.</p>
                      </div>
                   </div>
                </div>
@@ -575,8 +377,7 @@
                      <div>
                         <h3>Privacy-first design</h3>
                         <p class="mb-0 text-success-emphasis">
-                           Your data never leaves your browser.
-                           Fillvisa runs on your device - no cloud sync, no accounts, and no form uploads.
+                           Your data never leaves your browser. Fillvisa runs on your device - no cloud sync, no accounts, and no form uploads.
                         </p>
                      </div>
                   </div>
@@ -623,8 +424,7 @@
                      </div>
                      <div>
                         <h3>Free for immigrants</h3>
-                        <p class="mb-0 text-info-emphasis">No subscriptions, no hidden form limits, and no paywall
-                           before download. Fillvisa exists to make immigration paperwork more accessible.</p>
+                        <p class="mb-0 text-info-emphasis">No subscriptions, no hidden form limits, and no paywall before download. Fillvisa exists to make immigration paperwork more accessible.</p>
                      </div>
                   </div>
                </div>
@@ -646,9 +446,8 @@
 
                      </div>
                      <div>
-                        <h3>Official PDF output</h3>
-                        <p class="mb-0 text-danger-emphasis">Complete your form once and get a perfectly formatted,
-                           ready-to-download USCIS PDF - no manual edits, no extra tools required.</p>
+                        <h3>Open-source transparency</h3>
+                        <p class="mb-0 text-danger-emphasis">Fillvisa OS lets anyone inspect, fork, and self-host the public form tools, so trust does not depend on marketing alone.</p>
                      </div>
                   </div>
                </div>
@@ -658,23 +457,22 @@
 
 
       <!-- Popular Forms -->
-      <section class="container py-lg-8 py-5 px-5">
+      <section class="container py-lg-8 py-5 px-5 my-5">
          <div class="row gy-4 mb-lg-8 mb-6">
             <div class="col-md-12 d-flex justify-content-between align-items-center">
                <h2 class="mb-0">Popular Forms</h2>
-               <a href="form/" class="text-primary fw-semibold small">See all →</a>
+               <a href="./form/" class="text-primary fw-semibold small">See all →</a>
             </div>
 
             
             
             <div class="col-md-4">
-               <a href="form/i-485/" class="card h-100 card-lift bg-gray-100">
+               <a href="./form/i-485/" class="card h-100 card-lift bg-gray-100">
                   <div class="card-body">
                      <h4>I-485</h4>
                      <p class="mb-1 text-primary">Adjustment of Status Package</p>
                      <p class="mb-0 text-muted small">
-                        Non-citizens use Form I-485 (Application to Register Permanent Residence or Adjust Status)
-                        to apply for permanent resident status and obtain a green card. 
+                        Non-citizens use Form I-485 (Application to Register Permanent Residence or Adjust Status) to apply for permanent resident status and obtain a green card. 
                      </p>
                   </div>
                </a>
@@ -683,40 +481,36 @@
             
             
             <div class="col-md-4">
-               <a href="form/usa-ds160/" class="card h-100 card-lift bg-gray-100">
+               <a href="./form/usa-ds160/" class="card h-100 card-lift bg-gray-100">
                   <div class="card-body">
                      <h4>DS-160</h4>
                      <p class="mb-1 text-primary">Online Nonimmigrant Visa Application</p>
                      <p class="mb-0 text-muted small">
-                        Travelers applying for a temporary U.S. visa must complete Form DS-160 online.
-                        It collects key personal and travel details and is submitted electronically before the visa
-                        interview.
+                        Travelers applying for a temporary U.S. visa must complete Form DS-160 online. It collects key personal and travel details and is submitted electronically before the visa interview.
                      </p>
                   </div>
                </a>
             </div>
 
             <div class="col-md-4">
-               <a href="form/n-400/" class="card h-100 card-lift bg-gray-100">
+               <a href="./form/n-400/" class="card h-100 card-lift bg-gray-100">
                   <div class="card-body">
                      <h4>N-400</h4>
                      <p class="mb-1 text-primary">Aliens Change of Address Card</p>
                      <p class="mb-0 text-muted small">
-                        Permanent residents use Form N-400 (Application for Naturalization)
-                         to apply for U.S. citizenship through naturalization.
+                        Permanent residents use Form N-400 (Application for Naturalization) to apply for U.S. citizenship through naturalization.
                      </p>
                   </div>
                </a>
             </div>
 
             <div class="col-md-4">
-               <a href="form/i-90/" class="card h-100 card-lift bg-gray-100">
+               <a href="./form/i-129/" class="card h-100 card-lift bg-gray-100">
                   <div class="card-body">
-                     <h4>I-90</h4>
-                     <p class="mb-1 text-primary">Green Card Renewal/Replacement Package</p>
+                     <h4>I-129</h4>
+                     <p class="mb-1 text-primary">Petition for a Nonimmigrant Worker</p>
                      <p class="mb-0 text-muted small">
-                        Permanent residents use Form I-90 (Application to Replace Permanent Resident Card)
-                        to replace or renew green card.
+                        Petitioners use this form to file on behalf of a nonimmigrant worker via H-1B, H-2A, H-2B, H-3, L-1, O-1, O-2, P-1, P-1S, P-2, P-2S, P-3, P-3S, Q-1 or R-1 nonimmigrant worker.
                      </p>
                   </div>
                </a>
@@ -724,12 +518,12 @@
 
 
             <div class="col-md-4">
-               <a href="form/ar-11/" class="card h-100 card-lift bg-gray-100">
+               <a href="./form/i-912/" class="card h-100 card-lift bg-gray-100">
                   <div class="card-body">
-                     <h4>AR-11</h4>
-                     <p class="mb-1 text-primary">Aliens Change of Address Card</p>
+                     <h4>I-912</h4>
+                     <p class="mb-1 text-primary">Request for Fee Waiver</p>
                      <p class="mb-0 text-muted small">
-                        Non-citizens use Form AR-11 to notify USCIS of an address change.
+                        Use this form to request a fee waiver (or submit a written request) for certain immigration forms and services based on a demonstrated inability to pay.
                      </p>
                   </div>
                </a>
@@ -737,13 +531,12 @@
 
 
             <div class="col-md-4">
-               <a href="form/g-1145/" class="card h-100 card-lift bg-gray-100">
+               <a href="./form/g-1145/" class="card h-100 card-lift bg-gray-100">
                   <div class="card-body">
                      <h4>G-1145</h4>
                      <p class="mb-1 text-primary">E-Notification of Application/Petition Acceptance</p>
                      <p class="mb-0 text-muted small">
-                        Applicants and petitioners use Form G-1145 to 
-                        request a text message and/or email when USCIS accepts their form.
+                        Applicants and petitioners use Form G-1145 to request a text message and/or email when USCIS accepts their form.
                      </p>
                   </div>
                </a>
@@ -753,69 +546,6 @@
          </div>
       </section>
 
-
-
-      <!-- With Fillvisa -->
-      <section class="container py-lg-8 py-5 px-5" data-cue="fadeIn">
-         <div class="container">
-            <div class="row">
-               <div class="col-lg-6 offset-lg-3 col-md-8 offset-md-2">
-                  <div class="text-center mb-xl-7 mb-5">
-                     <h2 class="mb-0">What Fillvisa makes possible</h2>
-                  </div>
-               </div>
-            </div>
-            <div class="row g-lg-7 gy-5">
-               <div class="col-lg-4 col-md-4">
-                  <div class="mb-5">
-                     <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none"
-                        class="bi bi-check-circle text-success" viewBox="0 0 24 24">
-                        <path d="M7.29417 12.9577L10.5048 16.1681L17.6729 9" stroke="currentColor" stroke-width="2.5"
-                           stroke-linecap="round" stroke-linejoin="round" />
-                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
-                     </svg>
-
-                  </div>
-
-                  <h4>Prepare forms without special software</h4>
-                  <p class="mb-0">No downloads, no Adobe Acrobat.
-                     Open a guided form in your browser, fill your details, and keep control of the final PDF.</p>
-               </div>
-               <div class="col-lg-4 col-md-4">
-                  <div class="mb-5">
-                     <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none"
-                        class="bi bi-check-circle text-success" viewBox="0 0 24 24">
-                        <path d="M7.29417 12.9577L10.5048 16.1681L17.6729 9" stroke="currentColor" stroke-width="2.5"
-                           stroke-linecap="round" stroke-linejoin="round" />
-                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
-                     </svg>
-
-                  </div>
-
-                  <h4>Keep sensitive data on your device</h4>
-                  <p class="mb-0">Fillvisa automatically saves your
-                     responses locally so you can pick up exactly where you left off - no account or upload needed.
-                  </p>
-               </div>
-               <div class="col-lg-4 col-md-4">
-                  <div class="mb-5">
-                     <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none"
-                        class="bi bi-check-circle text-success" viewBox="0 0 24 24">
-                        <path d="M7.29417 12.9577L10.5048 16.1681L17.6729 9" stroke="currentColor" stroke-width="2.5"
-                           stroke-linecap="round" stroke-linejoin="round" />
-                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
-                     </svg>
-
-                  </div>
-                  <h4>Download an official-format PDF</h4>
-                  <p class="mb-0">Once complete, download
-                     a perfectly formatted PDF matching the official USCIS layout - ready to print or submit.</p>
-
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- With Fillvisa end -->
 
 
 
@@ -861,8 +591,7 @@
                         </div>
 
                         <h3 class="h4">Fill Out Your Information</h3>
-                        <p class="mb-0">Answer simple, guided questions in your browser.
-                           Fillvisa auto-saves as you type - no lost progress, no software required.</p>
+                        <p class="mb-0">Answer simple, guided questions in your browser. Fillvisa auto-saves as you type - no lost progress, no software required.</p>
                      </div>
                   </div>
                   <div class="col-lg-4 col-md-6 col-12">
@@ -880,9 +609,8 @@
                            </span>
                         </div>
 
-                        <h3 class="h4">Review & Download</h3>
-                        <p class="mb-0">Preview your responses instantly and download a completed,
-                           USCIS-formatted PDF that matches the official layout.
+                        <h3 class="h4">Review &amp; Download</h3>
+                        <p class="mb-0">Preview your responses instantly and download a completed, USCIS-formatted PDF that matches the official layout.
                         </p>
                      </div>
                   </div>
@@ -902,8 +630,7 @@
                         </div>
 
                         <h3 class="h4">Print or Mail Your Form</h3>
-                        <p class="mb-0">Print the filled form, sign it, and mail it to the
-                           USCIS address listed for your case - or keep a digital copy for your records.</p>
+                        <p class="mb-0">Print the filled form, sign it, and mail it to the USCIS address listed for your case - or keep a digital copy for your records.</p>
                      </div>
                   </div>
                </div>
@@ -1033,8 +760,7 @@
                         </div>
                         <div class="ms-4">
                            <h4>Smart Form Checks</h4>
-                           <p class="mb-0">Same as the official form, but with built-in validation to catch mistakes
-                              instantly</p>
+                           <p class="mb-0">Same as the official form, but with built-in validation to catch mistakes instantly</p>
                         </div>
                      </div>
                   </div>
@@ -1044,6 +770,114 @@
       </section>
       <!--More features end-->
 
+
+      <!-- Open Source CTA start -->
+      <section class="container py-lg-8 py-5 px-5" data-cue="zoomIn">
+         <div class="bg-gray-900 rounded-3 overflow-hidden">
+            <div class="row align-items-center g-0">
+               <div class="offset-xl-1 col-xl-4 col-lg-5">
+                  <div class="p-5 p-lg-6 text-white">
+                     <small class="text-uppercase ls-md fw-semibold text-primary">Fillvisa Open Source</small>
+                     <h2 class="mt-3 mb-3 text-white-stable">Inspect the code. Run it yourself.</h2>
+                     <p class="lead mb-5 text-white-75">
+                        Fillvisa OS is the open-source edition of Fillvisa, giving you full access to the source code and the freedom to run it on your own infrastructure.
+
+                        <br><br>
+
+                        Inspect how it works, customize it to your needs, download the project, or self-host your own copy from GitHub.
+                     </p>
+                     <a class="btn btn-primary btn-lg" href="https://github.com/athos2113/fillvisa-os/" target="_blank"
+                        rel="noopener">
+                        View on GitHub
+                     </a>
+                  </div>
+               </div>
+               <div class="offset-xl-1 col-xl-5 col-lg-7">
+                  <div class="p-5 p-lg-6">
+                     <div class="open-source-visual-card rounded-3 p-4 p-lg-5 text-center">
+                        <svg class="open-source-github-illustration" viewBox="0 0 520 300" role="img"
+                           aria-labelledby="open-source-github-title open-source-github-desc"
+                           xmlns="http://www.w3.org/2000/svg">
+                           <title id="open-source-github-title">GitHub fork and clone illustration</title>
+                           <desc id="open-source-github-desc">A large GitHub logo connected to fork and clone actions.</desc>
+                           <defs>
+                              <linearGradient id="openSourceAccent" x1="84" y1="48" x2="424" y2="252"
+                                 gradientUnits="userSpaceOnUse">
+                                 <stop stop-color="#8b3dff" />
+                                 <stop offset="1" stop-color="#14e55e" />
+                              </lineargradient>
+                              <filter id="openSourceShadow" x="-20%" y="-20%" width="140%" height="140%">
+                                 <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#020617"
+                                    flood-opacity=".22" />
+                              </filter>
+                           </defs>
+
+                           <rect x="18" y="24" width="484" height="252" rx="28" fill="#0f172a" />
+                           <rect x="18.75" y="24.75" width="482.5" height="250.5" rx="27.25" fill="none"
+                              stroke="#334155" stroke-width="1.5" />
+
+                           <g opacity=".42">
+                              <path d="M82 91H438" stroke="#334155" stroke-width="2" stroke-linecap="round"
+                                 stroke-dasharray="8 12" />
+                              <path d="M82 210H438" stroke="#334155" stroke-width="2" stroke-linecap="round"
+                                 stroke-dasharray="8 12" />
+                           </g>
+
+                           <g filter="url(#openSourceShadow)">
+                              <circle cx="260" cy="150" r="74" fill="#f8fafc" />
+                              <path fill="#0f172a" transform="translate(188 78) scale(9)"
+                                 d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+                           </g>
+
+                           <path d="M186 149H120" stroke="url(#openSourceAccent)" stroke-width="8"
+                              stroke-linecap="round" />
+                           <path d="M334 149H400" stroke="url(#openSourceAccent)" stroke-width="8"
+                              stroke-linecap="round" />
+                           <path d="M120 150V88" stroke="url(#openSourceAccent)" stroke-width="8"
+                              stroke-linecap="round" />
+                           <path d="M400 150V214" stroke="url(#openSourceAccent)" stroke-width="8"
+                              stroke-linecap="round" />
+                           <circle cx="120" cy="88" r="18" fill="#8b3dff" />
+                           <circle cx="120" cy="150" r="16" fill="#14e55e" />
+                           <circle cx="400" cy="150" r="16" fill="#8b3dff" />
+                           <circle cx="400" cy="214" r="18" fill="#14e55e" />
+
+                           <g>
+                              <rect x="58" y="57" width="112" height="44" rx="14" fill="#1e293b"
+                                 stroke="#475569" />
+                              <path d="M92 78H78v14" fill="none" stroke="#f8fafc" stroke-width="5"
+                                 stroke-linecap="round" stroke-linejoin="round" />
+                              <path d="M78 92l18-18" fill="none" stroke="#f8fafc" stroke-width="5"
+                                 stroke-linecap="round" stroke-linejoin="round" />
+                              <text x="108" y="85" fill="#f8fafc" font-family="Public Sans, Arial, sans-serif"
+                                 font-size="16" font-weight="700">Fork</text>
+                           </g>
+
+                           <g>
+                              <rect x="348" y="199" width="124" height="44" rx="14" fill="#1e293b"
+                                 stroke="#475569" />
+                              <path d="M383 218v14" fill="none" stroke="#f8fafc" stroke-width="5"
+                                 stroke-linecap="round" />
+                              <path d="M375 224l8 8 8-8" fill="none" stroke="#f8fafc" stroke-width="5"
+                                 stroke-linecap="round" stroke-linejoin="round" />
+                              <path d="M373 237h20" fill="none" stroke="#f8fafc" stroke-width="5"
+                                 stroke-linecap="round" />
+                              <text x="407" y="226" fill="#f8fafc" font-family="Public Sans, Arial, sans-serif"
+                                 font-size="16" font-weight="700">Clone</text>
+                           </g>
+
+                           <rect x="164" y="226" width="192" height="28" rx="14" fill="#020617" opacity=".84" />
+                           <circle cx="183" cy="240" r="4" fill="#14e55e" />
+                           <path d="M198 240H330" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"
+                              stroke-dasharray="28 12" />
+                        </svg>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Open Source CTA end -->
 
 
       <!--Testimonials start-->
@@ -1060,8 +894,7 @@
                   </div>
                   <div class="d-flex flex-column gap-3 mx-lg-8">
                      <h2 class="mb-0 display-5">Trusted by people trying to move forward</h2>
-                     <p class="mb-0 lead">People come to Fillvisa for the same reasons: it is free, private, and calmer
-                        than wrestling with PDFs or paying hundreds before they know what they need.</p>
+                     <p class="mb-0 lead">People come to Fillvisa for the same reasons: it is free, private, and calmer than wrestling with PDFs or paying hundreds before they know what they need.</p>
                   </div>
                </div>
             </div>
@@ -1070,8 +903,7 @@
             <div class="col-lg-4 col-md-6 col-12 flex-column d-flex gap-4 gap-md-6 mt-lg-8" data-cue="slideInLeft">
                <div class="card bg-light card-lift">
                   <div class="card-body text-body">
-                     <p class="mb-0">"I expected another paywall, but Fillvisa let me finish and download my form for
-                        free. That mattered a lot."</p>
+                     <p class="mb-0">&quot;I expected another paywall, but Fillvisa let me finish and download my form for free. That mattered a lot.&quot;</p>
                      <div class="mt-4 lh-1">
                         <h5 class="mb-0">Naveen S.</h5>
                         <small>Family-based applicant</small>
@@ -1080,8 +912,7 @@
                </div>
                <div class="card bg-light card-lift">
                   <div class="card-body text-body">
-                     <p class="mb-0">"I used it for my parents' applications. The autosave made it much less stressful
-                        because we could pause and come back later."</p>
+                     <p class="mb-0">&quot;I used it for my parents&#39; applications. The autosave made it much less stressful because we could pause and come back later.&quot;</p>
                      <div class="mt-4 lh-1">
                         <h5 class="mb-0">Isha M.</h5>
                         <small>New York, USA</small>
@@ -1092,8 +923,7 @@
             <div class="col-lg-4 col-md-6 col-12 flex-column d-flex gap-4 gap-md-6" data-cue="zoomIn">
                <div class="card bg-light card-lift">
                   <div class="card-body text-body">
-                     <p class="mb-0">"I liked that I did not have to create an account or upload private immigration
-                        details. It felt simple and safer."</p>
+                     <p class="mb-0">&quot;I liked that I did not have to create an account or upload private immigration details. It felt simple and safer.&quot;</p>
                      <div class="mt-4 lh-1">
                         <h5 class="mb-0">Swati S.</h5>
                         <small>Travel visa applicant</small>
@@ -1102,8 +932,7 @@
                </div>
                <div class="card bg-light card-lift">
                   <div class="card-body text-body">
-                     <p class="mb-0">"The official PDF kept fighting me. Fillvisa gave me a cleaner way to answer
-                        everything and review before printing."</p>
+                     <p class="mb-0">&quot;The official PDF kept fighting me. Fillvisa gave me a cleaner way to answer everything and review before printing.&quot;</p>
                      <div class="mt-4 lh-1">
                         <h5 class="mb-0">Adnan R.</h5>
                         <small>DS-160 user</small>
@@ -1115,8 +944,7 @@
                data-cue="slideInRight">
                <div class="card bg-light card-lift">
                   <div class="card-body text-body">
-                     <p class="mb-0">"Other tools wanted hundreds of dollars before I even understood the process.
-                        Fillvisa helped me get organized first."</p>
+                     <p class="mb-0">&quot;Other tools wanted hundreds of dollars before I even understood the process. Fillvisa helped me get organized first.&quot;</p>
                      <div class="mt-4 lh-1">
                         <h5 class="mb-0">Anirudh K.</h5>
                         <small>Green card renewal</small>
@@ -1125,8 +953,7 @@
                </div>
                <div class="card bg-light card-lift">
                   <div class="card-body text-body">
-                     <p class="mb-0">"I could explain the form to my spouse without jumping between PDF fields.
-                        The browser flow made the whole thing clearer."</p>
+                     <p class="mb-0">&quot;I could explain the form to my spouse without jumping between PDF fields. The browser flow made the whole thing clearer.&quot;</p>
                      <div class="mt-4 lh-1">
                         <h5 class="mb-0">Arjun H.</h5>
                         <small>Family immigration user</small>
@@ -1146,10 +973,7 @@
                   <div class="text-center mb-7 pb-2">
                      <h2 class="mb-3 display-5">Immigration made easier across more pathways</h2>
                      <p class="mb-0 lead">
-                        Behind every form is a person, a family, an employer, or a future being planned.
-                        Fillvisa started with the forms people need most, and our vision is to make reliable,
-                        privacy-first form tools available across family, travel, citizenship, humanitarian, and
-                        employment-based immigration.
+                        Behind every form is a person, a family, an employer, or a future being planned. Fillvisa started with the forms people need most, and our vision is to make reliable, privacy-first form tools available across family, travel, citizenship, humanitarian, and employment-based immigration.
                      </p>
                   </div>
                </div>
@@ -1261,9 +1085,7 @@
                         <div class="d-flex flex-column gap-4 p-6 p-xl-0">
                            <div>
                               <h2 class="text-white-stable">Building immigration workflows for professionals too?</h2>
-                              <p class="mb-0 me-lg-8">Fillvisa stays free for immigrants. Fillvisa Plus helps
-                                 professionals handle complex packets, client collaboration, and expanding
-                                 employment-based workflows from EB-1 through EB-5.</p>
+                              <p class="mb-0 me-lg-8">Fillvisa stays free for immigrants. Fillvisa Plus helps professionals handle complex packets, client collaboration, and expanding employment-based workflows from EB-1 through EB-5.</p>
                            </div>
                            <div>
                               <a href="https://plus.fillvisa.com/" target="_blank" class="btn btn-primary">
@@ -1338,13 +1160,13 @@
                <div class="text-center mb-xl-7 mb-5">
                   <h2 class="h1 mb-3">Recent Changelog</h2>
                   <p class="mb-0">
-                     Features and improvements we've shipped.
+                     Features and improvements we&#39;ve shipped.
                   </p>
                </div>
                </div>
 
                <div class="col-12">
-               <div id="changelog-list">
+               <div lang="en" id="changelog-list">
                   <!-- dynamic posts go here -->
                </div>
                </div>
@@ -1357,28 +1179,16 @@
             const FEED_URL = "https://changelog.fillvisa.com/feed.json";
             const MAX_POSTS = 5;
 
-            // Feed strings are plain text, never HTML. Invalid links stay non-clickable.
-            function feedText(value, fallback = "") {
-               const text = typeof value === "string" ? value : fallback;
-               const decoder = document.createElement("textarea");
-               // Parse only individual character references, never feed markup.
-               // Decoded output must still be assigned through textContent.
-               return text.replace(/&(?:#[0-9]+|#x[0-9a-f]+|[a-z][a-z0-9]+);/gi, entity => {
-                  decoder.innerHTML = entity;
-                  return decoder.value;
-               });
+            function decodeHtmlEntities(str = "") {
+               const txt = document.createElement("textarea");
+               txt.innerHTML = str;
+               return txt.value;
             }
 
-            function setFeedLink(link, value, origin) {
-               try {
-                  if (typeof value !== "string" || !value.trim()) return;
-                  const url = new URL(value, origin);
-                  if (url.origin !== origin || url.protocol !== "https:" || url.username || url.password) return;
-                  link.href = url.href;
-                  if (link.target === "_blank") link.rel = "noopener noreferrer";
-               } catch (_) {
-                  // Malformed feed URLs must not become navigation targets.
-               }
+            function stripHtml(html = "") {
+               const div = document.createElement("div");
+               div.innerHTML = html;
+               return div.textContent || div.innerText || "";
             }
 
             function getRecentDate(item) {
@@ -1392,7 +1202,7 @@
             }
 
             function formatHumanDate(date) {
-               if (!date || Number.isNaN(date.getTime())) return "";
+               if (!date) return "";
                return new Intl.DateTimeFormat("en-US", {
                   day: "numeric",
                   month: "short",
@@ -1418,44 +1228,46 @@
                if (!items || !items.length) {
                   container.innerHTML = `
                   <div class="text-center py-5">
-                     <p class="mb-0 text-muted">No changelog posts found.</p>
+                     <p class="mb-0 text-muted">${homeMessages.no_changelog_posts_found}</p>
                   </div>
                   `;
                   return;
                }
 
-               const fragment = document.createDocumentFragment();
-               items.forEach(item => {
-                  const article = document.createElement("article");
-                  article.className = "row d-flex align-items-center justify-content-center mb-7 mb-md-5";
-                  // Only fixed, application-owned markup belongs in this template.
-                  article.innerHTML = `
+               container.innerHTML = items.map(item => {
+                  const title = decodeHtmlEntities(item.title || homeMessages.untitled);
+                  const summary = decodeHtmlEntities(stripHtml(item.summary || ""));
+                  const tag = item.tags && item.tags.length ? item.tags[0] : homeMessages.update;
+                  const badgeClass = getBadgeClass(tag);
+                  const recentDate = getRecentDate(item);
+                  const formattedDate = formatHumanDate(recentDate);
+
+                  return `
+                  <article class="row d-flex align-items-center justify-content-center mb-7 mb-md-5">
                      <div class="col-lg-7 col-xl-7 col-md-12 col-12">
                         <div class="ms-lg-4">
-                           <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
-                              <a class="badge rounded-pill text-uppercase text-decoration-none"></a>
-                              <small class="text-muted"></small>
-                           </div>
-                           <div class="mb-4">
-                              <h3 class="lh-base h4 mb-2"><a class="text-reset text-decoration-none"></a></h3>
-                              <p class="mb-0"></p>
-                           </div>
+                        <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
+                           <a href="${item.url}" class="badge ${badgeClass} rounded-pill text-uppercase text-decoration-none">
+                              ${tag}
+                           </a>
+                           ${formattedDate ? `<small class="text-muted">${formattedDate}</small>` : ""}
                         </div>
-                     </div>`;
-                  const tag = feedText(item.tags?.[0], "Update");
-                  const badge = article.querySelector(".badge");
-                  badge.classList.add(...getBadgeClass(tag).split(" "));
-                  badge.textContent = tag;
-                  article.querySelector("h3 a").textContent = feedText(item.title, "Untitled");
-                  // JSON Feed summary/content_text are plain text; do not parse HTML.
-                  article.querySelector("p").textContent = feedText(item.summary, feedText(item.content_text));
-                  const date = article.querySelector("small");
-                  date.textContent = formatHumanDate(getRecentDate(item));
-                  date.hidden = !date.textContent;
-                  article.querySelectorAll("a").forEach(link => setFeedLink(link, item.url, "https://changelog.fillvisa.com"));
-                  fragment.append(article);
-               });
-               container.replaceChildren(fragment);
+
+                        <div class="mb-4">
+                           <h3 class="lh-base h4 mb-2">
+                              <a href="${item.url}" class="text-reset text-decoration-none">
+                              ${title}
+                              </a>
+                           </h3>
+                           <p class="mb-0">
+                              ${summary}
+                           </p>
+                        </div>
+                        </div>
+                     </div>
+                  </article>
+                  `;
+               }).join("");
             }
 
             async function loadChangelog() {
@@ -1463,7 +1275,7 @@
 
                container.innerHTML = `
                   <div class="text-center py-5">
-                  <p class="mb-0 text-muted">Loading changelog...</p>
+                  <p class="mb-0 text-muted">${homeMessages.loading_changelog}</p>
                   </div>
                `;
 
@@ -1488,7 +1300,7 @@
                   console.error("Error loading changelog:", error);
                   container.innerHTML = `
                   <div class="text-center py-5">
-                     <p class="mb-0 text-muted">Unable to load changelog right now.</p>
+                     <p class="mb-0 text-muted">${homeMessages.unable_to_load_changelog_right_now}</p>
                   </div>
                   `;
                }
@@ -1518,7 +1330,7 @@
 
             <!-- Dynamic Blog Cards -->
             <div class="table-responsive-lg">
-               <div id="recent-posts" class="row g-5 flex-nowrap pb-4 pb-lg-0 me-5 me-lg-0">
+               <div lang="en" id="recent-posts" class="row g-5 flex-nowrap pb-4 pb-lg-0 me-5 me-lg-0">
                   <!-- Posts will load here -->
                </div>
             </div>
@@ -1571,11 +1383,7 @@
                         <div id="collapseOne" class="accordion-collapse collapse show"
                            data-bs-parent="#accordionExample">
                            <div class="mt-3">
-                              Yes. Fillvisa core form filling is free for immigrants.
-                              No subscriptions, no hidden form limits, and no paywall before download.
-                              We fund the mission by building <a href="https://plus.fillvisa.com/" target="_blank">paid
-                                 professional workflows</a> for firms and preparers, so individuals can keep using the
-                              public tools for free.
+                              Yes. Fillvisa core form filling is free for immigrants. No subscriptions, no hidden form limits, and no paywall before download. We fund the mission by building <a href="https://plus.fillvisa.com/" target="_blank">paid professional workflows</a> for firms and preparers, so individuals can keep using the public tools for free.
                            </div>
                         </div>
                      </div>
@@ -1591,9 +1399,22 @@
                         </h2>
                         <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                            <div class="mt-3">
-                              Yes. Fillvisa helps you prepare official forms, but it does not submit applications for
-                              you or provide legal advice. You review the completed PDF, sign where required, and submit
-                              it yourself, so you stay in control.
+                              Yes. Fillvisa helps you prepare official forms, but it does not submit applications for you or provide legal advice. You review the completed PDF, sign where required, and submit it yourself, so you stay in control.
+                           </div>
+                        </div>
+                     </div>
+                     <div class="border mb-2 rounded-3 p-3">
+                        <h2 class="h5 mb-0">
+                           <a href="#" class="text-reset d-flex justify-content-between align-items-center"
+                              data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                              aria-controls="collapseThree">
+                              Is Fillvisa open source?
+                              <span class="chevron-arrow"><i class="bi bi-chevron-down"></i></span>
+                           </a>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                           <div class="mt-3">
+                              Yes. Fillvisa OS is the open-source edition of our browser-based public form tools. You can inspect the code, download it, fork it, or self-host your own copy. Fillvisa.com remains the easiest hosted version for most people.
                            </div>
                         </div>
                      </div>
@@ -1608,9 +1429,7 @@
                         </h2>
                         <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                            <div class="mt-3">
-                              Yes - your form answers stay in your browser. Fillvisa is a static,
-                              frontend-only tool for public forms, with no account database for your answers.
-                              Your progress is stored locally on your device and can be cleared anytime.
+                              Yes - your form answers stay in your browser. Fillvisa is a static, frontend-only tool for public forms, with no account database for your answers. Your progress is stored locally on your device and can be cleared anytime.
                               <a href="https://fillvisa.com/privacy">Read more</a>
                            </div>
                         </div>
@@ -1626,9 +1445,7 @@
                         </h2>
                         <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                            <div class="mt-3">
-                              Absolutely. Many people use Fillvisa while helping parents, spouses, or children prepare
-                              paperwork. You can reuse repeated details where supported and review every answer before
-                              downloading.
+                              Absolutely. Many people use Fillvisa while helping parents, spouses, or children prepare paperwork. You can reuse repeated details where supported and review every answer before downloading.
                            </div>
                         </div>
                      </div>
@@ -1658,8 +1475,7 @@
                         </h2>
                         <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                            <div class="mt-3">
-                              We support popular family, travel, citizenship, humanitarian, and USCIS PDF forms today,
-                              and we are expanding toward employment-based categories through Fillvisa Plus. Check out
+                              We support popular family, travel, citizenship, humanitarian, and USCIS PDF forms today, and we are expanding toward employment-based categories through Fillvisa Plus. Check out
                               <a href="https://fillvisa.com/form/">our forms</a>.
                            </div>
                         </div>
@@ -1673,6 +1489,177 @@
       <!-- FAQ End -->
 
 
+
+      
+      <!-- Seen on start -->
+      <style>
+         .directory-carousel{
+            overflow:hidden;
+            position:relative;
+         }
+
+         .directory-track{
+            display:flex;
+            align-items:center;
+            gap:60px;
+            width:max-content;
+            animation: scrollDirectory 30s linear infinite;
+         }
+
+         .directory-item img{
+            height:3rem;
+            opacity:0.6;
+            transition: all .25s ease;
+            filter: grayscale(100%);
+         }
+
+         .directory-item:hover img{
+            opacity:1;
+            filter: grayscale(0%);
+            transform: scale(1.05);
+         }
+
+         @keyframes scrollDirectory{
+            from{
+               transform:translateX(0);
+            }
+            to{
+               transform:translateX(-50%);
+            }
+         }
+
+         /* pause on hover */
+         .directory-carousel:hover .directory-track{
+            animation-play-state:paused;
+         }
+      </style>
+
+      <section class="py-5 bg-body-tertiary">
+         <div class="container-fluid">
+
+            <div class="text-center mb-4">
+               <p class="text-muted small text-uppercase mb-0">
+                  Featured on
+               </p>
+            </div>
+
+            <div class="directory-carousel">
+               <div class="directory-track">
+
+                  <!-- SaaSHub -->
+                  <a href='https://www.saashub.com/filllvisa?utm_source=badge&utm_campaign=badge&utm_content=filllvisa&badge_variant=color&badge_kind=approved' target='_blank' class="directory-item">
+                     <img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="Filllvisa badge" />
+                  </a>
+
+                  <!-- Spot Startups -->
+                  <a href="https://spotstartups.com/details?slug=fill-uscis-forms-instantly---free-private-and-100-online" class="directory-item">
+                     <img src="https://spotstartups.com/badges/spotstartups.com_badge_dark.svg">
+                  </a>
+
+                  <!-- Peerlist -->
+                  <a href="https://peerlist.io/junaid_97/project/fillvisa" class="directory-item">
+                     <img src="https://peerlist.io/api/v1/projects/embed/PRJHEOGAB8MQDBP6O1BR6EGJOOP778?showUpvote=false&theme=dark">
+                  </a>
+
+                  <!-- Fazier -->
+                  <a href="https://fazier.com/launches/fillvisa.com" target="_blank" rel="" class="directory-item">
+                     <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light"  alt="Fazier badge" />
+                  </a>
+
+                  <!-- Postmake.io -->
+                  <a href="https://postmake.io/submit" class="directory-item">
+                     <img src="https://postmake.io/postmake_badge_light.png">
+                  </a>
+
+                  <!-- Foundry -->
+                  <a href="https://www.foundrlist.com/product/fillvisa" target="_blank" rel="nofollow noopener noreferrer"  class="directory-item">
+                     <img src="https://www.foundrlist.com/api/badge/fillvisa" alt="Live on FoundrList" />
+                  </a>
+
+                  <!-- Open Launch -->
+                  <a href="https://open-launch.com/projects/fillvisa" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://open-launch.com/api/badge/8c192a60-497b-483b-bed7-a7cd9d86d905/featured-light.svg" alt="Featured on Open-Launch" />
+                  </a>
+
+                  <!-- 12 Tools -->
+                  <a href="https://twelve.tools" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://twelve.tools/badge1-dark.svg" alt="Featured on Twelve Tools">
+                  </a>
+
+                  <!-- Wired Business -->
+                  <a href="https://wired.business" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://wired.business/badge1-light.svg" alt="Featured on Wired Business">
+                  </a>
+
+                  <!--web-review.com -->
+                  <a href="https://web-review.com" target="_blank" rel="nofollow noopener noreferrer"  class="directory-item">
+	                  <img src="https://web-review.com/badge.png" alt="Featured on Web Review" />
+                  </a>
+
+                  <!-- Saas Bison -->
+                  <a href="http://saasbison.com" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="http://saasbison.com/badge.png" alt="Featured on SaaSBison" />
+                  </a>
+
+                  <!-- Neeed Directory -->
+                  <a href="https://neeed.directory/products/fillvisa" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://neeed.directory/badges/neeed-badge-light.svg" alt="Featured on neeed.directory" />
+                  </a>
+
+                  <!-- Newtool -->
+                  <a href="https://newtool.site/item/fillvisa" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://newtool.site/badges/newtool-light.svg" alt="Featured on NewTool.site" height = "54px" width = "auto" />
+                  </a>
+
+                  <!-- Startupfa.me -->
+                  <a href="https://startupfa.me/s/fillvisa.com-375?utm_source=fillvisa.com" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://startupfa.me/badges/featured-badge.webp" alt="Fillvisa - Featured on Startup Fame" />
+                  </a>
+
+                  <!-- SaaSTool -->
+                  <a href="https://saastool.site/item/fillvisa" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://saastool.site/badges/saastool-light.svg" alt="Featured on SaaSTool.site" />
+                  </a>
+
+                  <!-- turbo0 -->
+                  <a href="https://turbo0.com/item/fillvisa" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://img.turbo0.com/badge-listed-light.svg" alt="Listed on Turbo0" />
+                  </a>
+
+                  <!-- Openhunts -->
+                  <a href="https://openhunts.com" target="_blank" title="OpenHunts Club" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img alt="OpenHunts Club Member" height="105" src="https://cdn.openhunts.com/badges/club.webp">
+                  </a>
+
+
+                  <!-- Next Gen Tools -->
+                  <a href="https://www.nxgntools.com/tools/fillvisa?utm_source=fillvisa" target="_blank" rel="nofollow noopener noreferrer" class="directory-item">
+                     <img src="https://www.nxgntools.com/api/embed/fillvisa?type=FEATURED_ON&hideUpvotes=true" alt="Featured on NextGen Tools" />
+                  </a>
+
+
+                  <!-- LaunchIgniter -->
+                  <a href="https://launchigniter.com/product/fillvisa?ref=badge-fillvisa" target="_blank" class="directory-item">
+                     <img src="https://launchigniter.com/api/badge/fillvisa?theme=light" alt="Featured on LaunchIgniter"/>
+                  </a>
+
+                  <!-- Shipstry -->
+                  <a href="https://shipstry.com" target="_blank" rel="noopener noreferrer" class="directory-item">
+                     <img src="https://shipstry.com/badges/featured.svg" alt="Featured on Shipstry">
+                  </a>
+
+
+                  <!-- Superlaunch -->
+                  <a href="https://www.superlaun.ch/products/2439" target="_blank" rel="noopener" class="directory-item">
+                     <Image src="https://www.superlaun.ch/badge.png" alt="Featured on Super Launch"/>
+                  </a>
+
+               </div>
+            </div>
+
+         </div>
+      </section>
+      <!-- Seen on end -->
 
     
 
@@ -1702,14 +1689,14 @@
                               <li class="mb-2">
                                  <a href="./" class="text-decoration-none text-reset">Home</a>
                               </li>
-                               <li class="mb-2">
-                                  <a href="form/" class="text-decoration-none text-reset">All Forms</a>
+                              <li class="mb-2">
+                                  <a href="./form/" class="text-decoration-none text-reset">All Forms</a>
                                </li>
                               <li class="mb-2">
                                  <a href="https://plus.fillvisa.com/" class="text-decoration-none text-reset">Fillvisa Plus</a>
                               </li>
                               <li class="mb-2">
-                                 <a href="support.html" class="text-decoration-none text-reset">❤️ Support</a>
+                                 <a href="./support.html" class="text-decoration-none text-reset">❤️ Support</a>
                               </li>
                               <li class="mb-2">
                                  <a href="https://blog.fillvisa.com/" target="_blank"
@@ -1720,7 +1707,7 @@
                                     class="text-decoration-none text-reset">Help Center</a>
                               </li>
                               <li class="mb-2">
-                                 <a href="about.html" class="text-decoration-none text-reset">About</a>
+                                 <a href="./about.html" class="text-decoration-none text-reset">About</a>
                               </li>
                            </ul>
                         </div>
@@ -1741,22 +1728,20 @@
                         <div class="collapse d-lg-block" id="collapseAccounts">
                            <ul class="list-unstyled mb-0 py-3 py-lg-0">
                               <li class="mb-2">
-                                 <a href="form/green-card.html" class="text-decoration-none text-reset">Green-card
-                                    Based</a>
+                                 <a href="./form/green-card.html" class="text-decoration-none text-reset">Green-card Based</a>
                               </li>
                               <li class="mb-2">
-                                 <a href="form/travel-visa.html" class="text-decoration-none text-reset">Travel &
-                                    Visa</a>
+                                 <a href="./form/travel-visa.html" class="text-decoration-none text-reset">Travel &amp; Visa</a>
                               </li>
                               <li class="mb-2">
-                                 <a href="form/adoption.html" class="text-decoration-none text-reset">Adoption-Based</a>
+                                 <a href="./form/adoption.html" class="text-decoration-none text-reset">Adoption-Based</a>
                               </li>
                               <li class="mb-2">
-                                 <a href="form/citizenship-naturalization.html"
-                                    class="text-decoration-none text-reset">Citizenship & Naturalization based</a>
+                                 <a href="./form/citizenship-naturalization.html"
+                                    class="text-decoration-none text-reset">Citizenship &amp; Naturalization based</a>
                               </li>
                               <li class="mb-2">
-                                 <a href="form/pdf-form.html" class="text-decoration-none text-reset">PDF-Based</a>
+                                 <a href="./form/pdf-form.html" class="text-decoration-none text-reset">PDF-Based</a>
                               </li>
                            </ul>
                         </div>
@@ -1829,10 +1814,9 @@
                </div>
             </div>
             <div class="col-lg-3 col-12">
-               <div class="me-7">
+               <div class="me-7" data-os-brand>
                   <h4 class="mb-4">Fillvisa</h4>
-                  <p class="text-body-secondary">Free, privacy-first tools that make immigration paperwork easier and
-                     more accessible.</p>
+                  <p class="text-body-secondary">Free, open-source, privacy-first tools that make immigration paperwork easier and more accessible.</p>
                </div>
             </div>
          </div>
@@ -1841,9 +1825,19 @@
          <div class="row align-items-center">
             <div class="col-md-3">
                <a class="mb-4 mb-lg-0 d-block text-inverse" href="./"><img class="navbar-logo"
-                     src="assets/images/logo/logo.svg" alt="" /></a>
+                     src="./assets/images/logo/logo.svg" alt="" /></a>
             </div>
-            <div class="col-md-9 col-lg-6">
+            <div class="col-md-9 col-lg-6 mb-3 mb-lg-0 d-flex justify-content-md-end justify-content-lg-center">
+               <div class="dropdown language-switcher d-inline-block">
+  <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Select language">
+    English
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item active" href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
+    <li><a class="dropdown-item" href="./es/" lang="es" hreflang="es">Español</a></li>
+  </ul>
+</div>
+
             </div>
             <div class="col-lg-3">
                <div class="text-lg-end d-flex align-items-center justify-content-lg-end">
@@ -1899,6 +1893,9 @@
       </div>
    </footer>
 
+<script src="./assets/js/utils.js"></script>
+
+
 
    <div class="btn-scroll-top">
       <svg class="progress-square svg-content" width="100%" height="100%" viewBox="0 0 40 40">
@@ -1916,7 +1913,6 @@
 
          try {
             const res = await fetch(feedUrl);
-            if (!res.ok) throw new Error("Failed to fetch blog feed");
             const data = await res.json();
 
             const items = (data.items || []).sort(
@@ -1924,63 +1920,46 @@
             );
             const top3 = items.slice(0, 3);
 
-            const fragment = document.createDocumentFragment();
-            top3.forEach(item => {
-               const article = document.createElement("article");
-               article.className = "col-lg-4 col-md-6 col-12";
-               article.innerHTML = `
-                  <a target="_blank" class="badge bg-primary-subtle text-primary-emphasis rounded-pill text-uppercase"></a>
-                  <h3 class="my-3 lh-base h4"><a target="_blank" class="text-reset"></a></h3>
+            container.innerHTML = top3.map((item) => {
+               const date = new Date(item.date_published).toLocaleDateString("en-US", {
+                  month: "short",
+                  day: "numeric",
+                  year: "numeric",
+               });
+
+               const tag = item.tags && item.tags.length ? item.tags[0] : homeMessages.article;
+
+               return `
+               <article class="col-lg-4 col-md-6 col-12">
+                  <a href="${item.url}" target="_blank"
+                  class="badge bg-primary-subtle text-primary-emphasis rounded-pill text-uppercase">
+                     ${tag}
+                  </a>
+                  
+                  <h3 class="my-3 lh-base h4">
+                  <a href="${item.url}" target="_blank" class="text-reset">${item.title}</a>
+                  </h3>
+
                   <div class="d-flex align-items-center justify-content-between mb-3 mb-md-0">
-                     <div class="d-flex align-items-center">
-                        <img src="assets/images/junaid.png" alt="Avatar" class="avatar avatar-xs rounded-circle" />
-                        <div class="ms-2"><a class="text-reset fs-6"></a></div>
+                  <div class="d-flex align-items-center">
+                     <img src="./assets/images/junaid.png"
+                        alt="${homeMessages.avatar}" class="avatar avatar-xs rounded-circle" />
+                     <div class="ms-2">
+                        <a href="${item.url}" class="text-reset fs-6">${item.author?.name || homeMessages.fillvisa_team}</a>
                      </div>
-                     <div class="ms-3"><span class="fs-6"></span></div>
-                  </div>`;
-               article.querySelector(".badge").textContent = feedText(item.tags?.[0], "Article");
-               article.querySelector("h3 a").textContent = feedText(item.title, "Untitled");
-               article.querySelector(".ms-2 a").textContent = feedText(item.author?.name, "Fillvisa Team");
-               article.querySelector(".ms-3 span").textContent = formatHumanDate(new Date(item.date_published));
-               article.querySelectorAll("a").forEach(link => setFeedLink(link, item.url, "https://blog.fillvisa.com"));
-               fragment.append(article);
-            });
-            container.replaceChildren(fragment);
+                  </div>
+                  <div class="ms-3"><span class="fs-6">${date}</span></div>
+                  </div>
+               </article>
+            `;
+            }).join("");
          } catch (err) {
             console.error("Failed to load posts:", err);
-            container.innerHTML = "<p>Unable to load recent posts.</p>";
+            container.innerHTML = `<p>${homeMessages.unable_to_load_recent_posts}</p>`;
          }
       }
 
       document.addEventListener("DOMContentLoaded", loadRecentPosts);
-   </script>
-
-
-   <script src="./assets/js/utils.js"></script>
-   <script>
-      async function initFillvisaOsUpdateBanner() {
-         const banner = document.getElementById("fillvisa-os-update-banner");
-         const updateCopy = document.getElementById("fillvisa-os-update-copy");
-
-         if (!banner || !updateCopy || !window.getFillvisaOsUpdateStatus) {
-            return;
-         }
-
-         try {
-            const updateStatus = await window.getFillvisaOsUpdateStatus();
-
-            if (!updateStatus.updateAvailable) {
-               return;
-            }
-
-            updateCopy.textContent = `Installed version: ${updateStatus.installedVersion}. Latest version: ${updateStatus.latestVersion}.`;
-            banner.classList.remove("d-none");
-         } catch (error) {
-            console.warn("Unable to check Fillvisa OS updates:", error);
-         }
-      }
-
-      document.addEventListener("DOMContentLoaded", initFillvisaOsUpdateBanner);
    </script>
 
 
@@ -2029,6 +2008,32 @@
 
 
 
+<script>
+      async function initFillvisaOsUpdateBanner() {
+         const banner = document.getElementById("fillvisa-os-update-banner");
+         const updateCopy = document.getElementById("fillvisa-os-update-copy");
+
+         if (!banner || !updateCopy || !window.getFillvisaOsUpdateStatus) {
+            return;
+         }
+
+         try {
+            const updateStatus = await window.getFillvisaOsUpdateStatus();
+
+            if (!updateStatus.updateAvailable) {
+               return;
+            }
+
+            updateCopy.textContent = `Installed version: ${updateStatus.installedVersion}. Latest version: ${updateStatus.latestVersion}.`;
+            banner.classList.remove("d-none");
+         } catch (error) {
+            console.warn("Unable to check Fillvisa OS updates:", error);
+         }
+      }
+
+      document.addEventListener("DOMContentLoaded", initFillvisaOsUpdateBanner);
+   </script>
 </body>
 
 </html>
+

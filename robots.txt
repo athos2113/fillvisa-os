@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /applications/
+Disallow: /es/applications/
+Disallow: /uscis-cover-letter/
+Disallow: /es/uscis-cover-letter/
+
+Sitemap: https://fillvisa.com/sitemap.xml

@@ -1,0 +1,54 @@
+{
+  "faq": [
+    {
+      "questionKey": "text_190",
+      "answerKey": "text_191"
+    },
+    {
+      "questionKey": "text_192",
+      "answerKey": "text_193"
+    },
+    {
+      "questionKey": "text_194",
+      "answerKey": "text_195"
+    },
+    {
+      "questionKey": "text_196",
+      "answerKey": "text_197"
+    },
+    {
+      "questionKey": "text_198",
+      "answerKey": "text_199"
+    },
+    {
+      "questionKey": "text_200",
+      "answerKey": "text_201"
+    },
+    {
+      "questionKey": "text_202",
+      "answerKey": "text_203"
+    },
+    {
+      "questionKey": "text_204",
+      "answerKey": "text_205"
+    },
+    {
+      "questionKey": "text_206",
+      "answerKey": "text_207"
+    },
+    {
+      "questionKey": "text_208",
+      "answerKey": "text_209"
+    },
+    {
+      "questionKey": "text_210",
+      "answerKey": "text_211"
+    },
+    {
+      "questionKey": "text_212",
+      "answerKey": "text_213"
+    }
+  ],
+  "reviewed": "2026-10-29",
+  "name": "Clio"
+}

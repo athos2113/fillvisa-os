@@ -880,5 +880,15 @@
   "completion.3": "Ha terminado el proceso del I-130 en Fillvisa. Si desea asistencia guiada para presentar la petición, los paquetes de SimpleCitizen incluyen una revisión por un abogado a través de su plataforma.",
   "completion.4": "Explorar SimpleCitizen",
   "completion.5": "Utilice el código FILLVISA para obtener un 10 % de descuento.",
-  "completion.6": "Fillvisa sigue siendo gratuito."
+  "completion.6": "Fillvisa sigue siendo gratuito.",
+  "meta.title.relationship": "Parentesco | I-130 | Fillvisa",
+  "meta.title.info-about-you": "Información personal | I-130 | Fillvisa",
+  "meta.title.biographic-info": "Información biográfica | I-130 | Fillvisa",
+  "meta.title.beneficiary-info": "Información del beneficiario | I-130 | Fillvisa",
+  "meta.title.other-info": "Otra información | I-130 | Fillvisa",
+  "meta.title.petitioner-info": "Información del peticionario | I-130 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-130 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-130 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-130 | Fillvisa",
+  "meta.description": "Complete la petición I-130 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

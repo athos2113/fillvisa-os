@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+
+
+<meta content="Form I-912, I-912 online, Request for Fee Waiver, USCIS fee waiver request, I-912 fillable form, Fillvisa, free immigration form filler, online USCIS form" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+
+
+
+
+
+
+
+
+
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<title>{{ formCopy['meta.title.download'] }}</title><meta content="{{ formCopy['meta.description'] }}" name="description"/><link href="{{ version.canonical }}" rel="canonical"/><link href="https://fillvisa.com/form/i-912/download.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/i-912/download.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main class="container py-5">
+<div class="row g-4">
+<aside class="col-lg-4 col-xl-3"><div class="card p-3">
+<h2 class="h5">{{ formCopy['copy.text_0'] }}</h2><p class="small text-body-secondary">{{ formCopy['copy.text_1'] }}</p>
+<nav aria-label="{{ formCopy['copy.text_24'] }}" class="list-group list-group-flush" id="sectionNav"></nav>
+</div></aside>
+<div class="col-lg-8 col-xl-9"><div class="card p-4 p-md-5">
+<nav aria-label="{{ formCopy['copy.text_25'] }}"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_2'] }}</a></li><li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_38'] }}</li></ol></nav>
+<h1 class="h2">{{ formCopy['copy.text_39'] }}</h1>
+<p>{{ formCopy['copy.text_40'] }}</p>
+<div class="mb-4" id="completionStatus" role="status"></div>
+<p class="alert alert-info">{{ formCopy['copy.text_41'] }}</p>
+<button class="btn btn-primary" disabled="" id="generatePdfBtn" type="button">{{ formCopy['copy.text_42'] }}</button>
+<section class="mt-4" hidden="" id="pdfPreviewSection">
+<h2 class="h5">{{ formCopy['copy.text_43'] }}</h2>
+<iframe id="pdfPreviewFrame" style="width:100%;height:750px;border:1px solid #ddd;" title="{{ formCopy['copy.text_45'] }}"></iframe>
+<div class="border-top mt-4 pt-4">
+<div class="text-center">{% if version.edition %}<p class="small text-body-secondary mb-3" data-form-edition="i-912">{{ landing.form_edition }} <time datetime="{{ version.edition.iso }}">{{ version.edition.label }}</time></p>{% endif %}
+<button class="btn btn-success btn-lg radiate" disabled="" id="downloadPdfBtn" type="button"><i aria-hidden="true" class="bi bi-download me-2"></i>{{ formCopy['copy.text_38'] }}</button></div>
+<div id="reviewInvite"></div>
+</div>
+</section>
+<div class="mt-4" id="i912DownloadReferral"></div>
+</div></div></div></main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script src="{{ rootPath }}assets/js/utils.js"></script>
+<script src="{{ rootPath }}form/i-912/i18n-adapter.js"></script>
+<script src="{{ rootPath }}form/i-912/workflow.js"></script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="{{ rootPath }}form/i-912/fill-pdf.js?v=editable-signatures-4"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: "i-912",
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: "i912_complete",
+            preview_download: "i912_preview",
+            pdf_download_success: "i912_download_success"
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script data-privacy-url="{{ homePath }}privacy.html" src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2"></script>
+<script>
+      // PDF field filling and dynamic Part 10 continuation pages will be added here.
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         const button = document.getElementById("generatePdfBtn");
+         button.disabled = true;
+         resetPreview();
+         try {
+            const sections = {};
+            for (const part of I912Flow.route(I912Flow.read(1))) {
+               if (localStorage.getItem("i912Valid-" + part) !== "true") throw new Error("Complete and submit Part " + part + " first.");
+               sections[part] = I912Flow.read(part);
+            }
+            if (!await window.FillvisaReviewInvite.beforePdf()) return;
+            const response = await fetch("{{ rootPath }}form/i-912/fillvisa_i912_acro.pdf");
+            if (!response.ok) throw new Error("Could not load the I-912 PDF template.");
+            showPdfPreview(await I912Pdf.build(await response.arrayBuffer(), sections));
+         } catch (error) {
+            resetPreview();
+            alert(i912Translate("Unable to create PDF:") + " " + i912Translate(error.message));
+         } finally { renderDownloadPage(); }
+      }
+
+      let previewBytes = null, previewUrl = null;
+      function resetPreview() {
+         previewBytes = null;
+         if (previewUrl) URL.revokeObjectURL(previewUrl);
+         previewUrl = null;
+         document.getElementById("pdfPreviewFrame").removeAttribute("src");
+         document.getElementById("pdfPreviewSection").hidden = true;
+         document.getElementById("downloadPdfBtn").disabled = true;
+      }
+      // Call this with the finished PDF bytes from the future fillForm implementation.
+      function showPdfPreview(bytes) {
+         resetPreview();
+         if (!bytes || !bytes.byteLength) throw new Error("No PDF bytes were generated.");
+         previewUrl = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+         previewBytes = bytes;
+         document.getElementById("pdfPreviewFrame").src = previewUrl;
+         document.getElementById("pdfPreviewSection").hidden = false;
+         document.getElementById("downloadPdfBtn").disabled = false;
+      }
+
+      function renderDownloadPage() {
+         const nav = document.getElementById("sectionNav");
+         const status = document.getElementById("completionStatus");
+         const button = document.getElementById("generatePdfBtn");
+         nav.replaceChildren();
+         status.replaceChildren();
+         status.className = "mb-4";
+         try {
+            const active = I912Flow.route(I912Flow.read(1));
+            const missing = [];
+            for (const [part, href, title] of I912Flow.sections) {
+               if (!active.includes(part)) continue;
+               const valid = localStorage.getItem("i912Valid-" + part) === "true";
+               const link = document.createElement("a");
+               link.href = href;
+               link.className = "list-group-item list-group-item-action";
+               link.textContent = "Part " + part + ": " + title + (valid ? " ✅" : "");
+               nav.append(link);
+               if (!valid) missing.push({ part, href, title });
+            }
+            const current = document.createElement("a");
+            current.href = "download.html";
+            current.className = "list-group-item list-group-item-action active";
+            current.setAttribute("aria-current", "step");
+            current.textContent = "Preview and Download";
+            nav.append(current);
+            button.disabled = missing.length > 0 || active.length === 1;
+            if (button.disabled) {
+               const intro = document.createElement("p");
+               intro.textContent = "Complete and submit the following sections:";
+               status.append(intro);
+               const list = document.createElement("ul");
+               for (const item of missing.length ? missing : [{ part: 1, href: "basis-for-request.html", title: "Basis For Your Request" }]) {
+                  const row = document.createElement("li"), link = document.createElement("a");
+                  link.href = item.href;
+                  link.textContent = "Part " + item.part + ": " + item.title;
+                  row.append(link); list.append(row);
+               }
+               status.append(list);
+            } else {
+               status.textContent = "All selected sections have been submitted and are ready to preview.";
+               status.className = "text-success mb-4";
+            }
+         } catch (error) {
+            button.disabled = true;
+            status.textContent = "Saved responses could not be read. Check browser storage before continuing.";
+         }
+      }
+      document.getElementById("generatePdfBtn").addEventListener("click", async () => {
+         resetPreview();
+         await fillForm();
+      });
+      document.getElementById("downloadPdfBtn").addEventListener("click", () => {
+         if (!previewBytes || !previewUrl) return;
+         const link = document.createElement("a");
+         link.href = previewUrl;
+         link.download = "I-912-filled.pdf";
+         document.body.append(link);
+         link.click();
+         link.remove();
+      });
+      window.addEventListener("beforeunload", resetPreview);
+      window.addEventListener("storage", event => {
+         if (event.key === null || event.key.startsWith("i912-") || event.key.startsWith("i912Valid-")) resetPreview();
+      });
+      renderDownloadPage();
+      window.addEventListener("storage", renderDownloadPage);
+      window.FillvisaSimpleCitizen?.mount({
+         form: "i-912",
+         placement: "download_gate",
+         target: "#i912DownloadReferral",
+         copy: {
+            title: "Looking for immigration filing support?",
+            body: "For help with your broader immigration filing, explore SimpleCitizen and check whether its services fit your needs."
+         }
+      });
+   </script>
+
+<script data-english-url="{{ englishPath }}" data-language-control="false" data-locales="{{ rootPath }}form/i-912/locales/" data-page-locale="{{ locale }}" data-spanish-url="{{ spanishPath }}" src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2"></script>
+</body>
+</html>

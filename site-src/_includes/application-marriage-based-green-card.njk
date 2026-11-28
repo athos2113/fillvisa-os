@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+
+
+
+
+<meta content="Marriage-Based Green Card Application, Fillvisa, immigration application forms, USCIS forms, free immigration form preparation" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Fillvisa" name="author"/>
+<meta content="#8b3dff" name="theme-color"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+      [data-bs-theme="dark"] .application-detail p, [data-bs-theme="dark"] .application-detail .home-hero-benefits { color: #cbd5e1 !important; }
+      .application-detail section[id] { scroll-margin-top: 110px; }
+      .application-section-intro { max-width: 760px; }
+      .application-form-card { border-color: var(--bs-border-color); border-radius: 1rem; }
+      .application-form-icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 48px; height: 56px; border-radius: .75rem; background: rgba(139,61,255,.08); color: var(--bs-primary); font-size: 1.75rem; }
+      .application-steps li { display: flex; gap: 1.25rem; padding-bottom: 2rem; }
+      .application-steps li:last-child { padding-bottom: 0; }
+      .application-step-number { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; color: var(--bs-primary); background: rgba(139,61,255,.1); font-weight: 700; }
+      .application-detail .pricing-featured h3 { color: #fff !important; }
+      [data-bs-theme="dark"] #pricing .text-muted { color: #cbd5e1 !important; }
+      .application-comparison { min-width: 760px; table-layout: fixed; }
+      .application-comparison th, .application-comparison td { white-space: normal; vertical-align: top; padding: 1.25rem; overflow-wrap: break-word; }
+      .application-comparison thead th { font-size: 1.1rem; }
+      [data-bs-theme="dark"] .application-detail .pricing-featured p { color: #fff !important; }
+   </style>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<title>{{ pageCopy.text_0 }}</title>
+<meta content="{{ pageCopy['meta.description'] }}" name="description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="https://fillvisa.com/applications/{{ version.filename }}" hreflang="en" rel="alternate"/>
+<link href="https://fillvisa.com/es/applications/{{ version.filename }}" hreflang="es" rel="alternate"/>
+<link href="https://fillvisa.com/applications/{{ version.filename }}" hreflang="x-default" rel="alternate"/>
+<meta content="{{ pageCopy.text_0 }}" property="og:title"/>
+<meta content="{{ pageCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ pageCopy.text_0 }}" name="twitter:title"/>
+<meta content="{{ pageCopy['meta.description'] }}" name="twitter:description"/>
+<script type="application/ld+json">{{ version.pageSchema | jsonLd | safe }}</script>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style></head>
+<body>
+
+{% include "header.njk" %}
+<main class="application-detail">
+<section aria-labelledby="application-title" class="home-hero pb-6">
+<div class="container home-hero-layout">
+<div class="home-hero-copy">
+<a class="d-inline-block mb-4 small fw-semibold" href="{{ homePath }}applications/"><i aria-hidden="true" class="bi bi-arrow-left me-2"></i>{{ pageCopy['text_1'] }}</a>
+<h1 id="application-title">{{ pageCopy['text_2'] }}</h1>
+<p class="lead">{{ pageCopy['text_3'] }}</p>
+<div class="home-hero-actions"><a class="btn btn-primary btn-lg" href="#included-forms">{{ pageCopy['text_4'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-2"></i></a></div>
+<ul class="home-hero-benefits"><li><i aria-hidden="true" class="bi bi-check-circle me-2"></i>{{ pageCopy['text_5'] }}</li><li><i aria-hidden="true" class="bi bi-check-circle me-2"></i>{{ pageCopy['text_6'] }}</li></ul>
+</div>
+<div aria-hidden="true" class="home-hero-art"><img alt="" fetchpriority="high" height="580" src="{{ rootPath }}immigration-approval-animated.svg" width="464"/></div>
+</div>
+</section>
+<section aria-labelledby="case-for-title" class="py-6">
+<div class="container"><div class="rounded-4 bg-primary bg-opacity-10 p-4 p-lg-6">
+<div class="row g-4"><div class="col-lg-4"><p class="text-primary fw-semibold small mb-2">{{ pageCopy['text_7'] }}</p><h2 id="case-for-title">{{ pageCopy['text_8'] }}</h2><p class="mb-0">{{ pageCopy['text_9'] }}</p></div>
+<div class="col-md-6 col-lg-4"><i aria-hidden="true" class="bi bi-check-circle text-primary fs-3"></i><h3 class="h5 mt-3">{{ pageCopy['text_10'] }}</h3><p class="mb-0">{{ pageCopy['text_11'] }}</p></div>
+<div class="col-md-6 col-lg-4"><i aria-hidden="true" class="bi bi-check-circle text-primary fs-3"></i><h3 class="h5 mt-3">{{ pageCopy['text_12'] }}</h3><p class="mb-0">{{ pageCopy['text_13'] }} <a href="https://www.uscis.gov/visabulletininfo">{{ pageCopy['text_14'] }}</a> {{ pageCopy['text_15'] }}</p></div></div>
+</div></div>
+</section>
+<section aria-labelledby="forms-title" class="py-6 py-lg-8 bg-light" id="included-forms">
+<div class="container">
+<div class="text-center mx-auto mb-5 application-section-intro"><p class="text-primary fw-semibold small mb-2">{{ pageCopy['text_16'] }}</p><h2 id="forms-title">{{ pageCopy['text_17'] }}</h2><p class="text-muted">{{ pageCopy['text_18'] }}</p></div>
+<ul class="row g-4 list-unstyled">
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_19'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_20'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_21'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_22'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/i-485/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_24'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_25'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_26'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_27'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_28'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/i-864/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_29'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_30'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_31'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_32'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_33'] }}</p>
+<a class="fw-semibold mt-auto" href="https://www.uscis.gov/i-693">{{ pageCopy['text_34'] }} <i aria-hidden="true" class="bi bi-arrow-up-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_35'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_36'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_37'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_38'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_39'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/i-130/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_40'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_41'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_42'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_43'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_44'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/i-130a/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_45'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_46'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_47'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_48'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_49'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/i-864/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_50'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_46'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_51'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_52'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_53'] }}</p>
+<a class="fw-semibold mt-auto" href="https://www.uscis.gov/i-864a">{{ pageCopy['text_34'] }} <i aria-hidden="true" class="bi bi-arrow-up-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_54'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_55'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_56'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_57'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_58'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/g-1450/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_59'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_55'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_60'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_61'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_62'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/g-1650/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_63'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_64'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_65'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_66'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_67'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/i-765/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_68'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_64'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_69'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_70'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_71'] }}</p>
+<a class="fw-semibold mt-auto" href="https://www.uscis.gov/i-131">{{ pageCopy['text_34'] }} <i aria-hidden="true" class="bi bi-arrow-up-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_72'] }}</span></a>
+</div>
+</article>
+</li>
+<li class="col-md-6 col-xl-4">
+<article class="card h-100 application-form-card">
+<div class="card-body d-flex flex-column">
+<div class="d-flex align-items-start gap-3 mb-3"><span class="application-form-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span><div><span class="badge bg-primary-subtle text-primary-emphasis mb-2">{{ pageCopy['text_64'] }}</span><h3 class="h4 mb-0">{{ pageCopy['text_73'] }}</h3></div></div>
+<p class="fw-medium mb-2">{{ pageCopy['text_74'] }}</p>
+<p class="small text-muted">{{ pageCopy['text_75'] }}</p>
+<a class="fw-semibold mt-auto" href="{{ homePath }}form/g-1145/">{{ pageCopy['text_23'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i><span class="visually-hidden">{{ pageCopy['text_76'] }}</span></a>
+</div>
+</article>
+</li>
+</ul>
+<p class="small text-muted mt-4 mb-0">{{ pageCopy['text_77'] }}</p>
+</div>
+</section>
+<section aria-labelledby="eligibility-title" class="py-6 py-lg-8">
+<div class="container"><div class="row g-5">
+<div class="col-lg-4"><p class="text-primary fw-semibold small mb-2">{{ pageCopy['text_78'] }}</p><h2 id="eligibility-title">{{ pageCopy['text_79'] }}</h2><p>{{ pageCopy['text_80'] }}</p><a class="btn btn-primary" href="#included-forms">{{ pageCopy['text_4'] }} <i aria-hidden="true" class="bi bi-arrow-right ms-2"></i></a></div>
+<div class="col-lg-8"><ul class="row g-4 list-unstyled mb-0">
+<li class="col-md-6"><h3 class="h5"><i aria-hidden="true" class="bi bi-check2 text-primary me-2"></i>{{ pageCopy['text_81'] }}</h3><p>{{ pageCopy['text_82'] }}</p></li>
+<li class="col-md-6"><h3 class="h5"><i aria-hidden="true" class="bi bi-check2 text-primary me-2"></i>{{ pageCopy['text_83'] }}</h3><p>{{ pageCopy['text_84'] }}</p></li>
+<li class="col-md-6"><h3 class="h5"><i aria-hidden="true" class="bi bi-check2 text-primary me-2"></i>{{ pageCopy['text_85'] }}</h3><p>{{ pageCopy['text_86'] }}</p></li>
+<li class="col-md-6"><h3 class="h5"><i aria-hidden="true" class="bi bi-check2 text-primary me-2"></i>{{ pageCopy['text_87'] }}</h3><p>{{ pageCopy['text_88'] }}</p></li>
+<li class="col-12"><h3 class="h5"><i aria-hidden="true" class="bi bi-check2 text-primary me-2"></i>{{ pageCopy['text_89'] }}</h3><p class="mb-0">{{ pageCopy['text_90'] }}</p></li>
+</ul></div>
+</div>
+<p class="small text-muted mt-5 mb-0">{{ pageCopy['text_91'] }} <a href="https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-immediate-relatives-of-us-citizen">{{ pageCopy['text_92'] }}</a> {{ pageCopy['text_93'] }} <a href="https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-family-preference-immigrants">{{ pageCopy['text_94'] }}</a>{{ pageCopy['text_95'] }}</p>
+</div>
+</section>
+<section aria-labelledby="getting-started-title" class="py-6 py-lg-8 bg-light">
+<div class="container"><div class="row g-5 align-items-start">
+<div class="col-lg-5"><p class="text-primary fw-semibold small mb-2">{{ pageCopy['text_96'] }}</p><h2 id="getting-started-title">{{ pageCopy['text_97'] }}</h2><p class="lead">{{ pageCopy['text_98'] }}</p><p>{{ pageCopy['text_99'] }}</p><a class="btn btn-primary" href="#included-forms">{{ pageCopy['text_100'] }} <i aria-hidden="true" class="bi bi-arrow-up ms-2"></i></a></div>
+<div class="col-lg-7"><ol class="application-steps list-unstyled mb-0">
+<li><span class="application-step-number">{{ pageCopy['text_101'] }}</span><div><h3 class="h5">{{ pageCopy['text_102'] }}</h3><p>{{ pageCopy['text_103'] }}</p></div></li>
+<li><span class="application-step-number">{{ pageCopy['text_104'] }}</span><div><h3 class="h5">{{ pageCopy['text_105'] }}</h3><p>{{ pageCopy['text_106'] }}</p></div></li>
+<li><span class="application-step-number">{{ pageCopy['text_107'] }}</span><div><h3 class="h5">{{ pageCopy['text_108'] }}</h3><p class="mb-0">{{ pageCopy['text_109'] }}</p></div></li>
+</ol></div>
+</div></div>
+</section>
+
+<section aria-labelledby="pricing-title" class="mb-xl-9 my-4 py-6" id="pricing">
+<div class="container">
+<div class="text-center mb-6 mx-auto application-section-intro"><p class="text-primary fw-semibold small mb-2">{{ pageCopy['text_110'] }}</p><h2 id="pricing-title">{{ pageCopy['text_111'] }}</h2><p>{{ pageCopy['text_112'] }}</p></div>
+<div class="row g-4 pb-4">
+<div class="col-lg-4"><div class="card h-100 bg-primary text-white border-primary pricing-featured"><div class="card-body p-4 p-xl-5 d-flex flex-column">
+<div class="mb-4"><span class="badge bg-white text-primary mb-3">{{ pageCopy['text_113'] }}</span><p class="display-5 fw-semibold text-white mb-0">{{ pageCopy['text_114'] }}</p><span class="small">{{ pageCopy['text_115'] }}</span></div>
+<div class="mb-5"><h3 class="h4 text-white">{{ pageCopy['text_116'] }}</h3><p class="mb-0">{{ pageCopy['text_117'] }}</p></div>
+<div class="d-grid mt-auto"><a class="btn btn-white" href="#included-forms">{{ pageCopy['text_118'] }}</a></div>
+</div></div></div>
+<div class="col-lg-4"><div class="card h-100"><div class="card-body p-4 p-xl-5 d-flex flex-column">
+<div class="mb-4"><span class="badge bg-light text-body mb-3">{{ pageCopy['text_119'] }}</span><p class="display-5 fw-semibold mb-0">{{ pageCopy['text_120'] }}</p><span class="small text-muted">{{ pageCopy['text_121'] }}</span></div>
+<div class="mb-5"><h3 class="h4">{{ pageCopy['text_122'] }}</h3><p class="mb-0">{{ pageCopy['text_123'] }}</p></div>
+<div class="d-grid mt-auto"><a class="btn btn-outline-primary" href="https://citizenpath.com/form-i-485-adjustment-of-status-application/">{{ pageCopy['text_124'] }} <i aria-hidden="true" class="bi bi-arrow-up-right ms-1"></i></a></div>
+</div></div></div>
+<div class="col-lg-4"><div class="card h-100"><div class="card-body p-4 p-xl-5 d-flex flex-column">
+<div class="mb-4"><span class="badge bg-light text-body mb-3">{{ pageCopy['text_125'] }}</span><p class="display-5 fw-semibold mb-0"><span class="fs-6 fw-normal">{{ pageCopy['text_126'] }} </span>{{ pageCopy['text_127'] }}</p><span class="small text-muted">{{ pageCopy['text_128'] }}</span></div>
+<div class="mb-5"><h3 class="h4">{{ pageCopy['text_129'] }}</h3><p class="mb-0">{{ pageCopy['text_130'] }}</p></div>
+<div class="d-grid mt-auto"><a class="btn btn-outline-primary" href="https://www.simplecitizen.com/pricing/">{{ pageCopy['text_131'] }} <i aria-hidden="true" class="bi bi-arrow-up-right ms-1"></i></a></div>
+</div></div></div>
+</div>
+<p class="small text-muted mb-0">{{ pageCopy['text_132'] }}</p>
+</div>
+</section>
+
+<section aria-labelledby="comparison-title" class="mb-xl-9 py-4" id="compare-options">
+<div class="container">
+<div class="text-center mb-5"><h2 id="comparison-title">{{ pageCopy['text_133'] }}</h2><p class="mb-0">{{ pageCopy['text_134'] }}</p></div>
+<div aria-labelledby="comparison-title" class="table-responsive" role="region" tabindex="0">
+<table class="table table-striped table-lg table-borderless application-comparison">
+<caption class="visually-hidden">{{ pageCopy['text_135'] }}</caption>
+<thead><tr><th scope="col">{{ pageCopy['text_136'] }}</th><th class="text-primary" scope="col">{{ pageCopy['text_116'] }}</th><th scope="col">{{ pageCopy['text_122'] }}</th><th scope="col">{{ pageCopy['text_129'] }}</th></tr></thead>
+<tbody>
+<tr><th scope="row">{{ pageCopy['text_137'] }}</th><td>{{ pageCopy['text_114'] }}</td><td>{{ pageCopy['text_138'] }}</td><td>{{ pageCopy['text_139'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_140'] }}</th><td>{{ pageCopy['text_141'] }}</td><td>{{ pageCopy['text_142'] }}</td><td>{{ pageCopy['text_143'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_144'] }}</th><td>{{ pageCopy['text_145'] }}</td><td>{{ pageCopy['text_146'] }}</td><td>{{ pageCopy['text_147'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_148'] }}</th><td>{{ pageCopy['text_149'] }}</td><td>{{ pageCopy['text_150'] }}</td><td>{{ pageCopy['text_151'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_152'] }}</th><td>{{ pageCopy['text_153'] }}</td><td>{{ pageCopy['text_154'] }}</td><td>{{ pageCopy['text_155'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_156'] }}</th><td>{{ pageCopy['text_157'] }}</td><td>{{ pageCopy['text_158'] }}</td><td>{{ pageCopy['text_159'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_160'] }}</th><td>{{ pageCopy['text_161'] }}</td><td>{{ pageCopy['text_162'] }}</td><td>{{ pageCopy['text_163'] }}</td></tr>
+<tr><th scope="row">{{ pageCopy['text_164'] }}</th><td>{{ pageCopy['text_165'] }}</td><td>{{ pageCopy['text_166'] }}</td><td>{{ pageCopy['text_166'] }}</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small text-muted mt-3">{{ pageCopy['text_167'] }} <a href="https://citizenpath.com/form-i-485-adjustment-of-status-application/">{{ pageCopy['text_168'] }}</a> {{ pageCopy['text_169'] }} <a href="https://www.simplecitizen.com/pricing/">{{ pageCopy['text_170'] }}</a>{{ pageCopy['text_171'] }}</p>
+</div>
+</section>
+</main>
+{% include "footer.njk" %}
+
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+</body>
+</html>

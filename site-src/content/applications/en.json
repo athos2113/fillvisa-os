@@ -1,0 +1,20 @@
+{
+  "title": "Immigration Applications | Fillvisa",
+  "description": "Find an immigration application for your situation and explore the forms involved.",
+  "heading": "Immigration applications",
+  "intro": "Find an application for your situation and explore the forms involved.",
+  "search": "Search applications",
+  "placeholder": "Title, keyword, or form...",
+  "known_form": "Already know your form number?",
+  "browse": "Browse all forms",
+  "note": "Listed forms reflect our current catalog, not a complete filing checklist. Additional forms and requirements depend on your situation and application stage.",
+  "forms": "Forms:",
+  "view": "View application",
+  "soon": "Coming soon",
+  "empty": "No applications found. Try another keyword or form number.",
+  "singular": "application",
+  "plural": "applications",
+  "found": "found",
+  "count": "{count} applications",
+  "count_one": "1 application"
+}

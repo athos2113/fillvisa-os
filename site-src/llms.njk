@@ -1,0 +1,32 @@
+---
+permalink: llms.txt
+---
+# {{ site.name }}
+
+> {{ site.description.en }} English and Spanish interfaces are available for the form tools listed below.
+
+Fillvisa helps people prepare form answers; it is not a government website or a law firm and does not provide legal advice or submit immigration filings.
+
+Most listed tools generate a completed official PDF for review. DS-160 instead creates a bookmarklet to help transfer saved answers into the official DS-160 website; users handle security questions, CAPTCHA, review, and submission themselves.
+
+Saved form answers use local browser storage on the current device, without cross-device sync. Clearing site storage removes saved progress. DS-160's Security section saves on Submit. Spanish changes the preparation interface, not the user's entered answers; official PDF forms remain in English.
+
+Consult each tool's landing page for its behavior and listed edition. Verify accepted editions, fees, signatures, and filing requirements with the relevant government agency. Availability and pricing may differ between public tools and Fillvisa Plus.
+
+## Start here
+
+- [Form catalog]({{ site.url }}form/): Browse form tools and categories.
+- [Catálogo de formularios en español]({{ site.url }}es/form/): Spanish form catalog; Spanish tool URLs use /es/form/ instead of /form/.
+- [About Fillvisa]({{ site.url }}about.html): Mission and project background.
+- [Privacy and data policy]({{ site.url }}privacy.html): Local browser storage and privacy in the open-source distribution; no email gate is configured.
+
+## Form tools
+
+{% for form in llmsForms %}- [{{ form.title }}]({{ form.url }}): {{ form.subtitle }}.
+{% endfor %}
+## Project resources
+
+- [Install Fillvisa OS]({{ site.url }}install.html): Source download and self-hosting information.
+- [Source repository]({{ site.sourceUrl }}): Inspect the project's code and license.
+- [Support Fillvisa]({{ site.url }}support.html): Ways to support the project.
+- [Sitemap]({{ site.url }}sitemap.xml): Published page URLs and language alternatives.

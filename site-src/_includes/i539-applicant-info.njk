@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.applicant-info'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.applicant-info'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.applicant-info'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-539/applicant-info.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-539/applicant-info.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav aria-label="{{ formCopy['copy.text_0'] }}" class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-about-you.html">{{ formCopy['copy.text_1'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="application-type.html">{{ formCopy['copy.text_2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="processing-info.html">{{ formCopy['copy.text_3'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="additional-applicant-info.html">{{ formCopy['copy.text_4'] }}</a>
+</li>
+<li class="nav-item">
+<a aria-current="page" class="nav-link active" data-page="5" href="applicant-info.html">{{ formCopy['copy.text_5'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="interpreter-info.html">{{ formCopy['copy.text_6'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="preparer-info.html">{{ formCopy['copy.text_7'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.text_8'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item"><a class="nav-link" href="download.html">{{ formCopy['copy.text_9'] }}</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<nav aria-label="{{ formCopy['copy.text_10'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_11'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_65'] }}</li>
+</ol>
+</nav>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.shared_479'] }}">
+<option data-page="1" value="info-about-you.html">{{ formCopy['copy.text_1'] }}</option>
+<option data-page="2" value="application-type.html">{{ formCopy['copy.text_2'] }}</option>
+<option data-page="3" value="processing-info.html">{{ formCopy['copy.text_3'] }}</option>
+<option data-page="4" value="additional-applicant-info.html">{{ formCopy['copy.text_4'] }}</option>
+<option data-page="5" selected="" value="applicant-info.html">{{ formCopy['copy.text_5'] }}</option>
+<option data-page="6" value="interpreter-info.html">{{ formCopy['copy.text_6'] }}</option>
+<option data-page="7" value="preparer-info.html">{{ formCopy['copy.text_7'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.text_8'] }}">
+<option value="download.html">{{ formCopy['copy.text_9'] }}</option>
+</optgroup>
+</select>
+</div>
+<h1 class="h2">{{ formCopy['copy.text_5'] }}</h1>
+<p class="mb-4">{{ formCopy['copy.text_15'] }}</p>
+<form id="i539Form" novalidate="">
+<div class="form-section">
+<h4>{{ formCopy['copy.text_66'] }}</h4>
+<p class="text-muted">{{ formCopy['copy.text_67'] }}</p>
+
+<div class="mb-3">
+<label class="form-label fw-bold" for="applicant_telephone">{{ formCopy['applicant_telephone'] }}</label>
+<input aria-describedby="applicant_telephone-feedback" class="form-control" id="applicant_telephone" name="applicant_telephone" required="" type="text"/>
+<div class="invalid-feedback" id="applicant_telephone-feedback">{{ formCopy['applicant_telephone-feedback'] }}</div>
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold" for="applicant_mobile">{{ formCopy['applicant_mobile'] }}</label>
+<input aria-describedby="applicant_mobile-feedback" class="form-control" id="applicant_mobile" name="applicant_mobile" type="text"/>
+<div class="invalid-feedback" id="applicant_mobile-feedback"></div>
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold" for="applicant_email">{{ formCopy['applicant_email'] }}</label>
+<input aria-describedby="applicant_email-feedback" class="form-control" id="applicant_email" name="applicant_email" type="email"/>
+<div class="invalid-feedback" id="applicant_email-feedback">{{ formCopy['applicant_email-feedback'] }}</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.text_73'] }}</h4>
+
+<div class="alert alert-warning" role="alert">
+
+<span class="alert-preview" id="alertPreview">{{ formCopy['alertPreview'] }}<span class="text-muted">…</span></span>
+
+<span class="alert-full d-none" id="alertFull">{{ formCopy['alertFull'] }}</span>
+
+<a aria-controls="alertFull" aria-expanded="false" class="ms-1 fw-semibold" href="#" id="toggleAlertText">{{ formCopy['toggleAlertText'] }}</a>
+</div>
+
+<div class="container my-5 px-4 mt-5">
+<h4 class="mb-4">{{ formCopy['copy.text_77'] }}</h4>
+<div class="alert alert-primary mb-4" role="alert">{{ formCopy['copy.text_78'] }}<br/><br/>{{ formCopy['copy.text_79'] }}</div>
+<canvas aria-label="{{ formCopy['copy.text_80'] }}" class="sign-pad" height="120" id="signatureApplicant" style="background:white;border:2px dashed #6c757d;display:block;margin:0 auto;touch-action:none;" width="350">
+</canvas>
+<div class="d-flex justify-content-center gap-3 mt-4">
+<button class="btn btn-warning" id="clearBtn" type="button">{{ formCopy['clearBtn'] }}</button>
+</div>
+</div>
+</div>
+<div class="d-flex flex-column flex-md-row justify-content-lg-center gap-3 mt-4 py-5">
+<a class="btn btn-outline-secondary" href="additional-applicant-info.html">{{ formCopy['copy.text_82'] }}</a>
+<button class="btn btn-primary" id="submitBtn" type="submit">{{ formCopy['submitBtn'] }}</button>
+<a class="btn btn-outline-success" href="interpreter-info.html">{{ formCopy['copy.text_83'] }}</a>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}form/i-539/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+
+<script src="{{ rootPath }}form/i-539/maps/applicant-info-map.js"></script>
+
+<script src="{{ rootPath }}form/i-539/applicant-info.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-539/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+</body>
+</html>

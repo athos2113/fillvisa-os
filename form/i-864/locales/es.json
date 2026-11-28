@@ -793,5 +793,17 @@
   "copy.extra_791": "Debe completar la Parte 7 si necesita activos para cumplir los requisitos.",
   "copy.extra_792": "✅ Parte 7 marcada como completa porque se puede omitir.",
   "copy.extra_793": "Agregar información adicional",
-  "copy.extra_794": "24 de agosto de 2026"
+  "copy.extra_794": "24 de agosto de 2026",
+  "meta.title.affidavit-support": "Fundamento de la declaración | I-864 | Fillvisa",
+  "meta.title.sponsor-info": "Información del patrocinador | I-864 | Fillvisa",
+  "meta.title.principal-immigrant-info": "Inmigrante principal | I-864 | Fillvisa",
+  "meta.title.sponsor-immigrant-info": "Inmigrantes patrocinados | I-864 | Fillvisa",
+  "meta.title.household-size": "Tamaño del hogar | I-864 | Fillvisa",
+  "meta.title.income": "Ingresos | I-864 | Fillvisa",
+  "meta.title.asset-supplement": "Activos | I-864 | Fillvisa",
+  "meta.title.sponsor-signature": "Firma del patrocinador | I-864 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-864 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-864 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-864 | Fillvisa",
+  "meta.description": "Complete el formulario I-864 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+
+
+
+
+<meta content="Immigration Applications, Fillvisa, immigration application forms, USCIS forms, free immigration form preparation" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Fillvisa" name="author"/>
+<meta content="#8b3dff" name="theme-color"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<title>{{ applicationCopy.title }}</title>
+<meta content="{{ applicationCopy.description }}" name="description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="https://fillvisa.com/applications/" hreflang="en" rel="alternate"/>
+<link href="https://fillvisa.com/es/applications/" hreflang="es" rel="alternate"/>
+<link href="https://fillvisa.com/applications/" hreflang="x-default" rel="alternate"/>
+<meta content="{{ applicationCopy.title }}" property="og:title"/>
+<meta content="{{ applicationCopy.description }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="{{ version.ogLocale }}" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ applicationCopy.title }}" name="twitter:title"/>
+<meta content="{{ applicationCopy.description }}" name="twitter:description"/>
+<script type="application/ld+json">{{ version.schema | jsonLd | safe }}</script>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<section class="py-5 py-lg-8"><div class="container px-3">
+<div class="row"><div class="col-lg-8 offset-lg-2 text-center mb-6">
+<h1>{{ applicationCopy.heading }}</h1><p class="lead">{{ applicationCopy.intro }}</p>
+</div></div><div class="row gy-4">
+<aside class="col-lg-3"><form id="applicationSearch" role="search">
+<label class="form-label" for="searchInput">{{ applicationCopy.search }}</label>
+<input aria-controls="applicationCards" class="form-control" id="searchInput" placeholder="{{ applicationCopy.placeholder }}" type="search"/>
+</form><p class="small text-muted mt-3">{{ applicationCopy.known_form }} <a href="{{ catalogPath }}">{{ applicationCopy.browse }}</a>.</p></aside>
+<div class="col-lg-9">
+<p aria-live="polite" class="small text-muted" data-many="{{ applicationCopy.count }}" data-one="{{ applicationCopy.count_one }}" id="applicationStatus" role="status">{{ applicationCopy.count | replace('{count}', version.applications.length) }}</p>
+<div class="row gy-4 mb-6" id="applicationCards">
+{% for application in version.applications %}
+<div class="col-md-6" data-application-slug="{{ application.slug }}"><article class="card h-100 bg-gray-100 text-reset"><div class="card-body d-flex flex-column">
+<h2 class="h4">{{ application.title }}</h2><p class="text-muted">{{ application.subtitle }}</p>
+<p class="small">{{ applicationCopy.forms }} {{ application.formLabels }}</p>
+{% if application.active %}<a class="btn btn-primary mt-auto" href="{{ application.href }}">{{ applicationCopy.view }}</a>
+{% else %}<p class="text-primary small fw-semibold mt-auto mb-0">{{ applicationCopy.soon }}</p>{% endif %}
+</div></article></div>
+{% endfor %}
+</div><p class="text-muted" hidden="" id="application-empty">{{ applicationCopy.empty }}</p>
+<p class="small text-muted">{{ applicationCopy.note }}</p>
+</div></div></div></section></main>
+{% include "footer.njk" %}
+
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+
+
+
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script id="application-search-data" type="application/json">{{ version.searchData | jsonLd | safe }}</script><script defer="" src="{{ rootPath }}assets/js/application-search.js"></script></body>
+</html>

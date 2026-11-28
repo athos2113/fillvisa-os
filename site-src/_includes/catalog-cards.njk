@@ -1,0 +1,24 @@
+{% for group in version.groups %}
+{% if group.forms.length %}
+<div class="row gy-4 mb-6" data-catalog-group="{{ group.id }}">
+  {% if group.title %}<div class="col-12"><h2 class="lead mt-5 mb-3">{{ group.title }}</h2></div>{% endif %}
+  {% for form in group.forms %}
+  <div class="col-md-4 mb-4" data-form-slug="{{ form.slug }}">
+    <div class="card h-100 text-reset {% if form.active %}card-lift bg-gray-100{% else %}bg-light border-dashed opacity-75{% endif %}">
+      <div class="card-body d-flex flex-column">
+        <div class="mb-4">{% if form.active and form.plus %}<span class="badge bg-primary">Plus</span>{% endif %}</div>
+        <h3 class="h4">{{ form.title }}</h3>
+        <p class="mb-1 text-primary">{{ form.subtitle }}</p>
+        {% if form.active %}
+        <p class="mb-3 text-muted small">{{ form.description }}</p>
+        <div class="mt-auto d-grid gap-2"><a href="{{ form.href }}" class="btn mb-2 btn-primary">{{ catalog.learn if form.plus else catalog.start }}</a></div>
+        {% else %}<p class="mb-3 text-muted small fw-semibold">{{ catalog.soon }}</p>{% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+{% endfor %}
+<p id="catalog-empty" class="text-muted" hidden>{{ catalog.empty }}</p>
+<p id="catalog-result-count" class="visually-hidden" role="status" aria-live="polite" data-label="{{ catalog.count }}"></p>

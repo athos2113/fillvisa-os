@@ -646,5 +646,14 @@
   "copy.pdf_644": "Select Yes or No for Part 4, item 13.",
   "copy.pdf_645": "Select Yes or No for Part 4, item 14.",
   "copy.pdf_646": "Select Yes or No for Part 4, item 15.",
-  "copy.extra_647": "Sep 15, 2026"
+  "copy.extra_647": "Sep 15, 2026",
+  "meta.title.info-about-you": "Form I-539 - Part 1: Information about you | Fillvisa",
+  "meta.title.application-type": "Form I-539 - Part 2: Application Type | Fillvisa",
+  "meta.title.processing-info": "Form I-539 - Part 3: Processing Information | Fillvisa",
+  "meta.title.additional-applicant-info": "Form I-539 - Part 4: Additional Applicant Information | Fillvisa",
+  "meta.title.applicant-info": "Form I-539 - Part 5: Applicant's Information | Fillvisa",
+  "meta.title.interpreter-info": "Form I-539 - Part 6: Interpreter's Information | Fillvisa",
+  "meta.title.preparer-info": "Form I-539 - Part 7: Preparer's Information | Fillvisa",
+  "meta.title.download": "Form I-539 - Preview and Download | Fillvisa",
+  "meta.description": "Complete Form I-539 in your browser, then review and download the USCIS PDF."
 }

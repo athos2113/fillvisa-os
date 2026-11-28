@@ -1,0 +1,20 @@
+---
+pagination:
+  data: homeLocales
+  size: 1
+  alias: version
+permalink: "{{ version.output }}"
+---
+{% set locale = version.locale %}
+{% set copy = version.copy %}
+{% set rootPath = version.rootPath %}
+{% set homePath = "./" %}
+{% set catalogPath = rootPath + ('es/form/' if locale == 'es' else 'form/') %}
+{% set englishPath = rootPath %}
+{% set spanishPath = rootPath + 'es/' %}
+{% set canonical = version.canonical %}
+{% set ogLocale = version.ogLocale %}
+{% set alternateOgLocale = version.alternateOgLocale %}
+{% set dateLocale = version.dateLocale %}
+{% set schema = version.schema %}
+{% include "home.njk" %}

@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+<style>
+      .g1145-preview-frame {
+         width: 100%;
+         height: min(78vh, 900px);
+         min-height: 520px;
+         border: 1px solid rgba(17, 24, 39, 0.14);
+         border-radius: 8px;
+         background: #f8f9fa;
+      }
+
+      .g1145-workflow-step {
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         width: 2rem;
+         height: 2rem;
+         border-radius: 50%;
+         background: #8b3dff;
+         color: #fff;
+         font-weight: 700;
+      }
+
+      @media (max-width: 575.98px) {
+         .g1145-preview-frame {
+            height: 70vh;
+            min-height: 420px;
+         }
+      }
+   </style>
+
+
+
+
+<title>{{ formCopy['meta.title'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+
+<meta content="{{ formCopy['meta.title'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+
+
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+
+
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/g-1145/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/g-1145/form.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/g-1145/form.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+
+<div class="container-fluid">
+<div class="row">
+
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3 d-none">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.about_you'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="#info-about-you" id="nav-personal-1">{{ formCopy['copy.your_info'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3 d-none">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.address_nav'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="#present-address" id="nav-travel-info">{{ formCopy['copy.present_nav'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="#previous-address" id="nav-travel-info">{{ formCopy['copy.previous_nav'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="#mailing-address" id="nav-travel-info">{{ formCopy['mailing-address'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3 d-none">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.download_nav'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="#generatePdfContainer">{{ formCopy['copy.automate'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+
+<section class="">
+<nav aria-label="breadcrumb" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">G-1145 USCIS</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.form'] }}</li>
+</ol>
+</nav>
+</section>
+
+<div class="mobile-nav d-none">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.about_you_mobile'] }}">
+<option data-page="1" selected="" value="#info-about-you">{{ formCopy['copy.your_info_mobile'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.address_nav'] }}">
+<option data-page="3" value="#present-address">{{ formCopy['copy.present_nav'] }}</option>
+<option data-page="3" value="#previous-address">{{ formCopy['copy.previous_nav'] }}</option>
+<option data-page="3" value="#mailing-address">{{ formCopy['mailing-address'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.form_title'] }}</h2>
+
+<div class="container my-4 px-4">
+
+
+<div class="mb-3">
+<label class="form-label fw-bold" for="applicant_last_name">{{ formCopy['applicant_last_name'] }}</label>
+<input class="form-control" id="applicant_last_name" name="applicant_last_name" required="" type="text"/>
+<div class="valid-feedback">{{ formCopy['copy.good'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.last_error'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label fw-bold" for="applicant_first_name">{{ formCopy['applicant_first_name'] }}</label>
+<input class="form-control" id="applicant_first_name" name="applicant_first_name" required="" type="text"/>
+<div class="valid-feedback">{{ formCopy['copy.good'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.first_error'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label fw-bold" for="applicant_middle_name">{{ formCopy['applicant_middle_name'] }}</label>
+<input class="form-control" id="applicant_middle_name" name="applicant_middle_name" type="text"/>
+<div class="valid-feedback">{{ formCopy['copy.good'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.middle_error'] }}</div>
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold" for="email_address">{{ formCopy['email_address'] }}</label>
+<input class="form-control" id="email_address" name="email_address" required="" type="email"/>
+<div class="valid-feedback">{{ formCopy['copy.email_valid'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.email_error'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label fw-bold" for="mobile_number">{{ formCopy['mobile_number'] }}</label>
+<input class="form-control" id="mobile_number" maxlength="15" name="mobile_number" placeholder="{{ formCopy['copy.phone_placeholder'] }}" required="" type="tel"/>
+<div class="valid-feedback">{{ formCopy['copy.phone_valid'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.phone_error'] }}</div>
+</div>
+</div>
+
+<div class="container my-5 px-4">
+
+<div class="cta-buttons mt-4 row justify-content-center">
+<div class="col-8 col-md-auto mb-2 mb-md-0">
+<button class="btn btn-primary" onclick="submitForm()">{{ formCopy['copy.submit'] }}</button>
+</div>
+</div>
+
+<div class="text-center mt-3 justify-content-center">
+<div id="generatePdfContainer"></div>
+</div>
+</div>
+<div class="d-none mt-5" id="pdfPreviewSection">
+<section class="my-lg-9 my-5">
+<div class="container">
+<div class="row">
+<div class="col-xl-10 offset-xl-1 col-12">
+<div class="d-flex align-items-center justify-content-center gap-3 mb-4 text-center">
+<span class="g1145-workflow-step">1</span>
+<div>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.review_before'] }}</small>
+<h2 class="mt-2 mb-0">{{ formCopy['copy.preview_heading'] }}</h2>
+</div>
+</div>
+<p class="lead text-center mb-4">{{ formCopy['copy.preview_help'] }}</p>
+<div class="d-flex justify-content-center mb-4">
+<a aria-disabled="true" class="btn btn-secondary disabled" href="#" id="openPdfPreviewBtn" rel="noopener" target="_blank">{{ formCopy['openPdfPreviewBtn'] }}</a>
+</div>
+<iframe class="g1145-preview-frame" id="pdfPreviewFrame" title="{{ formCopy['copy.preview_title'] }}"></iframe>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="d-none" id="support">
+
+<section class="my-lg-8 my-5">
+<div class="container">
+<div class="row mb-lg-9 mb-5">
+<div class="col-xl-10 offset-xl-1 col-md-12">
+<div class="row d-none">
+<div class="col-lg-6 offset-lg-3 col-md-12">
+<div class="text-center mb-5">
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.pay_forward'] }}</small>
+<h2 class="mt-3">{{ formCopy['copy.someone_else'] }}</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-xl-10 offset-xl-1 col-lg-12 col-12">
+<div class="text-center mb-xl-7 mb-5 d-none">
+<p class="lead text-center">{{ formCopy['copy.honest_review'] }}</p>
+</div>
+<div class="container text-center">
+<div class="d-flex align-items-center justify-content-center gap-3 mb-4 d-none">
+<span class="g1145-workflow-step">2</span>
+<p class="lead mb-0">{{ formCopy['copy.support_help'] }}</p>
+</div>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mb-5 d-none">
+<a class="btn btn-lg btn-primary" href="https://dodo.pe/z466okphgg" rel="noopener" target="_blank">{{ formCopy['copy.coffee'] }}</a>
+<a class="btn btn-lg btn-outline-primary" href="https://www.trustpilot.com/evaluate/fillvisa.com" rel="noopener" target="_blank">{{ formCopy['copy.leave_review'] }}</a>
+</div>
+<div class="text-center border-top pt-5">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="g1145-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.download'] }}</small>
+</div>
+<div>
+<p class="small text-body-secondary mb-3" data-form-edition="g-1145" hidden="">{{ formCopy['copy.pdf_edition'] }}<time></time></p>
+<button class="btn btn-lg btn-success" disabled="" id="downloadPdfBtn" type="button">
+<i class="bi bi-download me-2"></i>{{ formCopy['downloadPdfBtn'] }}</button>
+</div>
+<p class="small text-body-secondary mt-3 mb-0">{{ formCopy['copy.review_again'] }}</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">{{ formCopy['copy.problem'] }}</span>
+      ❗
+   </a>
+{% include "footer.njk" %}
+
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/js/donate-flow.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: "g-1145",
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: "g1145_complete",
+            preview_download: "g1145_preview",
+            pdf_download_success: "g1145_download_success"
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+
+<script src="{{ rootPath }}assets/libs/parallax-js/dist/parallax.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/parallax.js"></script>
+<script src="{{ rootPath }}assets/libs/rellax/rellax.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/rellax.js"></script>
+
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+<script src="{{ rootPath }}form/g-1145/field-map.js"></script>
+
+<script>
+      // === 1. Setup Autosave Toast ===
+      const autosaveToast = document.createElement("div");
+      autosaveToast.id = "autosave-toast";
+      autosaveToast.style.cssText =
+         "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+      autosaveToast.innerText = "✅ Autosaved";
+      document.body.appendChild(autosaveToast);
+
+      function showAutosaveToast() {
+         autosaveToast.style.display = "block";
+         setTimeout(() => {
+            autosaveToast.style.display = "none";
+         }, 1500);
+      }
+
+      // === 2. Form Data Handling ===
+      function getFormData() {
+         return {
+            // ===== Applicant/Petitioner Information =====
+            applicant_last_name: document.getElementById("applicant_last_name").value.trim(),
+            applicant_first_name: document.getElementById("applicant_first_name").value.trim(),
+            applicant_middle_name: document.getElementById("applicant_middle_name").value.trim(),
+            email_address: document.getElementById("email_address").value.trim(),
+            mobile_number: document.getElementById("mobile_number").value.trim(),
+         };
+      }
+
+
+
+      let lastSavedData = {};
+
+      // === 3. Save to localStorage if data changed ===
+      function saveFormToLocalStorage() {
+         const currentData = getFormData();
+
+         const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+         if (!hasChanged) return;
+
+         localStorage.setItem("g1145", JSON.stringify(currentData));
+         lastSavedData = currentData;
+         showAutosaveToast();
+      }
+
+
+      // === 4. Load saved data from localStorage ===
+      function loadFormFromLocalStorage() {
+         const saved = JSON.parse(localStorage.getItem("g1145") || "null");
+         if (!saved) return;
+
+         lastSavedData = saved;
+
+         // ===== Applicant/Petitioner Information =====
+         document.getElementById("applicant_last_name").value = saved.applicant_last_name || "";
+         document.getElementById("applicant_first_name").value = saved.applicant_first_name || "";
+         document.getElementById("applicant_middle_name").value = saved.applicant_middle_name || "";
+         document.getElementById("email_address").value = saved.email_address || "";
+         document.getElementById("mobile_number").value = saved.mobile_number || "";
+      }
+
+
+      function validateFieldById(fieldId) {
+         const config = fields.find(f => f.id === fieldId);
+         if (!config) return "";
+
+         const el = document.getElementById(fieldId);
+         if (!el) return "";
+
+         const value = el.value.trim();
+
+         // If we later add conditional logic, handle it here:
+         if (config.condition && !config.condition()) {
+            // Not applicable → clear classes and treat as valid
+            el.classList.remove("is-invalid", "is-valid");
+            return "";
+         }
+
+         // For optional fields: empty is always valid
+         let isValid;
+         if (!config.required && value === "") {
+            isValid = true;
+         } else {
+            isValid = config.validate(value);
+         }
+
+         if (!isValid) {
+            el.classList.remove("is-valid");
+            el.classList.add("is-invalid");
+            return window.FillvisaI18n?.t(config.message || "This field is invalid.") ?? (config.message || "This field is invalid.");
+         }
+
+         el.classList.remove("is-invalid");
+         el.classList.add("is-valid");
+         return "";
+      }
+
+
+
+
+
+      // === 5. Debounced Input Listener ===
+      let debounceTimer;
+
+      document.querySelectorAll("input, select, textarea").forEach(el => {
+
+         // === Live validation on input ===
+         el.addEventListener("input", () => {
+            runLiveValidation(el);
+
+            localStorage.setItem("g1145Valid", "false");
+
+            // Debounced save
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+            }, 700);
+         });
+
+         // === Autosave + validation on change ===
+         el.addEventListener("change", () => {
+            localStorage.setItem("g1145Valid", "false");
+
+            runLiveValidation(el);
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateGeneratePdfButton();
+            }, 700);
+         });
+      });
+
+
+      // === 6. Load on Page Ready ===
+      window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+      window.addEventListener('fillvisa:before-language-change', saveFormToLocalStorage);
+      document.addEventListener('click', event => {
+         if (event.target.closest('.language-switcher a[hreflang]')) saveFormToLocalStorage();
+      }, true);
+
+
+
+      function runLiveValidation(el) {
+         validateFieldById(el.id);
+      }
+
+
+
+
+
+      // === 7. SubmitForm ===
+      function submitForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         const errors = [];
+
+         // Validate all fields based on config
+         fields.forEach(f => {
+            const error = validateFieldById(f.id);
+            if (error) errors.push(error);
+         });
+
+         // If any errors, block submission
+         if (errors.length > 0) {
+            alert((window.FillvisaI18n?.t("Please fix the following issues:") ?? "Please fix the following issues:") + "\n\n" + errors.join("\n"));
+            return;
+         }
+
+         // Form is correct
+         localStorage.setItem("g1145Valid", "true");
+         updateGeneratePdfButton();
+         fillForm();
+      }
+   </script>
+<script>
+      function updateGeneratePdfButton() {
+         const container = document.getElementById("generatePdfContainer");
+         if (!container) {
+            console.warn("generatePdfContainer not found");
+            return;
+         }
+
+         container.innerHTML = "";
+         if (typeof resetG1145PdfPreviewWorkflow === "function") {
+            resetG1145PdfPreviewWorkflow();
+         }
+
+         const isValid = localStorage.getItem("g1145Valid") === "true";
+         console.log("g1145Valid:", isValid);
+
+         if (isValid) {
+            const btn = document.createElement("button");
+            btn.textContent = "{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}";
+            btn.className = "btn btn-success glow-btn";
+            btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+            btn.id = "generatePdfBtn";
+
+            btn.addEventListener("click", () => {
+               //alert("📄 Generating your filled PDF...");
+               // Call your generatePDF() function here
+               fillForm();
+            });
+
+            container.appendChild(btn);
+            window.FillvisaSimpleCitizen?.mount({
+               form: "g-1145",
+               placement: "download_gate",
+               target: container,
+               copy: {
+                  title: "Want a guided review before filing?",
+                  body: "You finished the G-1145 form in Fillvisa. If you want guided filing support, SimpleCitizen packages include attorney review through their platform."
+               }
+            });
+            console.log("✅ PDF button rendered");
+
+         }
+      }
+
+      //document.addEventListener("DOMContentLoaded", updateGeneratePdfButton);
+   </script>
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="{{ homePath }}privacy.html"></script>
+<script>
+
+      const G1145_FILLED_PDF_FILENAME = "filled-g1145-editable.pdf";
+      let g1145PreviewPdfBytes = null;
+      let g1145PreviewPdfUrl = "";
+
+      function resetG1145PdfPreviewWorkflow() {
+         if (g1145PreviewPdfUrl) {
+            URL.revokeObjectURL(g1145PreviewPdfUrl);
+         }
+
+         g1145PreviewPdfBytes = null;
+         g1145PreviewPdfUrl = "";
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewSection) {
+            previewSection.classList.add("d-none");
+         }
+
+         if (previewFrame) {
+            previewFrame.removeAttribute("src");
+         }
+
+         if (previewLink) {
+            previewLink.href = "#";
+            previewLink.classList.add("disabled");
+            previewLink.setAttribute("aria-disabled", "true");
+         }
+
+         if (supportSection) {
+            supportSection.classList.add("d-none");
+         }
+
+         if (downloadButton) {
+            downloadButton.disabled = true;
+         }
+      }
+
+      function setG1145PreviewButtonReady() {
+         const generateButton = document.getElementById("generatePdfBtn");
+
+         if (generateButton) {
+            generateButton.disabled = false;
+            generateButton.classList.remove("disabled");
+            generateButton.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+         }
+      }
+
+      function showG1145PdfPreview(pdfBytes) {
+         if (g1145PreviewPdfUrl) {
+            URL.revokeObjectURL(g1145PreviewPdfUrl);
+         }
+
+         g1145PreviewPdfBytes = pdfBytes;
+         const pdfBlob = new Blob([pdfBytes], {
+            type: "application/pdf"
+         });
+         g1145PreviewPdfUrl = URL.createObjectURL(pdfBlob);
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewFrame) {
+            previewFrame.src = g1145PreviewPdfUrl;
+         }
+
+         if (previewLink) {
+            previewLink.href = g1145PreviewPdfUrl;
+            previewLink.classList.remove("disabled");
+            previewLink.removeAttribute("aria-disabled");
+         }
+
+         if (previewSection) {
+            previewSection.classList.remove("d-none");
+            previewSection.scrollIntoView({
+               behavior: "smooth",
+               block: "start"
+            });
+         }
+
+         if (supportSection) {
+            supportSection.classList.remove("d-none");
+         }
+
+         if (downloadButton) {
+            downloadButton.disabled = false;
+         }
+
+         if (supportSection) {
+            window.FillvisaSimpleCitizen?.mount({
+               form: "g-1145",
+               placement: "preview_download",
+               target: supportSection,
+               copy: {
+                  title: "Not sure if it is ready to file?",
+                  body: "Review the PDF for free in Fillvisa. If you want guided filing support before you send it, SimpleCitizen packages include attorney review through their platform."
+               }
+            });
+         }
+      }
+
+      function downloadG1145PreviewedPdf() {
+         if (!g1145PreviewPdfBytes) {
+            alert(window.FillvisaI18n?.t("Please preview the PDF before downloading.") ?? "Please preview the PDF before downloading.");
+            return;
+         }
+
+         download(g1145PreviewPdfBytes, G1145_FILLED_PDF_FILENAME, "application/pdf");
+         catchSuccess();
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (downloadButton) {
+            downloadButton.addEventListener("click", downloadG1145PreviewedPdf);
+         }
+      });
+
+      window.addEventListener("beforeunload", function () {
+         if (g1145PreviewPdfUrl) {
+            URL.revokeObjectURL(g1145PreviewPdfUrl);
+         }
+      });
+
+      /**
+       * Collects form data from localStorage and normalizes it
+       * into a consistent nested structure for PDF embedding.
+       *
+       * @param {string} formKey     - e.g. "g1145" (one-pager) or "i90" (multi-page)
+       * @param {number} pageCount   - 1 for one-pagers, N for multi-page forms
+       * @returns {Object}           - { "formData-1": {...}, "formData-2": {...}, ... }
+       */
+      function collectFormData(formKey, pageCount = 1) {
+         const result = {};
+
+         if (pageCount === 1) {
+            // One-pager: single localStorage key
+            const data = JSON.parse(localStorage.getItem(formKey) || "{}");
+            result["formData-1"] = data;
+         } else {
+            // Multi-page: keys are formKey-1, formKey-2, ...
+            for (let i = 1; i <= pageCount; i++) {
+                  const data = JSON.parse(localStorage.getItem(`${formKey}-${i}`) || "{}");
+                  result[`formData-${i}`] = data;
+            }
+         }
+
+         return result;
+      }
+
+
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+
+            // ── 0. Signal start (disables button, shows spinner) ─────────────────
+            catchStart();
+         
+            try {
+               const {
+                  PDFDocument,
+                  StandardFonts
+               } = PDFLib;
+
+               // 1️⃣ Load your static AcroForm PDF
+               //const formUrl = "g1145_static.pdf";
+               const formUrl = "{{ rootPath }}form/g-1145/fillvisa_g1145_acro.pdf";
+
+               //const formUrl = "g1145 original.pdf";
+
+               if (!await window.FillvisaReviewInvite.beforePdf()) return;
+
+               const existingPdfBytes = await fetch(formUrl).then(res => res.arrayBuffer());
+
+               // 2️⃣ Load it into pdf-lib
+               const pdfDoc = await PDFDocument.load(existingPdfBytes);
+
+               // 3️⃣ Embed Helvetica font for visible field text
+               const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
+
+               // 4️⃣ Access the AcroForm
+               const form = pdfDoc.getForm();
+
+               // 5️⃣ (Optional) See all field names for mapping
+               console.log("All field names:", form.getFields().map(f => f.getName()));
+
+               // 6️⃣ Retrieve saved data (from localStorage or elsewhere)
+               const formData = JSON.parse(localStorage.getItem("g1145") || "{}");
+               const formDataMeta = collectFormData("g1145", 1);
+
+               // 7️⃣ Fill selected fields (add more as needed)
+               // ===== Fill G-1145 (Applicant/Petitioner Info) =====
+               if (formData.applicant_last_name) form.getTextField("applicant_last_name").setText(formData.applicant_last_name);
+               if (formData.applicant_first_name) form.getTextField("applicant_first_name").setText(formData.applicant_first_name);
+               if (formData.applicant_middle_name) form.getTextField("applicant_middle_name").setText(formData
+                  .applicant_middle_name);
+               if (formData.email_address) form.getTextField("email_address").setText(formData.email_address);
+               if (formData.mobile_number) form.getTextField("mobile_number").setText(formData.mobile_number);
+
+
+
+
+               // 8️⃣ Ensure all text appears visibly
+               form.updateFieldAppearances(helvetica);
+
+               // 🔒 Make all fields read-only (viewer-level)
+               form.getFields().forEach(field => {
+                     field.enableReadOnly();
+               });
+
+               // 9️⃣ Save and preview the PDF
+               const pdfBytes = await pdfDoc.save();
+               showG1145PdfPreview(pdfBytes);
+
+               console.log("✅ Editable G-1145 PDF preview generated successfully");
+
+               // ── Signal success ─────────────────────────────────────────────────
+               setG1145PreviewButtonReady();
+
+            }  catch (err) {
+ 
+                // ── Signal error (shows toast with err.message) ────────────────────
+                catchError(err);
+    
+            }
+      }
+   </script>
+
+</body>
+</html>

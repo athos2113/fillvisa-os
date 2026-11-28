@@ -474,5 +474,12 @@
   "copy.text_233_complete": "Parte 3: Declaración, información de contacto, certificación y firma del solicitante ✅",
   "copy.shared_458_complete": "Parte 4: Información del intérprete ✅",
   "copy.shared_459_complete": "Parte 5: Información del preparador ✅",
-  "copy.pdf_edition_date": "1 de abril de 2024"
+  "copy.pdf_edition_date": "1 de abril de 2024",
+  "meta.title.person-filling": "Persona que presenta la solicitud | I-907 | Fillvisa",
+  "meta.title.request-info": "Información de la solicitud | I-907 | Fillvisa",
+  "meta.title.requestor-statement": "Declaración del solicitante | I-907 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-907 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-907 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-907 | Fillvisa",
+  "meta.description": "Complete el formulario I-907 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

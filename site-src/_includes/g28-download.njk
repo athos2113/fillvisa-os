@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+<style>
+        .g28-preview-frame {
+            width: 100%;
+            height: min(78vh, 900px);
+            min-height: 520px;
+            border: 1px solid rgba(17, 24, 39, 0.14);
+            border-radius: 8px;
+            background: #f8f9fa;
+        }
+
+        .g28-workflow-step {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: #8b3dff;
+            color: #fff;
+            font-weight: 700;
+            flex: 0 0 auto;
+        }
+
+        @media (max-width: 575.98px) {
+            .g28-preview-frame {
+                height: 70vh;
+                min-height: 420px;
+            }
+        }
+    </style>
+
+
+<title>{{ formCopy['meta.title.download'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.download'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.download'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/g-28/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/g-28/download.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/g-28/download.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link active" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="breadcrumb" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.g_28_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.download_pdf'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="Section">
+<option data-page="1" value="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</option>
+<option data-page="2" value="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</option>
+<option data-page="3" value="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</option>
+<option data-page="4" value="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</option>
+<option data-page="5" value="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option selected="" value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.download_pdf'] }}</h2>
+<div class="form-section">
+<div class="text-center mt-3">
+<div id="generatePdfContainer"></div>
+</div>
+</div>
+<div class="d-none mt-5" id="pdfPreviewSection">
+<div class="row align-items-start g-4">
+<div class="col-lg-4">
+<div class="d-flex align-items-center gap-3 mb-3">
+<span class="g28-workflow-step">1</span>
+<div>
+<small class="text-uppercase text-body-secondary fw-semibold">{{ formCopy['copy.preview_pdf'] }}</small>
+<h3 class="h4 mb-0">{{ formCopy['copy.review_your_completed_g_28'] }}</h3>
+</div>
+</div>
+<p class="text-body-secondary mb-3">{{ formCopy['copy.checking_the_pdf_is_an_important_part_of_the_review_process_review_it_inside_fillvisa_before_downloa'] }}</p>
+<a aria-disabled="true" class="btn btn-secondary disabled" href="#" id="openPdfPreviewBtn" rel="noopener" target="_blank">
+<i class="bi bi-box-arrow-up-right me-2"></i>{{ formCopy['openPdfPreviewBtn'] }}</a>
+</div>
+<div class="col-lg-8">
+<iframe class="g28-preview-frame" id="pdfPreviewFrame" title="{{ formCopy['copy.completed_g_28_pdf_preview'] }}"></iframe>
+</div>
+</div>
+</div>
+<div class="d-none" id="support">
+<section class="my-lg-9 my-5">
+<div class="container">
+<div class="row mb-lg-9 mb-5">
+<div class="col-xl-10 offset-xl-1 col-md-12">
+<div class="row">
+<div class="col-lg-6 offset-lg-3 col-md-12">
+<div class="text-center mb-5">
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.pay_it_forward'] }}</small>
+<h2 class="mt-3">{{ formCopy['copy.someone_out_there_is_stuck_on_the_same_form_you_just_finished'] }}</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-xl-8 offset-xl-2 col-12">
+<div class="text-center mb-xl-7 mb-5">
+<p class="lead text-center">{{ formCopy['copy.an_honest_review_helps_the_next_person_find_fillvisa_and_know_it_is_free_it_works_and_they_can_trust'] }}</p>
+</div>
+<div class="container text-center">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="g28-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.support_fillvisa'] }}</small>
+</div>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+<a class="btn btn-lg btn-primary" href="https://dodo.pe/z466okphgg" rel="noopener" target="_blank">
+<i class="bi bi-cup-hot me-2"></i>{{ formCopy['copy.buy_me_a_coffee'] }}</a>
+<a class="btn btn-lg btn-outline-primary" href="https://www.trustpilot.com/evaluate/fillvisa.com" rel="noopener" target="_blank">
+<i class="bi bi-star me-2"></i>{{ formCopy['copy.leave_a_review'] }}</a>
+</div>
+<div class="text-center border-top pt-5 mt-5">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="g28-workflow-step">3</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.download'] }}</small>
+</div>
+<div>
+<p class="small text-body-secondary mb-3" data-form-edition="g-28" hidden="">{{ formCopy['copy.pdf_edition'] }}<time></time></p>
+<button class="btn btn-lg btn-success" disabled="" id="downloadPdfBtn" type="button">
+<i class="bi bi-download me-2"></i>{{ formCopy['copy.download_pdf'] }}</button>
+</div>
+<p class="small text-body-secondary mt-3 mb-0">{{ formCopy['copy.need_another_look_scroll_back_to_the_preview_before_downloading'] }}</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">Something not right?</span>
+        !
+    </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/g-28/maps/download-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: "g-28",
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: "g28_complete",
+            preview_download: "g28_preview",
+            pdf_download_success: "g28_download_success"
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="{{ homePath }}privacy.html"></script>
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const currentPage = window.location.pathname.split("/").pop();
+
+            document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+                const href = link.getAttribute("href");
+
+                if (href === currentPage) {
+                    document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+                    link.classList.add("active");
+                    link.scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+                }
+            });
+        });
+    </script>
+<script>
+        const G28_FILLED_PDF_FILENAME = "filled-g28-editable.pdf";
+        let g28PreviewPdfBytes = null;
+        let g28PreviewPdfUrl = "";
+
+        function resetG28PdfPreviewWorkflow() {
+            if (g28PreviewPdfUrl) {
+                URL.revokeObjectURL(g28PreviewPdfUrl);
+            }
+
+            g28PreviewPdfBytes = null;
+            g28PreviewPdfUrl = "";
+
+            const previewSection = document.getElementById("pdfPreviewSection");
+            const previewFrame = document.getElementById("pdfPreviewFrame");
+            const previewLink = document.getElementById("openPdfPreviewBtn");
+            const supportSection = document.getElementById("support");
+            const downloadButton = document.getElementById("downloadPdfBtn");
+
+            if (previewSection) previewSection.classList.add("d-none");
+            if (previewFrame) previewFrame.removeAttribute("src");
+
+            if (previewLink) {
+                previewLink.href = "#";
+                previewLink.classList.add("disabled");
+                previewLink.setAttribute("aria-disabled", "true");
+            }
+
+            if (supportSection) supportSection.classList.add("d-none");
+            if (downloadButton) downloadButton.disabled = true;
+        }
+
+        function setG28PreviewButtonReady() {
+            const btn = document.getElementById("generatePdfBtn");
+            if (!btn) return;
+
+            btn.disabled = false;
+            btn.classList.remove("disabled");
+            btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+        }
+
+        function showG28PdfPreview(pdfBytes) {
+            if (g28PreviewPdfUrl) {
+                URL.revokeObjectURL(g28PreviewPdfUrl);
+            }
+
+            g28PreviewPdfBytes = pdfBytes;
+            g28PreviewPdfUrl = URL.createObjectURL(new Blob([pdfBytes], {
+                type: "application/pdf"
+            }));
+
+            const previewSection = document.getElementById("pdfPreviewSection");
+            const previewFrame = document.getElementById("pdfPreviewFrame");
+            const previewLink = document.getElementById("openPdfPreviewBtn");
+            const supportSection = document.getElementById("support");
+            const downloadButton = document.getElementById("downloadPdfBtn");
+
+            if (previewFrame) previewFrame.src = g28PreviewPdfUrl;
+
+            if (previewLink) {
+                previewLink.href = g28PreviewPdfUrl;
+                previewLink.classList.remove("disabled");
+                previewLink.removeAttribute("aria-disabled");
+            }
+
+            if (previewSection) {
+                previewSection.classList.remove("d-none");
+                previewSection.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
+
+            if (supportSection) supportSection.classList.remove("d-none");
+            if (downloadButton) downloadButton.disabled = false;
+
+            if (supportSection) {
+               window.FillvisaSimpleCitizen?.mount({
+                  form: "g-28",
+                  placement: "preview_download",
+                  target: supportSection,
+                  copy: {
+                     title: "Looking for immigration filing support?",
+                     body: "Review your G-28 PDF for free in Fillvisa. If you are exploring additional immigration filing support, check whether SimpleCitizen fits your needs and coordinate with your current representative."
+                  }
+               });
+            }
+        }
+
+        function downloadG28PreviewedPdf() {
+            if (!g28PreviewPdfBytes) {
+                alert(window.FillvisaI18n?.t("Please preview your PDF before downloading.") ?? "Please preview your PDF before downloading.");
+                return;
+            }
+
+            download(g28PreviewPdfBytes, G28_FILLED_PDF_FILENAME, "application/pdf");
+            catchSuccess();
+        }
+
+        window.addEventListener("beforeunload", function () {
+            if (g28PreviewPdfUrl) {
+                URL.revokeObjectURL(g28PreviewPdfUrl);
+            }
+        });
+
+        function collectFormData(formKey, pageKeys = [1]) {
+            const result = {};
+
+            pageKeys.forEach((key) => {
+                const storageKey = `${formKey}-${key}`;
+                const data = JSON.parse(localStorage.getItem(storageKey) || "{}");
+                result[`formData-${key}`] = data;
+            });
+
+            return result;
+        }
+
+        async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+            // -- 0. Signal start (disables button, shows spinner) ----------------
+            catchStart();
+
+            try {
+                const {
+                    PDFDocument,
+                    StandardFonts
+                } = PDFLib;
+
+                // 1. Load the static AcroForm PDF.
+                const formUrl = "{{ rootPath }}form/g-28/fillvisa_g28_acro.pdf";
+
+                if (!await window.FillvisaReviewInvite.beforePdf()) return;
+
+                const existingPdfBytes = await fetch(
+                    `${formUrl}?v=${Date.now()}`,
+                    { cache: "no-store" }
+                ).then(res => {
+                    if (!res.ok) {
+                        throw new Error(`Unable to load ${formUrl}: ${res.status}`);
+                    }
+                    return res.arrayBuffer();
+                });
+
+                // 2. Load it into pdf-lib.
+                const pdfDoc = await PDFDocument.load(existingPdfBytes);
+
+                // 3. Embed Helvetica font for visible field text.
+                const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
+
+                // 4. Access the AcroForm.
+                const form = pdfDoc.getForm();
+
+                // Access each saved part separately.
+                const g28Data_1 = JSON.parse(localStorage.getItem("g28-1") || "{}");
+                const g28Data_2 = JSON.parse(localStorage.getItem("g28-2") || "{}");
+                const g28Data_3 = JSON.parse(localStorage.getItem("g28-3") || "{}");
+                const g28Data_4 = JSON.parse(localStorage.getItem("g28-4") || "{}");
+                const g28Data_5 = JSON.parse(localStorage.getItem("g28-5") || "{}");
+
+                const formDataMeta = collectFormData("g28", [1, 2, 3, 4, 5]);
+
+                try {
+                    const metaFormNameField = form.getTextField("meta_form_name");
+                    metaFormNameField.setText("g28");
+                    metaFormNameField.enableReadOnly();
+                } catch (err) {
+                    console.warn("PDF text field not found: meta_form_name", err);
+                }
+
+
+                console.log("Loaded all localStorage data:", {
+                    g28Data_1,
+                    g28Data_2,
+                    g28Data_3,
+                    g28Data_4,
+                    g28Data_5
+                });
+
+                // Actual G-28 field filling goes here later.
+                // Keep this section empty until the PDF field mapping is added.
+
+                // 1. Part 1: Information About Attorney or Accredited Representative
+                if (g28Data_1.uscis_number) {
+                    form.getTextField("uscis_number").setText(g28Data_1.uscis_number);
+                }
+                if (g28Data_1.last_name) {
+                    form.getTextField("last_name").setText(g28Data_1.last_name);
+                }
+                if (g28Data_1.first_name) {
+                    form.getTextField("first_name").setText(g28Data_1.first_name);
+                }
+                if (g28Data_1.middle_name) {
+                    form.getTextField("middle_name").setText(g28Data_1.middle_name);
+                }
+                if (g28Data_1.attorney_street) {
+                    form.getTextField("attorney_street").setText(g28Data_1.attorney_street);
+                }
+
+
+                options = ["apt", "ste", "flr"];
+                options.forEach(opt => {
+                    const fieldName = `attorney_${opt}`;
+                    const field = form.getCheckBox(fieldName);
+                    if (field) {
+                        if (g28Data_1[fieldName]) {
+                            field.check();
+                        } else {
+                            field.uncheck();
+                        }
+                    }
+                });
+
+
+                if (g28Data_1.attorney_number) {
+                    form.getTextField("attorney_number").setText(g28Data_1.attorney_number);
+                }
+                if (g28Data_1.attorney_city) {
+                    form.getTextField("attorney_city").setText(g28Data_1.attorney_city);
+                }
+                if (g28Data_1.attorney_state) {
+                    form.getTextField("attorney_state").setText(g28Data_1.attorney_state);
+                }
+                if (g28Data_1.attorney_zip) {
+                    form.getTextField("attorney_zip").setText(g28Data_1.attorney_zip);
+                }
+                if (g28Data_1.attorney_province) {
+                    form.getTextField("attorney_province").setText(g28Data_1.attorney_province);
+                }
+                if (g28Data_1.attorney_postal) {
+                    form.getTextField("attorney_postal").setText(g28Data_1.attorney_postal);
+                }
+                if (g28Data_1.attorney_country) {
+                    form.getTextField("attorney_country").setText(g28Data_1.attorney_country);
+                }
+                if (g28Data_1.attorney_telephone) {
+                    form.getTextField("attorney_telephone").setText(g28Data_1.attorney_telephone);
+                }
+                if (g28Data_1.attorney_mobile) {
+                    form.getTextField("attorney_mobile").setText(g28Data_1.attorney_mobile);
+                }
+                if (g28Data_1.attorney_email) {
+                    form.getTextField("attorney_email").setText(g28Data_1.attorney_email);
+                }
+                if (g28Data_1.attorney_fax) {
+                    form.getTextField("attorney_fax").setText(g28Data_1.attorney_fax);
+                }
+
+
+
+                // 2. Part 2: Eligibility Information
+
+                // 3. Part 3: Notice of Appearance
+
+                // 4. Part 4: Client's Consent to Representation and Signature
+
+                // 5. Part 5: Signature of Attorney or Accredited Representative
+
+                form.updateFieldAppearances(helvetica);
+
+                const pdfBytes = await pdfDoc.save();
+                showG28PdfPreview(pdfBytes);
+
+                console.log("Editable G-28 PDF preview generated successfully");
+                setG28PreviewButtonReady();
+            } catch (err) {
+                catchError(err);
+            }
+        }
+
+        function renderDownloadGate() {
+            const validationMap = window.g28DownloadValidationMap || {};
+            const formSection = document.querySelector(".form-section #generatePdfContainer");
+            if (!formSection) {
+                console.warn("generatePdfContainer not found");
+                return;
+            }
+
+            formSection.innerHTML = "";
+            resetG28PdfPreviewWorkflow();
+
+            const container = document.createElement("div");
+            container.classList.add("mt-4", "text-center");
+
+            const incompletePages = [];
+
+            Object.keys(validationMap).forEach((key) => {
+                const status = localStorage.getItem(key);
+                if (status !== "true") {
+                    const { label, href } = validationMap[key];
+                    const item = document.createElement("p");
+                    item.innerHTML = `\u274C You need to complete and submit <a href="${href}">${label}</a>.`;
+                    container.appendChild(item);
+                    incompletePages.push(label);
+                }
+            });
+
+            if (incompletePages.length > 0) {
+                const header = document.createElement("h5");
+                header.textContent = "Incomplete Sections Found:";
+                header.classList.add("mb-3", "text-danger");
+
+                formSection.appendChild(header);
+                formSection.appendChild(container);
+                return;
+            }
+
+            const successMsg = document.createElement("p");
+            successMsg.textContent = "All sections completed. Preview your PDF before downloading.";
+            successMsg.classList.add("text-success", "mb-3");
+
+            const btn = document.createElement("button");
+            btn.className = "btn btn-success glow-btn";
+            btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+            btn.id = "generatePdfBtn";
+            btn.type = "button";
+
+            btn.addEventListener("click", () => {
+                if (typeof fillForm === "function") {
+                    fillForm();
+                } else {
+                    alert(window.FillvisaI18n?.t("fillForm() not defined yet.") ?? "fillForm() not defined yet.");
+                }
+            });
+
+            formSection.appendChild(successMsg);
+            formSection.appendChild(btn);
+            window.FillvisaSimpleCitizen?.mount({
+               form: "g-28",
+               placement: "download_gate",
+               target: formSection,
+               copy: {
+                  title: "Looking for immigration filing support?",
+                  body: "Your G-28 is ready to preview. If you are exploring additional immigration filing support, check whether SimpleCitizen fits your needs and coordinate with your current representative."
+               }
+            });
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            renderDownloadGate();
+
+            const downloadButton = document.getElementById("downloadPdfBtn");
+            if (downloadButton) {
+                downloadButton.addEventListener("click", downloadG28PreviewedPdf);
+            }
+        });
+    </script>
+<script>
+        function updateSidebarStatus() {
+            document.querySelectorAll("[data-page]").forEach((el) => {
+                const page = el.getAttribute("data-page");
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+
+                el.textContent = el.textContent.replace(" \u2705", "");
+
+                if (isValid) {
+                    el.textContent += " \u2705";
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+    </script>
+<script>
+        function updateMobileNavStatus() {
+            const select = document.getElementById("pageSelect");
+
+            if (!select) return;
+
+            Array.from(select.options).forEach(option => {
+                const page = option.dataset.page;
+                if (!page) return;
+
+                option.textContent = option.textContent.replace(" \u2705", "");
+
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+                if (isValid) {
+                    option.textContent += " \u2705";
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", updateMobileNavStatus);
+    </script>
+
+</body>
+</html>

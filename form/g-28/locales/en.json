@@ -205,5 +205,12 @@
   "copy.optional_guided_support": "Optional guided support",
   "copy.explore_simplecitizen": "Explore SimpleCitizen",
   "copy.use_code_fillvisa_for_10_off": "Use code FILLVISA for 10% off.",
-  "copy.fillvisa_remains_free_to_use": "Fillvisa remains free to use."
+  "copy.fillvisa_remains_free_to_use": "Fillvisa remains free to use.",
+  "meta.title.info-attorney": "Form G-28 - Part 1: Information About Attorney or Accredited Representative | Fillvisa",
+  "meta.title.info-eligibility": "Form G-28 - Part 2: Eligibility Information | Fillvisa",
+  "meta.title.notice": "Form G-28 - Part 3: Notice of Appearance | Fillvisa",
+  "meta.title.client-consent": "Form G-28 - Part 4: Client Consent and Signature | Fillvisa",
+  "meta.title.sign-attorney": "Form G-28 - Part 5: Attorney Signature | Fillvisa",
+  "meta.title.download": "Download Your Form G-28 PDF | Fillvisa",
+  "meta.description": "Complete the G-28 sections in your browser and prepare the USCIS PDF for review."
 }

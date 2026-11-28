@@ -474,5 +474,12 @@
   "copy.text_233_complete": "Part 3: Requestor's Statement, Contact Information, Declaration, Certification, and Signature ✅",
   "copy.shared_458_complete": "Part 4: Interpreter's Info ✅",
   "copy.shared_459_complete": "Part 5: Preparer's Info ✅",
-  "copy.pdf_edition_date": "Apr 1, 2024"
+  "copy.pdf_edition_date": "Apr 1, 2024",
+  "meta.title.person-filling": "Form I-907 - Part 1: Information About the Person Filing This Request | Fillvisa",
+  "meta.title.request-info": "Form I-907 - Part 2: Information About the Request | Fillvisa",
+  "meta.title.requestor-statement": "Form I-907 - Part 3: Requestor's Statement and Information | Fillvisa",
+  "meta.title.interpreter-info": "Form I-907 - Part 4: Interpreter's Information | Fillvisa",
+  "meta.title.preparer-info": "Form I-907 - Part 5: Preparer's Information | Fillvisa",
+  "meta.title.download": "Download Your Form I-907 PDF | Fillvisa",
+  "meta.description": "Complete Form I-907 in your browser, then review and download the USCIS PDF."
 }

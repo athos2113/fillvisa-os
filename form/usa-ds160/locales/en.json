@@ -1364,5 +1364,21 @@
   "preview.Dob Month": "Dob Month",
   "preview.Dob Year": "Dob Year",
   "preview.Languages {index}": "Languages {index}",
-  "preview.CountriesVisited {index}": "CountriesVisited {index}"
+  "preview.CountriesVisited {index}": "CountriesVisited {index}",
+  "meta.title.personal-1": "DS-160: Personal Information 1 | Fillvisa",
+  "meta.description": "Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application.",
+  "meta.title.personal-2": "DS-160: Personal Information 2 | Fillvisa",
+  "meta.title.travel": "DS-160: Travel Information | Fillvisa",
+  "meta.title.companion": "DS-160: Travel Companions | Fillvisa",
+  "meta.title.previous-usa-travel": "DS-160: Previous U.S. Travel | Fillvisa",
+  "meta.title.address-phone": "DS-160: Address and Phone | Fillvisa",
+  "meta.title.passport": "DS-160: Passport | Fillvisa",
+  "meta.title.us-contact": "DS-160: U.S. Contact | Fillvisa",
+  "meta.title.family": "DS-160: Family | Fillvisa",
+  "meta.title.spouse": "DS-160: Spouse | Fillvisa",
+  "meta.title.present-work": "DS-160: Present Work and Education | Fillvisa",
+  "meta.title.previous-work": "DS-160: Previous Work and Education | Fillvisa",
+  "meta.title.additional-work": "DS-160: Additional Work and Education | Fillvisa",
+  "meta.title.security": "DS-160: Security and Background | Fillvisa",
+  "meta.title.automate": "DS-160: Automate | Fillvisa"
 }

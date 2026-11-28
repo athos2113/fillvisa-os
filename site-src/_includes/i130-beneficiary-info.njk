@@ -1,0 +1,2174 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.beneficiary-info'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.beneficiary-info'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.beneficiary-info'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-130/beneficiary-info.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-130/beneficiary-info.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="relationship.html">{{ formCopy['copy.part_1_relationship'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-about-you.html">{{ formCopy['copy.part_2_information_about_you'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="biographic-info.html">{{ formCopy['copy.part_3_biographic_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" data-page="4" href="beneficiary-info.html">{{ formCopy['copy.part_4_information_about_beneficiary'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="other-info.html">{{ formCopy['copy.part_5_other_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="petitioner-info.html">{{ formCopy['copy.part_6_petitioner_s_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="interpreter-info.html">{{ formCopy['copy.part_7_interpreter_s_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="8" href="preparer-info.html">{{ formCopy['copy.part_8_preparer_s_information'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="{{ formCopy['copy.breadcrumb'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.i_130_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.information_about_beneficiary'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.section'] }}">
+<option data-page="1" value="relationship.html">{{ formCopy['copy.part_1_relationship'] }}</option>
+<option data-page="2" value="info-about-you.html">{{ formCopy['copy.part_2_information_about_you'] }}</option>
+<option data-page="3" value="biographic-info.html">{{ formCopy['copy.part_3_biographic_information'] }}</option>
+<option data-page="4" selected="" value="beneficiary-info.html">{{ formCopy['copy.part_4_information_about_beneficiary'] }}</option>
+<option data-page="5" value="other-info.html">{{ formCopy['copy.part_5_other_information'] }}</option>
+<option data-page="6" value="petitioner-info.html">{{ formCopy['copy.part_6_petitioner_s_information'] }}</option>
+<option data-page="7" value="interpreter-info.html">{{ formCopy['copy.part_7_interpreter_s_information'] }}</option>
+<option data-page="8" value="preparer-info.html">{{ formCopy['copy.part_8_preparer_s_information'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.part_4_information_about_beneficiary'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.provide_the_beneficiary_s_identity_address_and_contact_information'] }}</p>
+<section class="container my-4 px-0" id="beneficiary-information">
+<h4 class="mt-4">{{ formCopy['copy.identification_numbers'] }}</h4>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.1_alien_registration_number_a_number_if_any'] }}</label>
+<input class="form-control" id="beneficiary_a_number" inputmode="numeric" maxlength="9" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_a_number_up_to_9_digits_or_leave_it_blank'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.2_uscis_online_account_number_if_any'] }}</label>
+<input class="form-control" id="beneficiary_uscis_number" inputmode="numeric" maxlength="12" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_uscis_online_account_number_up_to_12_digits_or_leave_it_blank'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.3_u_s_social_security_number_if_any'] }}</label>
+<input class="form-control" id="beneficiary_ssn" inputmode="numeric" maxlength="9" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_9_digit_social_security_number_or_leave_it_blank'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.beneficiary_s_full_name'] }}</h4>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.4_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.beneficiary_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.4_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.beneficiary_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.4_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_middlename" type="text"/>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.other_names_used_if_any'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.provide_all_other_names_the_beneficiary_has_ever_used_including_aliases_maiden_name_a'] }}</p>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.5_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_other_lastname" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.5_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_other_firstname" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.5_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_other_middlename" type="text"/>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.other_information_about_beneficiary'] }}</h4>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.6_city_town_village_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.city_town_or_village_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.7_country_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.country_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.8_date_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_of_birth'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.9_sex'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_male" name="beneficiary_sex" type="radio" value="male"/>
+<label class="form-check-label" for="beneficiary_male">{{ formCopy['beneficiary_male'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_female" name="beneficiary_sex" type="radio" value="female"/>
+<label class="form-check-label" for="beneficiary_female">{{ formCopy['beneficiary_female'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-5">
+<label class="form-label d-block">{{ formCopy['copy.10_has_anyone_else_ever_filed_a_petition_for_the_beneficiary'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_filed_yes" name="beneficiary_filed" type="radio" value="yes"/>
+<label class="form-check-label" for="beneficiary_filed_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_filed_no" name="beneficiary_filed" type="radio" value="no"/>
+<label class="form-check-label" for="beneficiary_filed_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_filed_unknown" name="beneficiary_filed" type="radio" value="unknown"/>
+<label class="form-check-label" for="beneficiary_filed_unknown">{{ formCopy['beneficiary_filed_unknown'] }}</label>
+</div>
+</div>
+<div class="form-text">{{ formCopy['copy.select_unknown_only_if_you_do_not_know_and_the_beneficiary_also_does_not_know'] }}</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.beneficiary_s_physical_address'] }}</h4>
+<div class="alert alert-secondary" role="alert">{{ formCopy['copy.if_the_beneficiary_lives_outside_the_united_states_in_a_home_without_a_street_number_'] }}</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.11_a_street_number_and_name'] }}</label>
+<input class="form-control" id="beneficiary_physical_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_street_number_and_name_is_required_for_a_u_s_physical_address'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.11_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_physical_apt" name="beneficiary_physical_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="beneficiary_physical_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_physical_ste" name="beneficiary_physical_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="beneficiary_physical_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_physical_flr" name="beneficiary_physical_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="beneficiary_physical_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="beneficiary_physical_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.11_c_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_physical_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.11_d_state'] }}</label>
+<select class="form-select" id="beneficiary_physical_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_physical_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.11_e_zip_code'] }}</label>
+<input class="form-control" id="beneficiary_physical_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.11_f_province'] }}</label>
+<input class="form-control" id="beneficiary_physical_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.11_g_postal_code'] }}</label>
+<input class="form-control" id="beneficiary_physical_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.11_h_country'] }}</label>
+<input class="form-control" id="beneficiary_physical_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_country_is_required'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.other_address_and_contact_information'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.provide_the_address_in_the_united_states_where_the_beneficiary_intends_to_live_if_dif'] }}</p>
+<div class="form-check mb-3">
+<input class="form-check-input" id="beneficiary_other_same" type="checkbox"/>
+<label class="form-check-label" for="beneficiary_other_same">{{ formCopy['beneficiary_other_same'] }}</label>
+</div>
+<div id="beneficiaryOtherAddressSection">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.12_a_street_number_and_name'] }}</label>
+<input class="form-control" id="beneficiary_other_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.u_s_address_street_number_and_name_is_required_or_mark_it_as_same_as_physical_address'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.12_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_other_apt" name="beneficiary_other_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="beneficiary_other_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_other_ste" name="beneficiary_other_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="beneficiary_other_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_other_flr" name="beneficiary_other_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="beneficiary_other_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="beneficiary_other_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.12_c_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_other_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.u_s_address_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.12_d_state'] }}</label>
+<select class="form-select" id="beneficiary_other_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.12_e_zip_code'] }}</label>
+<input class="form-control" id="beneficiary_other_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+</div>
+<p class="mb-3 mt-4">{{ formCopy['copy.provide_the_beneficiary_s_address_outside_the_united_states_if_different_from_the_phy'] }}</p>
+<div class="form-check mb-3">
+<input class="form-check-input" id="beneficiary_outside_same" type="checkbox"/>
+<label class="form-check-label" for="beneficiary_outside_same">{{ formCopy['beneficiary_outside_same'] }}</label>
+</div>
+<div id="beneficiaryOutsideAddressSection">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.13_a_street_number_and_name'] }}</label>
+<input class="form-control" id="beneficiary_outside_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.outside_u_s_street_number_and_name_is_required_or_mark_it_as_same_as_physical_address'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.13_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_outside_apt" name="beneficiary_outside_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="beneficiary_outside_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_outside_ste" name="beneficiary_outside_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="beneficiary_outside_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_outside_flr" name="beneficiary_outside_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="beneficiary_outside_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="beneficiary_outside_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_c_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_outside_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.outside_u_s_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_d_province'] }}</label>
+<input class="form-control" id="beneficiary_outside_province" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_e_postal_code'] }}</label>
+<input class="form-control" id="beneficiary_outside_postal" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_f_country'] }}</label>
+<input class="form-control" id="beneficiary_outside_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.outside_u_s_country_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.14_daytime_telephone_number_if_any'] }}</label>
+<input class="form-control" id="beneficiary_outside_telephone" type="tel"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_daytime_telephone_number_or_leave_it_blank'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.15_mobile_telephone_number_if_any'] }}</label>
+<input class="form-control" id="beneficiary_outside_mobile" type="tel"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_mobile_telephone_number_or_leave_it_blank'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.16_email_address_if_any'] }}</label>
+<input class="form-control" id="beneficiary_outside_email" type="email"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_email_address_or_leave_it_blank'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.beneficiary_s_marital_information'] }}</h4>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.17_how_many_times_has_the_beneficiary_been_married'] }}</label>
+<input class="form-control" id="beneficiary_marriage_number" inputmode="numeric" maxlength="2" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_number_of_times_the_beneficiary_has_been_married'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.18_current_marital_status'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_marriage_status_single" name="beneficiary_marriage_status" type="radio" value="single"/>
+<label class="form-check-label" for="beneficiary_marriage_status_single">{{ formCopy['beneficiary_marriage_status_single'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_marriage_status_married" name="beneficiary_marriage_status" type="radio" value="married"/>
+<label class="form-check-label" for="beneficiary_marriage_status_married">{{ formCopy['beneficiary_marriage_status_married'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_marriage_status_divorced" name="beneficiary_marriage_status" type="radio" value="divorced"/>
+<label class="form-check-label" for="beneficiary_marriage_status_divorced">{{ formCopy['beneficiary_marriage_status_divorced'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_marriage_status_widowed" name="beneficiary_marriage_status" type="radio" value="widowed"/>
+<label class="form-check-label" for="beneficiary_marriage_status_widowed">{{ formCopy['beneficiary_marriage_status_widowed'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_marriage_status_separated" name="beneficiary_marriage_status" type="radio" value="separated"/>
+<label class="form-check-label" for="beneficiary_marriage_status_separated">{{ formCopy['beneficiary_marriage_status_separated'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_marriage_status_annulled" name="beneficiary_marriage_status" type="radio" value="annulled"/>
+<label class="form-check-label" for="beneficiary_marriage_status_annulled">{{ formCopy['beneficiary_marriage_status_annulled'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<div class="d-none" id="beneficiaryCurrentMarriageSection">
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.19_date_of_current_marriage'] }}</label>
+<input class="form-control" id="beneficiary_marriage_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_current_marriage_date'] }}</div>
+</div>
+</div>
+<h4 class="mt-4">{{ formCopy['copy.place_of_beneficiary_s_current_marriage'] }}</h4>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.20_a_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_marriage_current_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.city_or_town_of_current_marriage_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.20_b_state'] }}</label>
+<select class="form-select" id="beneficiary_marriage_current_dropdown">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_marriage_location'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.20_c_province'] }}</label>
+<input class="form-control" id="beneficiary_marriage_current_province" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.20_d_country'] }}</label>
+<input class="form-control" id="beneficiary_marriage_current_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.country_of_current_marriage_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="d-none" id="beneficiarySpouseHistorySection">
+<h4 class="mt-5">{{ formCopy['copy.names_of_beneficiary_s_spouses_if_any'] }}</h4>
+<p class="mb-4">{{ formCopy['copy.provide_information_on_the_beneficiary_s_current_spouse_first_if_currently_married_an'] }}</p>
+<h5>{{ formCopy['copy.spouse_1'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.21_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse1_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_1_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.21_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse1_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_1_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.21_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse1_middlename" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.22_date_marriage_ended'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse1_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_date_this_marriage_ended'] }}</div>
+</div>
+</div>
+<h5 class="mt-4">{{ formCopy['copy.spouse_2'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.23_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse2_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_2_family_name_is_required_when_spouse_2_is_provided'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.23_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse2_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_2_given_name_is_required_when_spouse_2_is_provided'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.23_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse2_middlename" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.24_date_marriage_ended'] }}</label>
+<input class="form-control" id="beneficiary_marriage_spouse2_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_date_this_marriage_ended'] }}</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.information_about_beneficiary_s_family'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.provide_information_about_the_beneficiary_s_spouse_and_children'] }}</p>
+<input id="beneficiary_family_count" type="hidden" value="0"/>
+<div id="beneficiaryFamilyList">
+<div class="beneficiary-family-person bg-light p-4 rounded d-none" data-person="1" id="beneficiaryFamilyPerson1">
+<h5>{{ formCopy['copy.person_1'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.25_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family1_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_1_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.25_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family1_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_1_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.25_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family1_middlename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.26_relationship'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family1_relationship" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_1_relationship_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.27_date_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family1_dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_person_1_date_of_birth'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.28_country_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family1_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_1_country_of_birth_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="beneficiary-family-person bg-light p-4 rounded d-none" data-person="2" id="beneficiaryFamilyPerson2">
+<h5>{{ formCopy['copy.person_2'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.29_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family2_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_2_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.29_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family2_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_2_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.29_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family2_middlename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.30_relationship'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family2_relationship" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_2_relationship_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.31_date_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family2_dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_person_2_date_of_birth'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.32_country_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family2_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_2_country_of_birth_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="beneficiary-family-person bg-light p-4 rounded d-none" data-person="3" id="beneficiaryFamilyPerson3">
+<h5>{{ formCopy['copy.person_3'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.33_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family3_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_3_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.33_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family3_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_3_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.33_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family3_middlename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.34_relationship'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family3_relationship" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_3_relationship_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.35_date_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family3_dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_person_3_date_of_birth'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.36_country_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family3_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_3_country_of_birth_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="beneficiary-family-person bg-light p-4 rounded d-none" data-person="4" id="beneficiaryFamilyPerson4">
+<h5>{{ formCopy['copy.person_4'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.37_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family4_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_4_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.37_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family4_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_4_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.37_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family4_middlename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.38_relationship'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family4_relationship" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_4_relationship_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.39_date_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family4_dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_person_4_date_of_birth'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.40_country_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family4_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_4_country_of_birth_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="beneficiary-family-person bg-light p-4 rounded d-none" data-person="5" id="beneficiaryFamilyPerson5">
+<h5>{{ formCopy['copy.person_5'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.41_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family5_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_5_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.41_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family5_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_5_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.41_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family5_middlename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.42_relationship'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family5_relationship" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_5_relationship_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.43_date_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family5_dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_person_5_date_of_birth'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.44_country_of_birth'] }}</label>
+<input class="form-control" id="beneficiary_marriage_family5_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.person_5_country_of_birth_is_required'] }}</div>
+</div>
+</div>
+</div>
+</div>
+<div class="d-flex gap-3 flex-wrap mt-4">
+<button class="btn btn-outline-primary" id="addBeneficiaryFamilyBtn" type="button">{{ formCopy['addBeneficiaryFamilyBtn'] }}</button>
+<button class="btn btn-outline-secondary d-none" id="removeBeneficiaryFamilyBtn" type="button">{{ formCopy['removeBeneficiaryFamilyBtn'] }}</button>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.beneficiary_s_entry_information'] }}</h4>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.45_was_the_beneficiary_ever_in_the_united_states'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_entry_yes" name="beneficiary_entry" type="radio" value="yes"/>
+<label class="form-check-label" for="beneficiary_entry_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_entry_no" name="beneficiary_entry" type="radio" value="no"/>
+<label class="form-check-label" for="beneficiary_entry_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+</div>
+<div class="invalid-feedback d-block" id="beneficiaryEntryFeedback"></div>
+</div>
+<div class="d-none" id="beneficiaryCurrentUsSection">
+<label class="form-label d-block">{{ formCopy['copy.is_the_beneficiary_currently_in_the_united_states'] }}</label>
+<div class="d-flex gap-4 flex-wrap mb-3">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_currently_usa_yes" name="beneficiary_currently_usa" type="radio" value="yes"/>
+<label class="form-check-label" for="beneficiary_currently_usa_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_currently_usa_no" name="beneficiary_currently_usa" type="radio" value="no"/>
+<label class="form-check-label" for="beneficiary_currently_usa_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="beneficiaryEntryDetailSection">
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.46_a_class_of_admission'] }}</label>
+<input class="form-control" id="beneficiary_class_admission" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.class_of_admission_is_required_when_the_beneficiary_is_currently_in_the_united_states'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.46_b_form_i_94_arrival_departure_record_number'] }}</label>
+<input class="form-control" id="beneficiary_i94" maxlength="11" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_i_94_number_up_to_11_characters'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.46_c_date_of_arrival'] }}</label>
+<input class="form-control" id="beneficiary_arrival_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_of_arrival'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.46_d_date_authorized_stay_expires'] }}</label>
+<input class="form-control" id="beneficiary_expire_date" type="date"/>
+<div class="form-text">{{ formCopy['copy.if_applicable_enter_the_expiration_date_if_the_pdf_must_show_duration_of_status_enter'] }}</div>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_expiration_date'] }}</div>
+</div>
+</div>
+</div>
+<h5 class="mt-4">{{ formCopy['copy.passport_or_travel_document'] }}</h5>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.47_passport_number'] }}</label>
+<input class="form-control" id="beneficiary_passport" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.48_travel_document_number'] }}</label>
+<input class="form-control" id="beneficiary_travel_number" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.49_country_of_issuance_for_passport_or_travel_document'] }}</label>
+<input class="form-control" id="beneficiary_travel_country" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.50_expiration_date_for_passport_or_travel_document'] }}</label>
+<input class="form-control" id="beneficiary_travel_expire_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_passport_or_travel_document_expiration_date'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.beneficiary_s_employment_information'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.provide_the_beneficiary_s_current_employment_information_if_applicable'] }}</p>
+<div class="form-check mb-3">
+<input class="form-check-input" id="beneficiary_employment_unemployed" type="checkbox"/>
+<label class="form-check-label" for="beneficiary_employment_unemployed">{{ formCopy['beneficiary_employment_unemployed'] }}</label>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.51_a_name_of_current_employer'] }}</label>
+<input class="form-control" id="beneficiary_employment_name" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_employer_name_or_mark_the_beneficiary_as_unemployed'] }}</div>
+</div>
+<div id="beneficiaryEmploymentDetailSection">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.51_b_street_number_and_name'] }}</label>
+<input class="form-control" id="beneficiary_employment_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_street_number_and_name_is_required'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.51_c_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_employment_apt" name="beneficiary_employment_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="beneficiary_employment_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_employment_ste" name="beneficiary_employment_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="beneficiary_employment_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_employment_flr" name="beneficiary_employment_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="beneficiary_employment_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="beneficiary_employment_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.51_d_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_employment_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.51_e_state'] }}</label>
+<select class="form-select us-state-select" id="beneficiary_employment_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_employer_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.51_f_zip_code'] }}</label>
+<input class="form-control" id="beneficiary_employment_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.51_g_province'] }}</label>
+<input class="form-control" id="beneficiary_employment_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.51_h_postal_code'] }}</label>
+<input class="form-control" id="beneficiary_employment_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.51_i_country'] }}</label>
+<input class="form-control" id="beneficiary_employment_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_country_is_required'] }}</div>
+</div>
+</div>
+<div class="col-md-6 mb-3 px-0">
+<label class="form-label">{{ formCopy['copy.52_date_employment_began'] }}</label>
+<input class="form-control" id="beneficiary_employment_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_employment_start_date'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.additional_information_about_beneficiary'] }}</h4>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.53_was_the_beneficiary_ever_in_immigration_proceedings'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_proceeding_yes" name="beneficiary_proceeding" type="radio" value="yes"/>
+<label class="form-check-label" for="beneficiary_proceeding_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_proceeding_no" name="beneficiary_proceeding" type="radio" value="no"/>
+<label class="form-check-label" for="beneficiary_proceeding_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="beneficiaryProceedingDetailSection">
+<label class="form-label d-block">{{ formCopy['copy.54_type_of_proceedings'] }}</label>
+<div class="row mb-3">
+<div class="col-md-6">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_proceeding_type_removal" name="beneficiary_proceeding_type" type="radio" value="removal"/>
+<label class="form-check-label" for="beneficiary_proceeding_type_removal">{{ formCopy['beneficiary_proceeding_type_removal'] }}</label>
+</div>
+</div>
+<div class="col-md-6">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_proceeding_type_exclusion" name="beneficiary_proceeding_type" type="radio" value="exclusion"/>
+<label class="form-check-label" for="beneficiary_proceeding_type_exclusion">{{ formCopy['beneficiary_proceeding_type_exclusion'] }}</label>
+</div>
+</div>
+<div class="col-md-6">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_proceeding_type_rescission" name="beneficiary_proceeding_type" type="radio" value="rescission"/>
+<label class="form-check-label" for="beneficiary_proceeding_type_rescission">{{ formCopy['beneficiary_proceeding_type_rescission'] }}</label>
+</div>
+</div>
+<div class="col-md-6">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_proceeding_type_other" name="beneficiary_proceeding_type" type="radio" value="other"/>
+<label class="form-check-label" for="beneficiary_proceeding_type_other">{{ formCopy['beneficiary_proceeding_type_other'] }}</label>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.55_a_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_proceeding_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.proceedings_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.55_b_state'] }}</label>
+<select class="form-select us-state-select" id="beneficiary_proceeding_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.proceedings_state_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.56_date'] }}</label>
+<input class="form-control" id="beneficiary_proceeding_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_proceedings_date'] }}</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.name_and_foreign_address_in_native_written_language'] }}</h4>
+<div class="form-check mb-3">
+<input class="form-check-input" id="beneficiary_native_required" type="checkbox"/>
+<label class="form-check-label" for="beneficiary_native_required">{{ formCopy['beneficiary_native_required'] }}</label>
+</div>
+<div class="d-none" id="beneficiaryNativeSection">
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.57_a_family_name_last_name'] }}</label>
+<input class="form-control" id="beneficiary_native_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.native_language_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.57_b_given_name_first_name'] }}</label>
+<input class="form-control" id="beneficiary_native_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.native_language_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.57_c_middle_name'] }}</label>
+<input class="form-control" id="beneficiary_native_middlename" type="text"/>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.58_a_street_number_and_name'] }}</label>
+<input class="form-control" id="beneficiary_native_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.native_language_street_number_and_name_is_required'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.58_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_native_apt" name="beneficiary_native_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="beneficiary_native_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_native_ste" name="beneficiary_native_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="beneficiary_native_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_native_flr" name="beneficiary_native_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="beneficiary_native_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="beneficiary_native_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.58_c_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_native_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.native_language_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.58_d_province'] }}</label>
+<input class="form-control" id="beneficiary_native_province" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.58_e_postal_code'] }}</label>
+<input class="form-control" id="beneficiary_native_postal" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.58_f_country'] }}</label>
+<input class="form-control" id="beneficiary_native_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.native_language_country_is_required'] }}</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.last_address_where_you_physically_lived_together'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.if_filing_for_your_spouse_provide_the_last_address_where_you_physically_lived_togethe'] }}</p>
+<div class="form-check mb-3">
+<input class="form-check-input" id="beneficiary_last_never_lived" type="checkbox"/>
+<label class="form-check-label" for="beneficiary_last_never_lived">{{ formCopy['beneficiary_last_never_lived'] }}</label>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.59_a_street_number_and_name'] }}</label>
+<input class="form-control" id="beneficiary_last_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.last_shared_street_number_and_name_is_required_when_filing_for_a_spouse'] }}</div>
+</div>
+<div id="beneficiaryLastAddressDetailSection">
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.59_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_last_apt" name="beneficiary_last_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="beneficiary_last_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_last_ste" name="beneficiary_last_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="beneficiary_last_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_last_flr" name="beneficiary_last_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="beneficiary_last_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="beneficiary_last_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.59_c_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_last_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.last_shared_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.59_d_state'] }}</label>
+<select class="form-select us-state-select" id="beneficiary_last_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_last_shared_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.59_e_zip_code'] }}</label>
+<input class="form-control" id="beneficiary_last_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.59_f_province'] }}</label>
+<input class="form-control" id="beneficiary_last_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.59_g_postal_code'] }}</label>
+<input class="form-control" id="beneficiary_last_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.59_h_country'] }}</label>
+<input class="form-control" id="beneficiary_last_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.last_shared_country_is_required'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.60_a_date_from'] }}</label>
+<input class="form-control" id="beneficiary_last_date_from" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_from'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.60_b_date_to'] }}</label>
+<input class="form-control" id="beneficiary_last_date_to" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_to'] }}</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.beneficiary_s_processing_location'] }}</h4>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.where_will_the_beneficiary_apply'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_processing_usa" name="beneficiary_processing" type="radio" value="usa"/>
+<label class="form-check-label" for="beneficiary_processing_usa">{{ formCopy['beneficiary_processing_usa'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="beneficiary_processing_abroad" name="beneficiary_processing" type="radio" value="abroad"/>
+<label class="form-check-label" for="beneficiary_processing_abroad">{{ formCopy['beneficiary_processing_abroad'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="beneficiaryUsaProcessingSection">
+<p class="mb-3">{{ formCopy['copy.the_beneficiary_is_in_the_united_states_and_will_apply_for_adjustment_of_status_at_th'] }}</p>
+<div class="row">
+<div class="col-md-8 mb-3">
+<label class="form-label">{{ formCopy['copy.61_a_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_usa_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.uscis_office_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.61_b_state'] }}</label>
+<select class="form-select us-state-select" id="beneficiary_usa_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.uscis_office_state_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="d-none" id="beneficiaryAbroadProcessingSection">
+<p class="mb-3">{{ formCopy['copy.the_beneficiary_will_apply_for_an_immigrant_visa_abroad_at_the_u_s_embassy_or_u_s_con'] }}</p>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.62_a_city_or_town'] }}</label>
+<input class="form-control" id="beneficiary_abroad_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.embassy_or_consulate_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.62_b_province'] }}</label>
+<input class="form-control" id="beneficiary_abroad_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.62_c_country'] }}</label>
+<input class="form-control" id="beneficiary_abroad_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.embassy_or_consulate_country_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center mt-5">
+<a class="btn btn-outline-secondary w-50 w-md-auto" href="biographic-info.html">{{ formCopy['copy.previous_part_3'] }}</a>
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()" type="button">{{ formCopy['copy.submit'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="other-info.html">{{ formCopy['copy.next_part_5_other_information'] }}</a>
+</div>
+</section>
+</main>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/i-130/maps/beneficiary-info-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script>
+      document.addEventListener("DOMContentLoaded", function () {
+         const currentPage = window.location.pathname.split("/").pop();
+
+         document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+               document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+               link.classList.add("active");
+               link.scrollIntoView({
+                  behavior: "smooth",
+                  block: "center"
+               });
+            }
+         });
+      });
+   </script>
+<script>
+      const autosaveToast = document.createElement("div");
+      autosaveToast.id = "autosave-toast";
+      autosaveToast.style.cssText =
+         "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+      autosaveToast.innerText = "\u2705 Autosaved";
+      document.body.appendChild(autosaveToast);
+
+      function showAutosaveToast() {
+         autosaveToast.style.display = "block";
+         setTimeout(() => {
+            autosaveToast.style.display = "none";
+         }, 1500);
+      }
+
+      const beneficiaryTextFieldIds = [
+         "beneficiary_a_number", "beneficiary_uscis_number", "beneficiary_ssn", "beneficiary_lastname",
+         "beneficiary_firstname", "beneficiary_middlename", "beneficiary_other_lastname",
+         "beneficiary_other_firstname", "beneficiary_other_middlename", "beneficiary_city",
+         "beneficiary_country", "beneficiary_dob", "beneficiary_physical_street",
+         "beneficiary_physical_number", "beneficiary_physical_city", "beneficiary_physical_state",
+         "beneficiary_physical_zip", "beneficiary_physical_province", "beneficiary_physical_postal",
+         "beneficiary_physical_country", "beneficiary_other_street", "beneficiary_other_number",
+         "beneficiary_other_city", "beneficiary_other_state", "beneficiary_other_zip",
+         "beneficiary_outside_street", "beneficiary_outside_number", "beneficiary_outside_city",
+         "beneficiary_outside_province", "beneficiary_outside_postal", "beneficiary_outside_country",
+         "beneficiary_outside_telephone", "beneficiary_outside_mobile", "beneficiary_outside_email",
+         "beneficiary_marriage_number", "beneficiary_marriage_date", "beneficiary_marriage_current_city",
+         "beneficiary_marriage_current_dropdown", "beneficiary_marriage_current_province",
+         "beneficiary_marriage_current_country", "beneficiary_marriage_spouse1_lastname",
+         "beneficiary_marriage_spouse1_firstname", "beneficiary_marriage_spouse1_middlename",
+         "beneficiary_marriage_spouse1_date", "beneficiary_marriage_spouse2_lastname",
+         "beneficiary_marriage_spouse2_firstname", "beneficiary_marriage_spouse2_middlename",
+         "beneficiary_marriage_spouse2_date", "beneficiary_family_count",
+         "beneficiary_marriage_family1_lastname", "beneficiary_marriage_family1_firstname",
+         "beneficiary_marriage_family1_middlename", "beneficiary_marriage_family1_relationship",
+         "beneficiary_marriage_family1_dob", "beneficiary_marriage_family1_country",
+         "beneficiary_marriage_family2_lastname", "beneficiary_marriage_family2_firstname",
+         "beneficiary_marriage_family2_middlename", "beneficiary_marriage_family2_relationship",
+         "beneficiary_marriage_family2_dob", "beneficiary_marriage_family2_country",
+         "beneficiary_marriage_family3_lastname", "beneficiary_marriage_family3_firstname",
+         "beneficiary_marriage_family3_middlename", "beneficiary_marriage_family3_relationship",
+         "beneficiary_marriage_family3_dob", "beneficiary_marriage_family3_country",
+         "beneficiary_marriage_family4_lastname", "beneficiary_marriage_family4_firstname",
+         "beneficiary_marriage_family4_middlename", "beneficiary_marriage_family4_relationship",
+         "beneficiary_marriage_family4_dob", "beneficiary_marriage_family4_country",
+         "beneficiary_marriage_family5_lastname", "beneficiary_marriage_family5_firstname",
+         "beneficiary_marriage_family5_middlename", "beneficiary_marriage_family5_relationship",
+         "beneficiary_marriage_family5_dob", "beneficiary_marriage_family5_country",
+         "beneficiary_class_admission", "beneficiary_i94", "beneficiary_arrival_date",
+         "beneficiary_expire_date", "beneficiary_passport", "beneficiary_travel_number",
+         "beneficiary_travel_country", "beneficiary_travel_expire_date", "beneficiary_employment_name",
+         "beneficiary_employment_street", "beneficiary_employment_number", "beneficiary_employment_city",
+         "beneficiary_employment_state", "beneficiary_employment_zip", "beneficiary_employment_province",
+         "beneficiary_employment_postal", "beneficiary_employment_country", "beneficiary_employment_date",
+         "beneficiary_proceeding_city", "beneficiary_proceeding_state", "beneficiary_proceeding_date",
+         "beneficiary_native_lastname", "beneficiary_native_firstname", "beneficiary_native_middlename",
+         "beneficiary_native_street", "beneficiary_native_number", "beneficiary_native_city",
+         "beneficiary_native_province", "beneficiary_native_postal", "beneficiary_native_country",
+         "beneficiary_last_street", "beneficiary_last_number", "beneficiary_last_city",
+         "beneficiary_last_state", "beneficiary_last_zip", "beneficiary_last_province",
+         "beneficiary_last_postal", "beneficiary_last_country", "beneficiary_last_date_from",
+         "beneficiary_last_date_to", "beneficiary_usa_city", "beneficiary_usa_state",
+         "beneficiary_abroad_city", "beneficiary_abroad_province", "beneficiary_abroad_country"
+      ];
+
+      const beneficiaryCheckboxIds = [
+         "beneficiary_male", "beneficiary_female", "beneficiary_filed_yes", "beneficiary_filed_no",
+         "beneficiary_filed_unknown", "beneficiary_physical_apt", "beneficiary_physical_ste",
+         "beneficiary_physical_flr", "beneficiary_other_same", "beneficiary_other_apt",
+         "beneficiary_other_ste", "beneficiary_other_flr", "beneficiary_outside_same",
+         "beneficiary_outside_apt", "beneficiary_outside_ste", "beneficiary_outside_flr",
+         "beneficiary_marriage_status_single", "beneficiary_marriage_status_married",
+         "beneficiary_marriage_status_divorced", "beneficiary_marriage_status_widowed",
+         "beneficiary_marriage_status_separated", "beneficiary_marriage_status_annulled",
+         "beneficiary_entry_yes", "beneficiary_entry_no", "beneficiary_currently_usa_yes",
+         "beneficiary_currently_usa_no", "beneficiary_employment_unemployed",
+         "beneficiary_employment_apt", "beneficiary_employment_ste", "beneficiary_employment_flr",
+         "beneficiary_proceeding_yes", "beneficiary_proceeding_no",
+         "beneficiary_proceeding_type_removal", "beneficiary_proceeding_type_exclusion",
+         "beneficiary_proceeding_type_rescission", "beneficiary_proceeding_type_other",
+         "beneficiary_native_required", "beneficiary_native_apt", "beneficiary_native_ste",
+         "beneficiary_native_flr", "beneficiary_last_never_lived", "beneficiary_last_apt",
+         "beneficiary_last_ste", "beneficiary_last_flr", "beneficiary_processing_usa",
+         "beneficiary_processing_abroad"
+      ];
+
+      const beneficiaryPhysicalUnitIdsInline = [
+         "beneficiary_physical_apt",
+         "beneficiary_physical_ste",
+         "beneficiary_physical_flr"
+      ];
+
+      const beneficiaryOtherAddressFieldIds = [
+         "beneficiary_other_street", "beneficiary_other_apt", "beneficiary_other_ste", "beneficiary_other_flr",
+         "beneficiary_other_number", "beneficiary_other_city", "beneficiary_other_state", "beneficiary_other_zip"
+      ];
+
+      const beneficiaryOtherUnitIdsInline = [
+         "beneficiary_other_apt",
+         "beneficiary_other_ste",
+         "beneficiary_other_flr"
+      ];
+
+      const beneficiaryOutsideAddressFieldIds = [
+         "beneficiary_outside_street", "beneficiary_outside_apt", "beneficiary_outside_ste",
+         "beneficiary_outside_flr", "beneficiary_outside_number", "beneficiary_outside_city",
+         "beneficiary_outside_province", "beneficiary_outside_postal", "beneficiary_outside_country"
+      ];
+
+      const beneficiaryOutsideUnitIdsInline = [
+         "beneficiary_outside_apt",
+         "beneficiary_outside_ste",
+         "beneficiary_outside_flr"
+      ];
+
+      const beneficiaryMarriageStatusIdsInline = [
+         "beneficiary_marriage_status_single",
+         "beneficiary_marriage_status_married",
+         "beneficiary_marriage_status_divorced",
+         "beneficiary_marriage_status_widowed",
+         "beneficiary_marriage_status_separated",
+         "beneficiary_marriage_status_annulled"
+      ];
+
+      const beneficiaryCurrentMarriageFieldIdsInline = [
+         "beneficiary_marriage_date",
+         "beneficiary_marriage_current_city",
+         "beneficiary_marriage_current_dropdown",
+         "beneficiary_marriage_current_province",
+         "beneficiary_marriage_current_country"
+      ];
+
+      const beneficiarySpouse1FieldIdsInline = [
+         "beneficiary_marriage_spouse1_lastname",
+         "beneficiary_marriage_spouse1_firstname",
+         "beneficiary_marriage_spouse1_middlename",
+         "beneficiary_marriage_spouse1_date"
+      ];
+
+      const beneficiarySpouse2FieldIdsInline = [
+         "beneficiary_marriage_spouse2_lastname",
+         "beneficiary_marriage_spouse2_firstname",
+         "beneficiary_marriage_spouse2_middlename",
+         "beneficiary_marriage_spouse2_date"
+      ];
+
+      const beneficiaryFamilyPersonFieldIdsInline = Array.from({ length: 5 }, (_, index) => {
+         const person = index + 1;
+         return [
+            `beneficiary_marriage_family${person}_lastname`,
+            `beneficiary_marriage_family${person}_firstname`,
+            `beneficiary_marriage_family${person}_middlename`,
+            `beneficiary_marriage_family${person}_relationship`,
+            `beneficiary_marriage_family${person}_dob`,
+            `beneficiary_marriage_family${person}_country`
+         ];
+      });
+
+      const beneficiaryEntryIdsInline = [
+         "beneficiary_entry_yes",
+         "beneficiary_entry_no"
+      ];
+
+      const beneficiaryCurrentlyUsaIdsInline = [
+         "beneficiary_currently_usa_yes",
+         "beneficiary_currently_usa_no"
+      ];
+
+      const beneficiaryEntryDetailFieldIdsInline = [
+         "beneficiary_class_admission",
+         "beneficiary_i94",
+         "beneficiary_arrival_date",
+         "beneficiary_expire_date"
+      ];
+
+      const beneficiaryEmploymentUnitIdsInline = [
+         "beneficiary_employment_apt",
+         "beneficiary_employment_ste",
+         "beneficiary_employment_flr"
+      ];
+
+      const beneficiaryEmploymentDetailFieldIdsInline = [
+         "beneficiary_employment_street",
+         "beneficiary_employment_apt",
+         "beneficiary_employment_ste",
+         "beneficiary_employment_flr",
+         "beneficiary_employment_number",
+         "beneficiary_employment_city",
+         "beneficiary_employment_state",
+         "beneficiary_employment_zip",
+         "beneficiary_employment_province",
+         "beneficiary_employment_postal",
+         "beneficiary_employment_country",
+         "beneficiary_employment_date"
+      ];
+
+      const beneficiaryProceedingTypeIdsInline = [
+         "beneficiary_proceeding_type_removal",
+         "beneficiary_proceeding_type_exclusion",
+         "beneficiary_proceeding_type_rescission",
+         "beneficiary_proceeding_type_other"
+      ];
+
+      const beneficiaryProceedingDetailFieldIdsInline = [
+         ...beneficiaryProceedingTypeIdsInline,
+         "beneficiary_proceeding_city",
+         "beneficiary_proceeding_state",
+         "beneficiary_proceeding_date"
+      ];
+
+      const beneficiaryNativeUnitIdsInline = [
+         "beneficiary_native_apt",
+         "beneficiary_native_ste",
+         "beneficiary_native_flr"
+      ];
+
+      const beneficiaryNativeFieldIdsInline = [
+         "beneficiary_native_lastname",
+         "beneficiary_native_firstname",
+         "beneficiary_native_middlename",
+         "beneficiary_native_street",
+         "beneficiary_native_apt",
+         "beneficiary_native_ste",
+         "beneficiary_native_flr",
+         "beneficiary_native_number",
+         "beneficiary_native_city",
+         "beneficiary_native_province",
+         "beneficiary_native_postal",
+         "beneficiary_native_country"
+      ];
+
+      const beneficiaryLastUnitIdsInline = [
+         "beneficiary_last_apt",
+         "beneficiary_last_ste",
+         "beneficiary_last_flr"
+      ];
+
+      const beneficiaryLastAddressDetailFieldIdsInline = [
+         "beneficiary_last_apt",
+         "beneficiary_last_ste",
+         "beneficiary_last_flr",
+         "beneficiary_last_number",
+         "beneficiary_last_city",
+         "beneficiary_last_state",
+         "beneficiary_last_zip",
+         "beneficiary_last_province",
+         "beneficiary_last_postal",
+         "beneficiary_last_country",
+         "beneficiary_last_date_from",
+         "beneficiary_last_date_to"
+      ];
+
+      const beneficiaryProcessingIdsInline = [
+         "beneficiary_processing_usa",
+         "beneficiary_processing_abroad"
+      ];
+
+      const beneficiaryUsaProcessingFieldIdsInline = [
+         "beneficiary_usa_city",
+         "beneficiary_usa_state"
+      ];
+
+      const beneficiaryAbroadProcessingFieldIdsInline = [
+         "beneficiary_abroad_city",
+         "beneficiary_abroad_province",
+         "beneficiary_abroad_country"
+      ];
+
+      function populateStateSelects() {
+         const source = document.getElementById("beneficiary_physical_state");
+         if (!source) return;
+
+         document.querySelectorAll("select.us-state-select").forEach(select => {
+            if (select.options.length <= 1) {
+               select.innerHTML = source.innerHTML;
+            }
+         });
+      }
+
+      function getFormData() {
+         const data = {};
+
+         beneficiaryTextFieldIds.forEach(id => {
+            data[id] = document.getElementById(id).value;
+         });
+
+         beneficiaryCheckboxIds.forEach(id => {
+            data[id] = document.getElementById(id).checked;
+         });
+
+         return data;
+      }
+
+      let lastSavedData = {};
+
+      function saveFormToLocalStorage() {
+         const currentData = getFormData();
+         const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+         if (!hasChanged) return;
+
+         localStorage.setItem("i130-4", JSON.stringify(currentData));
+         lastSavedData = currentData;
+         showAutosaveToast();
+      }
+
+      function loadFormFromLocalStorage() {
+         populateStateSelects();
+         const saved = JSON.parse(localStorage.getItem("i130-4") || "null");
+
+         if (saved) {
+            beneficiaryTextFieldIds.forEach(id => {
+               document.getElementById(id).value = saved[id] || "";
+            });
+
+            beneficiaryCheckboxIds.forEach(id => {
+               document.getElementById(id).checked = !!saved[id];
+            });
+
+            lastSavedData = saved;
+         }
+
+         setBeneficiaryFamilyCountInline(inferBeneficiaryFamilyCountInline(saved || {}));
+         toggleBeneficiaryConditionalSections();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      function validateFieldById(fieldId) {
+         const config = fields.find(f => f.id === fieldId);
+         if (!config) return "";
+
+         const el = document.getElementById(fieldId);
+         if (!el) return "";
+
+         const value = el.value.trim();
+
+         if (config.condition && !config.condition()) {
+            el.classList.remove("is-invalid", "is-valid");
+            return "";
+         }
+
+         let isValid;
+         if (!config.required && value === "") {
+            isValid = true;
+         } else {
+            isValid = config.validate(value);
+         }
+
+         if (!isValid) {
+            el.classList.remove("is-valid");
+            el.classList.add("is-invalid");
+            return config.message || "This field is invalid.";
+         }
+
+         el.classList.remove("is-invalid");
+         el.classList.add("is-valid");
+         return "";
+      }
+
+      let debounceTimer;
+
+      document.querySelectorAll("input, select, textarea").forEach(el => {
+         el.addEventListener("input", () => {
+            runLiveValidation(el);
+            localStorage.setItem("i130Valid-4", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+
+         el.addEventListener("change", () => {
+            runLiveValidation(el);
+            localStorage.setItem("i130Valid-4", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+      });
+
+      function clearConditionalFields(ids, preserveStreetId = "") {
+         ids.forEach(id => {
+            if (id === preserveStreetId) return;
+
+            const el = document.getElementById(id);
+            if (!el) return;
+
+            if (el.type === "radio" || el.type === "checkbox") {
+               el.checked = false;
+            } else {
+               el.value = "";
+            }
+
+            el.classList.remove("is-valid", "is-invalid");
+         });
+      }
+
+      function validateFieldsById(ids) {
+         ids.forEach(validateFieldById);
+      }
+
+      function isBeneficiaryOtherSameInline() {
+         return document.getElementById("beneficiary_other_same")?.checked;
+      }
+
+      function isBeneficiaryOutsideSameInline() {
+         return document.getElementById("beneficiary_outside_same")?.checked;
+      }
+
+      function toggleSameAddressSection(same, sectionId, streetId, fieldIds) {
+         const street = document.getElementById(streetId);
+         document.getElementById(sectionId)?.classList.toggle("d-none", same);
+
+         if (same) {
+            clearConditionalFields(fieldIds, streetId);
+            if (street) {
+               street.value = "SAME";
+               street.readOnly = true;
+               street.classList.remove("is-valid", "is-invalid");
+            }
+         } else if (street) {
+            street.readOnly = false;
+            if (street.value.trim().toUpperCase() === "SAME") {
+               street.value = "";
+            }
+         }
+      }
+
+      function toggleSameAddressSections() {
+         toggleSameAddressSection(
+            isBeneficiaryOtherSameInline(),
+            "beneficiaryOtherAddressSection",
+            "beneficiary_other_street",
+            beneficiaryOtherAddressFieldIds
+         );
+
+         toggleSameAddressSection(
+            isBeneficiaryOutsideSameInline(),
+            "beneficiaryOutsideAddressSection",
+            "beneficiary_outside_street",
+            beneficiaryOutsideAddressFieldIds
+         );
+      }
+
+      function getBeneficiaryMarriageNumberInline() {
+         const value = Number.parseInt(document.getElementById("beneficiary_marriage_number")?.value || "0", 10);
+         return Number.isNaN(value) ? 0 : value;
+      }
+
+      function isBeneficiaryCurrentlyMarriedInline() {
+         return document.getElementById("beneficiary_marriage_status_married")?.checked;
+      }
+
+      function isBeneficiaryNeverMarriedInline() {
+         return document.getElementById("beneficiary_marriage_status_single")?.checked;
+      }
+
+      function hasBeneficiaryEverBeenMarriedInline() {
+         if (isBeneficiaryNeverMarriedInline()) return false;
+
+         const nonSingleStatusSelected = beneficiaryMarriageStatusIdsInline
+            .filter(id => id !== "beneficiary_marriage_status_single")
+            .some(id => document.getElementById(id)?.checked);
+
+         return getBeneficiaryMarriageNumberInline() > 0 || nonSingleStatusSelected;
+      }
+
+      function clearBeneficiaryFieldsInline(ids) {
+         ids.forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+
+            if (el.type === "radio" || el.type === "checkbox") {
+               el.checked = false;
+            } else {
+               el.value = "";
+            }
+
+            el.classList.remove("is-valid", "is-invalid");
+         });
+      }
+
+      function toggleBeneficiaryMarriageSectionsInline() {
+         const currentMarriageSection = document.getElementById("beneficiaryCurrentMarriageSection");
+         const spouseHistorySection = document.getElementById("beneficiarySpouseHistorySection");
+         const isCurrentlyMarried = isBeneficiaryCurrentlyMarriedInline();
+         const hasMarriageHistory = hasBeneficiaryEverBeenMarriedInline();
+
+         currentMarriageSection?.classList.toggle("d-none", !isCurrentlyMarried);
+         spouseHistorySection?.classList.toggle("d-none", !hasMarriageHistory);
+
+         if (!isCurrentlyMarried) {
+            clearBeneficiaryFieldsInline(beneficiaryCurrentMarriageFieldIdsInline);
+         }
+
+         if (!hasMarriageHistory) {
+            clearBeneficiaryFieldsInline([
+               ...beneficiarySpouse1FieldIdsInline,
+               ...beneficiarySpouse2FieldIdsInline
+            ]);
+         }
+      }
+
+      function getBeneficiaryFamilyCountInline() {
+         const value = Number.parseInt(document.getElementById("beneficiary_family_count")?.value || "0", 10);
+         if (Number.isNaN(value)) return 0;
+         return Math.min(Math.max(value, 0), 5);
+      }
+
+      function setBeneficiaryFamilyCountInline(count) {
+         const el = document.getElementById("beneficiary_family_count");
+         if (!el) return;
+
+         el.value = String(Math.min(Math.max(count, 0), 5));
+      }
+
+      function inferBeneficiaryFamilyCountInline(saved) {
+         const savedCount = Number.parseInt(saved.beneficiary_family_count || "", 10);
+         if (!Number.isNaN(savedCount)) {
+            return Math.min(Math.max(savedCount, 0), 5);
+         }
+
+         let inferred = 0;
+         beneficiaryFamilyPersonFieldIdsInline.forEach((ids, index) => {
+            const hasData = ids.some(id => String(saved[id] || "").trim() !== "");
+            if (hasData) inferred = index + 1;
+         });
+
+         return inferred;
+      }
+
+      function clearBeneficiaryFamilyPersonInline(index) {
+         const ids = beneficiaryFamilyPersonFieldIdsInline[index - 1] || [];
+         clearBeneficiaryFieldsInline(ids);
+      }
+
+      function renderBeneficiaryFamilyRowsInline() {
+         const count = getBeneficiaryFamilyCountInline();
+
+         for (let index = 1; index <= 5; index++) {
+            const row = document.getElementById(`beneficiaryFamilyPerson${index}`);
+            row?.classList.toggle("d-none", index > count);
+         }
+
+         const addBtn = document.getElementById("addBeneficiaryFamilyBtn");
+         const removeBtn = document.getElementById("removeBeneficiaryFamilyBtn");
+
+         if (addBtn) {
+            addBtn.disabled = count >= 5;
+         }
+
+         if (removeBtn) {
+            removeBtn.classList.toggle("d-none", count === 0);
+         }
+      }
+
+      function isBeneficiaryEntryYesInline() {
+         return document.getElementById("beneficiary_entry_yes")?.checked;
+      }
+
+      function isBeneficiaryCurrentlyUsaInline() {
+         return document.getElementById("beneficiary_currently_usa_yes")?.checked;
+      }
+
+      function isBeneficiaryUnemployedInline() {
+         return document.getElementById("beneficiary_employment_unemployed")?.checked;
+      }
+
+      function isBeneficiaryProceedingYesInline() {
+         return document.getElementById("beneficiary_proceeding_yes")?.checked;
+      }
+
+      function isBeneficiaryNativeRequiredInline() {
+         return document.getElementById("beneficiary_native_required")?.checked;
+      }
+
+      function isBeneficiaryLastNeverLivedInline() {
+         return document.getElementById("beneficiary_last_never_lived")?.checked;
+      }
+
+      function isBeneficiaryProcessingUsaInline() {
+         return document.getElementById("beneficiary_processing_usa")?.checked;
+      }
+
+      function isBeneficiaryProcessingAbroadInline() {
+         return document.getElementById("beneficiary_processing_abroad")?.checked;
+      }
+
+      function toggleBeneficiaryEntrySectionsInline() {
+         const showCurrentQuestion = isBeneficiaryEntryYesInline();
+         const showEntryDetails = showCurrentQuestion && isBeneficiaryCurrentlyUsaInline();
+
+         document.getElementById("beneficiaryCurrentUsSection")?.classList.toggle("d-none", !showCurrentQuestion);
+         document.getElementById("beneficiaryEntryDetailSection")?.classList.toggle("d-none", !showEntryDetails);
+
+         if (!showCurrentQuestion) {
+            clearBeneficiaryFieldsInline(beneficiaryCurrentlyUsaIdsInline);
+         }
+
+         if (!showEntryDetails) {
+            clearBeneficiaryFieldsInline(beneficiaryEntryDetailFieldIdsInline);
+         }
+      }
+
+      function toggleBeneficiaryEmploymentSectionInline() {
+         const name = document.getElementById("beneficiary_employment_name");
+         const unemployed = isBeneficiaryUnemployedInline();
+
+         document.getElementById("beneficiaryEmploymentDetailSection")?.classList.toggle("d-none", unemployed);
+
+         if (unemployed) {
+            clearBeneficiaryFieldsInline(beneficiaryEmploymentDetailFieldIdsInline);
+            if (name) {
+               name.value = "Unemployed";
+               name.readOnly = true;
+               name.classList.remove("is-valid", "is-invalid");
+            }
+         } else if (name) {
+            name.readOnly = false;
+            if (name.value.trim().toLowerCase() === "unemployed") {
+               name.value = "";
+            }
+         }
+      }
+
+      function toggleBeneficiaryProceedingSectionInline() {
+         const showProceedings = isBeneficiaryProceedingYesInline();
+         document.getElementById("beneficiaryProceedingDetailSection")?.classList.toggle("d-none", !showProceedings);
+
+         if (!showProceedings) {
+            clearBeneficiaryFieldsInline(beneficiaryProceedingDetailFieldIdsInline);
+         }
+      }
+
+      function toggleBeneficiaryNativeSectionInline() {
+         const showNative = isBeneficiaryNativeRequiredInline();
+         document.getElementById("beneficiaryNativeSection")?.classList.toggle("d-none", !showNative);
+
+         if (!showNative) {
+            clearBeneficiaryFieldsInline(beneficiaryNativeFieldIdsInline);
+         }
+      }
+
+      function toggleBeneficiaryLastAddressSectionInline() {
+         const street = document.getElementById("beneficiary_last_street");
+         const neverLived = isBeneficiaryLastNeverLivedInline();
+
+         document.getElementById("beneficiaryLastAddressDetailSection")?.classList.toggle("d-none", neverLived);
+
+         if (neverLived) {
+            clearBeneficiaryFieldsInline(beneficiaryLastAddressDetailFieldIdsInline);
+            if (street) {
+               street.value = "Never lived together";
+               street.readOnly = true;
+               street.classList.remove("is-valid", "is-invalid");
+            }
+         } else if (street) {
+            street.readOnly = false;
+            if (street.value.trim().toLowerCase() === "never lived together") {
+               street.value = "";
+            }
+         }
+      }
+
+      function toggleBeneficiaryProcessingSectionsInline() {
+         const showUsa = isBeneficiaryProcessingUsaInline();
+         const showAbroad = isBeneficiaryProcessingAbroadInline();
+
+         document.getElementById("beneficiaryUsaProcessingSection")?.classList.toggle("d-none", !showUsa);
+         document.getElementById("beneficiaryAbroadProcessingSection")?.classList.toggle("d-none", !showAbroad);
+
+         if (!showUsa) {
+            clearBeneficiaryFieldsInline(beneficiaryUsaProcessingFieldIdsInline);
+         }
+
+         if (!showAbroad) {
+            clearBeneficiaryFieldsInline(beneficiaryAbroadProcessingFieldIdsInline);
+         }
+      }
+
+      function toggleBeneficiaryConditionalSections() {
+         toggleSameAddressSections();
+         toggleBeneficiaryMarriageSectionsInline();
+         renderBeneficiaryFamilyRowsInline();
+         toggleBeneficiaryEntrySectionsInline();
+         toggleBeneficiaryEmploymentSectionInline();
+         toggleBeneficiaryProceedingSectionInline();
+         toggleBeneficiaryNativeSectionInline();
+         toggleBeneficiaryLastAddressSectionInline();
+         toggleBeneficiaryProcessingSectionsInline();
+      }
+
+      function runLiveValidation(el) {
+         validateFieldById(el.id);
+
+         if (["beneficiary_male", "beneficiary_female"].includes(el.id)) {
+            validateFieldById("beneficiary_male");
+         }
+
+         if (["beneficiary_filed_yes", "beneficiary_filed_no", "beneficiary_filed_unknown"].includes(el.id)) {
+            validateFieldById("beneficiary_filed_yes");
+         }
+
+         if (beneficiaryPhysicalUnitIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_physical_number");
+         }
+
+         if (el.id === "beneficiary_physical_country") {
+            validateFieldById("beneficiary_physical_street");
+            validateFieldById("beneficiary_physical_state");
+            validateFieldById("beneficiary_physical_zip");
+         }
+
+         if (el.id === "beneficiary_other_same") {
+            toggleSameAddressSections();
+            validateFieldsById(beneficiaryOtherAddressFieldIds);
+         }
+
+         if (beneficiaryOtherUnitIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_other_number");
+         }
+
+         if (el.id === "beneficiary_outside_same") {
+            toggleSameAddressSections();
+            validateFieldsById(beneficiaryOutsideAddressFieldIds);
+         }
+
+         if (beneficiaryOutsideUnitIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_outside_number");
+         }
+
+         if (beneficiaryMarriageStatusIdsInline.includes(el.id) || el.id === "beneficiary_marriage_number") {
+            toggleBeneficiaryMarriageSectionsInline();
+            validateFieldById("beneficiary_marriage_number");
+            validateFieldById("beneficiary_marriage_status_single");
+            validateFieldsById(beneficiaryCurrentMarriageFieldIdsInline);
+            validateFieldsById(beneficiarySpouse1FieldIdsInline);
+            validateFieldsById(beneficiarySpouse2FieldIdsInline);
+         }
+
+         if (beneficiaryCurrentMarriageFieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiaryCurrentMarriageFieldIdsInline);
+         }
+
+         if (beneficiarySpouse1FieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiarySpouse1FieldIdsInline);
+         }
+
+         if (beneficiarySpouse2FieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiarySpouse2FieldIdsInline);
+         }
+
+         const familyIndex = beneficiaryFamilyPersonFieldIdsInline.findIndex(ids => ids.includes(el.id));
+         if (familyIndex !== -1) {
+            validateFieldsById(beneficiaryFamilyPersonFieldIdsInline[familyIndex]);
+         }
+
+         if ([...beneficiaryEntryIdsInline, ...beneficiaryCurrentlyUsaIdsInline].includes(el.id)) {
+            toggleBeneficiaryEntrySectionsInline();
+            validateFieldById("beneficiary_entry_yes");
+            validateFieldById("beneficiary_currently_usa_yes");
+            validateFieldsById(beneficiaryEntryDetailFieldIdsInline);
+         }
+
+         if (beneficiaryEntryDetailFieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiaryEntryDetailFieldIdsInline);
+         }
+
+         if (el.id === "beneficiary_employment_unemployed") {
+            toggleBeneficiaryEmploymentSectionInline();
+            validateFieldById("beneficiary_employment_name");
+            validateFieldsById(beneficiaryEmploymentDetailFieldIdsInline);
+         }
+
+         if (beneficiaryEmploymentUnitIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_employment_number");
+         }
+
+         if (el.id === "beneficiary_employment_country") {
+            validateFieldById("beneficiary_employment_state");
+            validateFieldById("beneficiary_employment_zip");
+         }
+
+         if (beneficiaryEmploymentDetailFieldIdsInline.includes(el.id) || el.id === "beneficiary_employment_name") {
+            validateFieldById("beneficiary_employment_name");
+         }
+
+         if (["beneficiary_proceeding_yes", "beneficiary_proceeding_no"].includes(el.id)) {
+            toggleBeneficiaryProceedingSectionInline();
+            validateFieldById("beneficiary_proceeding_yes");
+            validateFieldById("beneficiary_proceeding_type_removal");
+            validateFieldsById(["beneficiary_proceeding_city", "beneficiary_proceeding_state", "beneficiary_proceeding_date"]);
+         }
+
+         if (beneficiaryProceedingTypeIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_proceeding_type_removal");
+         }
+
+         if (el.id === "beneficiary_native_required") {
+            toggleBeneficiaryNativeSectionInline();
+            validateFieldsById(beneficiaryNativeFieldIdsInline);
+         }
+
+         if (beneficiaryNativeUnitIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_native_number");
+         }
+
+         if (beneficiaryNativeFieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiaryNativeFieldIdsInline);
+         }
+
+         if (el.id === "beneficiary_last_never_lived") {
+            toggleBeneficiaryLastAddressSectionInline();
+            validateFieldById("beneficiary_last_street");
+            validateFieldsById(beneficiaryLastAddressDetailFieldIdsInline);
+         }
+
+         if (beneficiaryLastUnitIdsInline.includes(el.id)) {
+            validateFieldById("beneficiary_last_number");
+         }
+
+         if (el.id === "beneficiary_last_country") {
+            validateFieldById("beneficiary_last_state");
+            validateFieldById("beneficiary_last_zip");
+         }
+
+         if (beneficiaryLastAddressDetailFieldIdsInline.includes(el.id) || el.id === "beneficiary_last_street") {
+            validateFieldsById(["beneficiary_last_street", ...beneficiaryLastAddressDetailFieldIdsInline]);
+         }
+
+         if (beneficiaryProcessingIdsInline.includes(el.id)) {
+            toggleBeneficiaryProcessingSectionsInline();
+            validateFieldById("beneficiary_processing_usa");
+            validateFieldsById(beneficiaryUsaProcessingFieldIdsInline);
+            validateFieldsById(beneficiaryAbroadProcessingFieldIdsInline);
+         }
+
+         if (beneficiaryUsaProcessingFieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiaryUsaProcessingFieldIdsInline);
+         }
+
+         if (beneficiaryAbroadProcessingFieldIdsInline.includes(el.id)) {
+            validateFieldsById(beneficiaryAbroadProcessingFieldIdsInline);
+         }
+      }
+
+      document.getElementById("addBeneficiaryFamilyBtn")?.addEventListener("click", () => {
+         setBeneficiaryFamilyCountInline(getBeneficiaryFamilyCountInline() + 1);
+         renderBeneficiaryFamilyRowsInline();
+         localStorage.setItem("i130Valid-4", "false");
+         saveFormToLocalStorage();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      });
+
+      document.getElementById("removeBeneficiaryFamilyBtn")?.addEventListener("click", () => {
+         const count = getBeneficiaryFamilyCountInline();
+         if (count === 0) return;
+
+         clearBeneficiaryFamilyPersonInline(count);
+         setBeneficiaryFamilyCountInline(count - 1);
+         renderBeneficiaryFamilyRowsInline();
+         localStorage.setItem("i130Valid-4", "false");
+         saveFormToLocalStorage();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      });
+
+      function submitForm() {
+         const errors = [];
+
+         fields.forEach(f => {
+            const error = validateFieldById(f.id);
+            if (error) errors.push(error);
+         });
+
+         if (errors.length > 0) {
+            i130Alert("Please fix the following issues:\n\n" + errors.join("\n"));
+            return;
+         }
+
+         saveFormToLocalStorage();
+         localStorage.setItem("i130Valid-4", "true");
+         i130Alert("\u2705 Form validated successfully.");
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+   </script>
+<script>
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`i130Valid-${page}`) === "true";
+
+            el.textContent = el.textContent.replace(" \u2705", "");
+
+            if (isValid) {
+               el.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+   </script>
+<script>
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            option.textContent = option.textContent.replace(" \u2705", "");
+
+            const isValid = localStorage.getItem(`i130Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateMobileNavStatus);
+   </script>
+<script src="{{ rootPath }}form/i-130/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-130/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}"></script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+ const link = event.target.closest('a[href]');
+ if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

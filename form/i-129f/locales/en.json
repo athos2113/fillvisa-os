@@ -826,5 +826,14 @@
   "copy.extra_824": "Clear",
   "copy.extra_825": "Preview and Download ✅",
   "copy.extra_826": "Saved answers could not be read. Revisit this section:",
-  "copy.extra_827": "Email address"
+  "copy.extra_827": "Email address",
+  "meta.title.info-about-you": "Information About You | I-129F | Fillvisa",
+  "meta.title.beneficiary-info": "Information About Your Beneficiary | I-129F | Fillvisa",
+  "meta.title.other-info": "Other Information | I-129F | Fillvisa",
+  "meta.title.bio-info": "Biographic Information | I-129F | Fillvisa",
+  "meta.title.petitioner-info": "Petitioner’s Contact Information, Certification, and Signature | I-129F | Fillvisa",
+  "meta.title.interpreter-info": "Interpreter’s Contact Information, Certification, and Signature | I-129F | Fillvisa",
+  "meta.title.preparer-info": "Preparer’s Contact Information, Declaration, and Signature | I-129F | Fillvisa",
+  "meta.title.download": "Preview and Download | I-129F | Fillvisa",
+  "meta.description": "Complete the I-129F petition in your browser, then review and download the USCIS PDF."
 }

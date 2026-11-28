@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.download'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.download'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.download'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+
+<style>
+      .i539-preview-frame {
+         width: 100%;
+         height: min(78vh, 900px);
+         min-height: 520px;
+         border: 1px solid rgba(17, 24, 39, 0.14);
+         border-radius: 8px;
+         background: #f8f9fa;
+      }
+
+      .i539-workflow-step {
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         width: 2rem;
+         height: 2rem;
+         border-radius: 50%;
+         background: #8b3dff;
+         color: #fff;
+         font-weight: 700;
+         flex: 0 0 auto;
+      }
+
+      @media (max-width: 575.98px) {
+         .i539-preview-frame {
+            height: 70vh;
+            min-height: 420px;
+         }
+      }
+   </style>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-539/download.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-539/download.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav aria-label="{{ formCopy['copy.text_0'] }}" class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-about-you.html">{{ formCopy['copy.text_1'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="application-type.html">{{ formCopy['copy.text_2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="processing-info.html">{{ formCopy['copy.text_3'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="additional-applicant-info.html">{{ formCopy['copy.text_4'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="applicant-info.html">{{ formCopy['copy.text_5'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="interpreter-info.html">{{ formCopy['copy.text_6'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="preparer-info.html">{{ formCopy['copy.text_7'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.text_8'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item"><a aria-current="page" class="nav-link active" href="download.html">{{ formCopy['copy.text_9'] }}</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<nav aria-label="{{ formCopy['copy.text_10'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_11'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_9'] }}</li>
+</ol>
+</nav>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.shared_479'] }}">
+<option data-page="1" value="info-about-you.html">{{ formCopy['copy.text_1'] }}</option>
+<option data-page="2" value="application-type.html">{{ formCopy['copy.text_2'] }}</option>
+<option data-page="3" value="processing-info.html">{{ formCopy['copy.text_3'] }}</option>
+<option data-page="4" value="additional-applicant-info.html">{{ formCopy['copy.text_4'] }}</option>
+<option data-page="5" value="applicant-info.html">{{ formCopy['copy.text_5'] }}</option>
+<option data-page="6" value="interpreter-info.html">{{ formCopy['copy.text_6'] }}</option>
+<option data-page="7" value="preparer-info.html">{{ formCopy['copy.text_7'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.text_8'] }}">
+<option selected="" value="download.html">{{ formCopy['copy.text_9'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.text_106'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.text_107'] }}</p>
+<div class="form-section">
+<div class="text-center mt-3">
+<div id="generatePdfContainer"></div>
+</div>
+</div>
+<div class="d-none mt-5" id="pdfPreviewSection">
+<div class="row align-items-start g-4">
+<div class="col-lg-4">
+<div class="d-flex align-items-center gap-3 mb-3">
+<span class="i539-workflow-step">1</span>
+<div>
+<small class="text-uppercase text-body-secondary fw-semibold">{{ formCopy['copy.text_108'] }}</small>
+<h3 class="h4 mb-0">{{ formCopy['copy.text_109'] }}</h3>
+</div>
+</div>
+<p class="text-body-secondary mb-3">{{ formCopy['copy.text_110'] }}</p>
+<a aria-disabled="true" class="btn btn-secondary disabled" href="#" id="openPdfPreviewBtn" rel="noopener" target="_blank">
+<i class="bi bi-box-arrow-up-right me-2"></i>{{ formCopy['copy.text_111'] }}</a>
+</div>
+<div class="col-lg-8">
+<iframe class="i539-preview-frame" id="pdfPreviewFrame" title="{{ formCopy['copy.text_112'] }}"></iframe>
+</div>
+</div>
+</div>
+<div class="d-none" id="support">
+<section class="my-lg-8 my-5">
+<div class="container">
+<div class="row mb-lg-9 mb-5">
+<div class="col-xl-10 offset-xl-1 col-md-12">
+<div class="row d-none">
+<div class="col-lg-6 offset-lg-3 col-md-12">
+<div class="text-center mb-5">
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.text_113'] }}</small>
+<h2 class="mt-3">{{ formCopy['copy.text_114'] }}</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-xl-10 offset-xl-1 col-lg-12 col-12">
+<div class="text-center mb-xl-7 mb-5 d-none">
+<p class="lead text-center">{{ formCopy['copy.text_115'] }}</p>
+</div>
+<div class="container text-center">
+<div class="d-inline-flex align-items-center gap-3 mb-3 d-none">
+<span class="i539-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.text_116'] }}</small>
+</div>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3 d-none">
+<a class="btn btn-lg btn-primary" href="https://dodo.pe/z466okphgg" rel="noopener" target="_blank">
+<i class="bi bi-cup-hot me-2"></i>{{ formCopy['copy.text_117'] }}</a>
+<a class="btn btn-lg btn-outline-primary" href="https://www.trustpilot.com/evaluate/fillvisa.com" rel="noopener" target="_blank">
+<i class="bi bi-star me-2"></i>{{ formCopy['copy.text_118'] }}</a>
+</div>
+<div class="text-center border-top pt-5">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="i539-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.text_9'] }}</small>
+</div>
+<div>
+<p class="small text-body-secondary mb-3" data-form-edition="i-539" hidden="">{{ formCopy['copy.text_119'] }}<time></time></p>
+<button class="btn btn-lg btn-success" disabled="" id="downloadPdfBtn" type="button">
+<i class="bi bi-download me-2"></i>{{ formCopy['copy.text_106'] }}</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}form/i-539/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}assets/js/donate-flow.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: "i-539",
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: "i539_complete",
+            preview_download: "i539_preview",
+            pdf_download_success: "i539_download_success"
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="{{ homePath }}privacy.html"></script>
+<script>
+      const I539_FILLED_PDF_FILENAME = "fillvisa_i-539_completed.pdf";
+      let i539PreviewPdfBytes = null;
+      let i539PreviewPdfUrl = null;
+
+      const i539DownloadValidationMap = {
+         "i539Valid-1": { label: "Part 1: Information about you", href: "info-about-you.html" },
+         "i539Valid-2": { label: "Part 2: Application Type", href: "application-type.html" },
+         "i539Valid-3": { label: "Part 3: Processing Information", href: "processing-info.html" },
+         "i539Valid-4": { label: "Part 4: Additional Applicant Information", href: "additional-applicant-info.html" },
+         "i539Valid-5": { label: "Part 5: Applicant's Information", href: "applicant-info.html" },
+         "i539Valid-6": { label: "Part 6: Interpreter's Information", href: "interpreter-info.html" },
+         "i539Valid-7": { label: "Part 7: Preparer's Information", href: "preparer-info.html" }
+      };
+
+      /**
+       * Collects form data from localStorage and normalizes it
+       * into a consistent nested structure for PDF embedding.
+       *
+       * @param {string} formKey - e.g. "i539"
+       * @param {Array<number|string>} pageKeys - page suffixes to collect
+       * @returns {Object} - { "formData-1": {...}, "formData-2": {...}, ... }
+       */
+      function collectFormData(formKey, pageKeys = [1]) {
+         const result = {};
+
+         pageKeys.forEach((key) => {
+            const storageKey = `${formKey}-${key}`;
+            const data = JSON.parse(localStorage.getItem(storageKey) || "{}");
+            result[`formData-${key}`] = data;
+         });
+
+         return result;
+      }
+
+      function showI539PdfPreview(pdfBytes) {
+         if (i539PreviewPdfUrl) {
+            URL.revokeObjectURL(i539PreviewPdfUrl);
+         }
+
+         i539PreviewPdfBytes = pdfBytes;
+         i539PreviewPdfUrl = URL.createObjectURL(new Blob([pdfBytes], {
+            type: "application/pdf"
+         }));
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewFrame) previewFrame.src = i539PreviewPdfUrl;
+
+         if (previewLink) {
+            previewLink.href = i539PreviewPdfUrl;
+            previewLink.classList.remove("disabled");
+            previewLink.removeAttribute("aria-disabled");
+         }
+
+         if (previewSection) previewSection.classList.remove("d-none");
+         if (supportSection) supportSection.classList.remove("d-none");
+         if (downloadButton) downloadButton.disabled = false;
+         if (supportSection) {
+            window.FillvisaSimpleCitizen?.mount({
+               form: "i-539",
+               placement: "preview_download",
+               target: supportSection,
+               copy: {
+                  title: "Not sure if it is ready to file?",
+                  body: "Review the PDF for free in Fillvisa. If you want guided filing support before you send it, SimpleCitizen packages include attorney review through their platform."
+               }
+            });
+         }
+
+         previewSection?.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+         });
+      }
+
+      function setI539PreviewButtonReady() {
+         const btn = document.getElementById("generatePdfBtn");
+         if (!btn) return;
+
+         btn.disabled = false;
+         btn.classList.remove("disabled");
+         btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+      }
+
+      function downloadI539PreviewedPdf() {
+         if (!i539PreviewPdfBytes) {
+            i539Alert("Please preview your PDF before downloading.");
+            return;
+         }
+
+         download(i539PreviewPdfBytes, I539_FILLED_PDF_FILENAME, "application/pdf");
+         if (typeof catchSuccess === "function") {
+            catchSuccess();
+         }
+      }
+
+      window.addEventListener("beforeunload", function () {
+         if (i539PreviewPdfUrl) {
+            URL.revokeObjectURL(i539PreviewPdfUrl);
+         }
+      });
+
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         const button = document.getElementById("generatePdfBtn");
+         if (button?.disabled) return;
+         if (button) {
+            button.disabled = true;
+            button.textContent = "Preparing PDF...";
+         }
+         resetI539PdfPreviewWorkflow();
+
+         try {
+            const { PDFDocument, StandardFonts } = PDFLib;
+            const data = JSON.parse(localStorage.getItem("i539-1") || "{}");
+            if (!data || typeof data !== "object" || Array.isArray(data)) {
+               throw new Error("Saved Part 1 responses could not be read. Reopen and submit Part 1.");
+            }
+            const part2 = JSON.parse(localStorage.getItem("i539-2") || "{}");
+            if (!part2 || typeof part2 !== "object" || Array.isArray(part2)) {
+               throw new Error("Saved Part 2 responses could not be read. Reopen and submit Part 2.");
+            }
+            const part3 = JSON.parse(localStorage.getItem("i539-3") || "{}");
+            if (!part3 || typeof part3 !== "object" || Array.isArray(part3)) {
+               throw new Error("Saved Part 3 responses could not be read. Reopen and submit Part 3.");
+            }
+            const part4 = JSON.parse(localStorage.getItem("i539-4") || "{}");
+            if (!part4 || typeof part4 !== "object" || Array.isArray(part4)) {
+               throw new Error("Saved Part 4 responses could not be read. Reopen and submit Part 4.");
+            }
+            const contactParts = [5, 6, 7].map(part => {
+               const saved = JSON.parse(localStorage.getItem(`i539-${part}`) || "{}");
+               if (!saved || typeof saved !== "object" || Array.isArray(saved)) {
+                  throw new Error(`Saved Part ${part} responses could not be read. Reopen and submit Part ${part}.`);
+               }
+               return saved;
+            });
+
+            if (!await window.FillvisaReviewInvite.beforePdf()) return;
+
+            const response = await fetch(`{{ rootPath }}form/i-539/fillvisa_i539_acro.pdf?v=${Date.now()}`, { cache: "no-store" });
+            if (!response.ok) throw new Error("Unable to load the I-539 PDF template.");
+            const pdfDoc = await PDFDocument.load(await response.arrayBuffer());
+            const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
+            const form = pdfDoc.getForm();
+            const text = id => typeof data[id] === "string" ? data[id].trim() : "";
+            const checked = id => data[id] === true;
+
+            function setText(id, value = text(id)) {
+               form.getTextField(id).setText(value);
+            }
+            function setCheck(id, value = checked(id)) {
+               const field = form.getCheckBox(id);
+               if (value) field.check();
+               else field.uncheck();
+            }
+            function setDate(id, applicable = true, source = data, part = 1) {
+               const value = applicable && typeof source[id] === "string" ? source[id].trim() : "";
+               if (!value) return setText(id, "");
+               const date = new Date(`${value}T00:00:00Z`);
+               if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(value) || value.startsWith("0000") ||
+                  Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== value) {
+                  throw new Error(`Invalid Part ${part} date: ${id}. Reopen and submit Part ${part}.`);
+               }
+               const [year, month, day] = value.split("-");
+               setText(id, `${month}/${day}/${year}`);
+            }
+            function setUnit(prefix, applicable = true, source = data, part = 1) {
+               const ids = ["apt", "ste", "flr"].map(unit => `${prefix}_${unit}`);
+               const selected = applicable ? ids.filter(id => source[id] === true) : [];
+               if (selected.length > 1) throw new Error(`Select only one address unit type in Part ${part}.`);
+               ids.forEach(id => setCheck(id, selected.includes(id)));
+               const number = source[`${prefix}_number`];
+               setText(`${prefix}_number`, selected.length && typeof number === "string" ? number.trim() : "");
+            }
+
+            // Part 8 has four slots on each of its two pages in this template.
+            function fillAdditionalInfo(form, pageNo, partNo, itemNo, description) {
+               if (typeof description !== "string" || !description.trim()) return false;
+               for (let slot = 1; slot <= 8; slot++) {
+                  const descriptionField = form.getTextField(`additional_info_description_${slot}`);
+                  if (descriptionField.getText()?.trim()) continue;
+                  form.getTextField(`additional_info_pgno_${slot}`).setText(String(pageNo));
+                  form.getTextField(`additional_info_ptno_${slot}`).setText(String(partNo));
+                  form.getTextField(`additional_info_itno_${slot}`).setText(String(itemNo));
+                  descriptionField.enableMultiline();
+                  descriptionField.setText(description.trim());
+                  const header = slot <= 4 ? 1 : 2;
+                  form.getTextField(`additional_info_lastname_${header}`).setText(text("lastname"));
+                  form.getTextField(`additional_info_givenname_${header}`).setText(text("firstname"));
+                  form.getTextField(`additional_info_middlename_${header}`).setText(text("middlename"));
+                  form.getTextField(`additional_a_number_${header}`).setText(text("a_number"));
+                  return true;
+               }
+               throw new Error("All eight Part 8 Additional Information slots are full. Additional information could not be included.");
+            }
+
+            // Part 1: Information about you.
+            ["lastname", "firstname", "middlename", "a_number", "uscis_number",
+               "mailing_incare", "mailing_street", "mailing_city", "mailing_state", "mailing_zip",
+               "country_birth", "country_nationality", "ssn", "i94_number",
+               "passport_number", "travel_number", "country_issuance", "nonimmigrant_status"
+            ].forEach(id => setText(id));
+            setUnit("mailing");
+
+            if (checked("same_physical_yes") && checked("same_physical_no")) {
+               throw new Error("Select only one mailing/physical address answer in Part 1.");
+            }
+            setCheck("same_physical_yes");
+            setCheck("same_physical_no");
+            const physicalRequired = checked("same_physical_no");
+            ["physical_street", "physical_city", "physical_state", "physical_zip"].forEach(id =>
+               setText(id, physicalRequired ? text(id) : "")
+            );
+            setUnit("physical", physicalRequired);
+
+            ["dob", "arrival_date", "passport_expiry_date"].forEach(id => setDate(id));
+            setCheck("granted_duration_status");
+            setDate("status_expiry_date", !checked("granted_duration_status"));
+
+            // Part 2: Application Type.
+            const part2Text = id => typeof part2[id] === "string" ? part2[id].trim() : "";
+            const part2Checked = id => part2[id] === true;
+            const applyingIds = ["applying_reinstatement", "applying_extension", "applying_change_status"];
+            const peopleIds = ["applying_number_people_only", "applying_number_people_family"];
+            [applyingIds, peopleIds].forEach(ids => {
+               if (ids.filter(part2Checked).length !== 1) {
+                  throw new Error("Select one application type and one applicant-count option in Part 2.");
+               }
+               ids.forEach(id => setCheck(id, part2Checked(id)));
+            });
+
+            const changingStatus = part2Checked("applying_change_status");
+            if (changingStatus && (!part2Text("status_changed_to") || !part2Text("status_changed_date"))) {
+               throw new Error("Enter the requested status and effective date in Part 2.");
+            }
+            setText("status_changed_to", changingStatus ? part2Text("status_changed_to") : "");
+            setDate("status_changed_date", changingStatus, part2, 2);
+
+            const onlyApplicant = part2Checked("applying_number_people_only");
+            const totalPeople = onlyApplicant ? "1" : part2Text("total_people");
+            if (!onlyApplicant && (!/^[1-9][0-9]*$/.test(totalPeople) ||
+               !Number.isSafeInteger(Number(totalPeople)) || Number(totalPeople) < 2)) {
+               throw new Error("Enter a whole number of at least 2 for a family application in Part 2.");
+            }
+            setText("total_people", totalPeople);
+            setText("name_school", part2Text("name_school"));
+            setText("sevis", part2Text("sevis"));
+
+            // Part 3: Processing Information.
+            const part3Text = id => typeof part3[id] === "string" ? part3[id].trim() : "";
+            const part3Checked = id => part3[id] === true;
+            if (!part3Text("extend_date")) throw new Error("Enter the requested extension date in Part 3.");
+            setDate("extend_date", true, part3, 3);
+            const grantedIds = ["already_granted_yes", "already_granted_no"];
+            const separateIds = ["seperate_petition_i539", "seperate_petition_no", "seperate_petition_yes"];
+            [grantedIds, separateIds].forEach(ids => {
+               if (ids.filter(part3Checked).length !== 1) {
+                  throw new Error("Select one answer for each petition question in Part 3.");
+               }
+               ids.forEach(id => setCheck(id, part3Checked(id)));
+            });
+            const needsPetitionDetails = part3Checked("already_granted_yes") ||
+               part3Checked("seperate_petition_i539") || part3Checked("seperate_petition_yes");
+            const formTypeIds = ["form_type_i539", "form_type_i129"];
+            if (needsPetitionDetails && formTypeIds.filter(part3Checked).length !== 1) {
+               throw new Error("Select the related form type in Part 3.");
+            }
+            formTypeIds.forEach(id => setCheck(id, needsPetitionDetails && part3Checked(id)));
+            const receipt = needsPetitionDetails ? part3Text("uscis_receipt_number") : "";
+            if (needsPetitionDetails && (!receipt || receipt.length > 13)) {
+               throw new Error("Enter the USCIS receipt number using no more than 13 characters in Part 3.");
+            }
+            setText("uscis_receipt_number", receipt);
+            // These optional pending-petition fields have their own PDF fields.
+            setText("beneficiary_firstname", part3Text("beneficiary_firstname"));
+            setText("beneficiary_lastname", part3Text("beneficiary_lastname"));
+            setDate("date_filed", true, part3, 3);
+
+            // Part 4: Additional Information About the Applicant.
+            const part4Text = id => typeof part4[id] === "string" ? part4[id].trim() : "";
+            const part4Checked = id => part4[id] === true;
+            ["applicant_passport", "applicant_passport_country", "applicant_physical_street",
+               "applicant_physical_city", "applicant_physical_province", "applicant_physical_postal",
+               "applicant_physical_country"
+            ].forEach(id => setText(id, part4Text(id)));
+            setDate("applicant_passport_expiration_date", true, part4, 4);
+            setUnit("applicant_physical", true, part4, 4);
+
+            // References identify the original question's PDF page, part, and item.
+            const part4Questions = [
+               ["applicant_immigrant", "3", "3"],
+               ["immigrant_petition", "3", "4"],
+               ["filed_i485", "3", "5"],
+               ["convicted", "4", "6"],
+               ["genocide", "4", "7.a"],
+               ["killing", "4", "7.b"],
+               ["injuring", "4", "7.c"],
+               ["sexual", "4", "7.d"],
+               ["religious", "4", "7.e"],
+               ["military", "4", "8.a"],
+               ["jail", "4", "8.b"],
+               ["weapon", "4", "9"],
+               ["transport", "4", "10"],
+               ["training", "4", "11"],
+               ["violated", "4", "12"],
+               ["removal", "4", "13"],
+               ["employed", "4", "14"],
+               ["j1", "4", "15"]
+            ];
+            part4Questions.forEach(([id, page, item]) => {
+               const yes = part4Checked(`${id}_yes`);
+               const no = part4Checked(`${id}_no`);
+               if (yes === no) throw new Error(`Select Yes or No for Part 4, item ${item}.`);
+               setCheck(`${id}_yes`, yes);
+               setCheck(`${id}_no`, no);
+               // Employment also needs a support explanation when the answer is No.
+               if (yes || (id === "employed" && no)) {
+                  fillAdditionalInfo(form, page, "4", item, part4Text(`${id}_details`));
+               }
+            });
+
+            // Parts 5-7: contact details and signatures. Business field names differ in the PDF.
+            async function embedSignature(fieldName, dataUrl, label) {
+               if (!dataUrl) return;
+               if (typeof dataUrl !== "string" || !dataUrl.startsWith("data:image/png;base64,")) {
+                  throw new Error(`The ${label} signature could not be read. Reopen and submit that section.`);
+               }
+               const sigField = form.getTextField(fieldName);
+               const widget = sigField.acroField.getWidgets()[0];
+               const rect = widget.getRectangle();
+               const pageRef = widget.P();
+               const sigPage = pdfDoc.getPages().find(page => page.ref.toString() === pageRef?.toString());
+               if (!sigPage) throw new Error(`The ${label} signature page could not be found.`);
+               const pngBytes = Uint8Array.from(atob(dataUrl.split(",")[1]), char => char.charCodeAt(0));
+               const pngImage = await pdfDoc.embedPng(pngBytes);
+               // Match I-90: draw within the signature field and move its text widget off-page.
+               sigPage.drawImage(pngImage, { ...rect, opacity: 1 });
+               sigField.setText(dataUrl);
+               widget.setRectangle({ x: -2000, y: -2000, width: 0, height: 0 });
+            }
+            const contactSections = [
+               { prefix: "applicant", signature: "signatureApplicant", fields: ["telephone", "mobile", "email"] },
+               { prefix: "interpreter", signature: "signatureInterpreter", fields: ["lastname", "firstname", "business", "telephone", "mobile", "email", "language"] },
+               { prefix: "preparer", signature: "signaturePreparer", fields: ["lastname", "firstname", "business", "telephone", "mobile", "email"] }
+            ];
+            for (const [index, section] of contactSections.entries()) {
+               const saved = contactParts[index];
+               for (const field of section.fields) {
+                  const pdfId = `${section.prefix}_${field}`;
+                  const savedId = field === "business" ? `${section.prefix}_businessname` : pdfId;
+                  setText(pdfId, typeof saved[savedId] === "string" ? saved[savedId].trim() : "");
+               }
+               await embedSignature(`${section.prefix}_sign`, saved[section.signature], section.prefix);
+            }
+            form.updateFieldAppearances(helvetica);
+            // 🔒 Make all fields read-only (viewer-level)
+            form.getFields().forEach(field => {
+               field.enableReadOnly();
+            });
+            showI539PdfPreview(await pdfDoc.save());
+         } catch (error) {
+            if (typeof catchError === "function") catchError(error);
+            else i539Alert(error.message || "Unable to generate the PDF preview. Please try again.");
+         } finally {
+            setI539PreviewButtonReady();
+         }
+      }
+
+      function resetI539PdfPreviewWorkflow() {
+         if (i539PreviewPdfUrl) {
+            URL.revokeObjectURL(i539PreviewPdfUrl);
+         }
+
+         i539PreviewPdfBytes = null;
+         i539PreviewPdfUrl = "";
+
+         document.getElementById("pdfPreviewSection")?.classList.add("d-none");
+         document.getElementById("support")?.classList.add("d-none");
+
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         if (previewFrame) {
+            previewFrame.removeAttribute("src");
+         }
+
+         const openPreviewBtn = document.getElementById("openPdfPreviewBtn");
+         if (openPreviewBtn) {
+            openPreviewBtn.classList.add("disabled");
+            openPreviewBtn.setAttribute("href", "#");
+            openPreviewBtn.setAttribute("aria-disabled", "true");
+         }
+
+         const downloadButton = document.getElementById("downloadPdfBtn");
+         if (downloadButton) {
+            downloadButton.disabled = true;
+         }
+      }
+
+      function renderDownloadGate() {
+         const formSection = document.querySelector(".form-section #generatePdfContainer");
+         if (!formSection) return;
+
+         formSection.innerHTML = "";
+         resetI539PdfPreviewWorkflow();
+
+         const container = document.createElement("div");
+         container.classList.add("mt-4", "text-center");
+
+         const incompletePages = [];
+
+         Object.keys(i539DownloadValidationMap).forEach((key) => {
+            const status = localStorage.getItem(key);
+            if (status !== "true") {
+               const { label, href } = i539DownloadValidationMap[key];
+               const item = document.createElement("p");
+               item.innerHTML = `\u274C You need to complete and submit <a href="${href}">${label}</a>.`;
+               container.appendChild(item);
+               incompletePages.push(label);
+            }
+         });
+
+         if (incompletePages.length > 0) {
+            const header = document.createElement("h5");
+            header.textContent = "Incomplete Sections Found:";
+            header.classList.add("mb-3", "text-danger");
+
+            formSection.appendChild(header);
+            formSection.appendChild(container);
+            return;
+         }
+
+         const successMsg = document.createElement("p");
+         successMsg.textContent = "All sections completed. Preview your PDF before downloading.";
+         successMsg.classList.add("text-success", "mb-3");
+
+         const btn = document.createElement("button");
+         btn.className = "btn btn-success glow-btn";
+         btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+         btn.id = "generatePdfBtn";
+         btn.type = "button";
+         btn.addEventListener("click", fillForm);
+
+         formSection.appendChild(successMsg);
+         formSection.appendChild(btn);
+         window.FillvisaSimpleCitizen?.mount({
+            form: "i-539",
+            placement: "download_gate",
+            target: formSection,
+            copy: {
+               title: "Want a guided review before filing?",
+               body: "You finished the I-539 flow in Fillvisa. If you want guided filing support, SimpleCitizen packages include attorney review through their platform."
+            }
+         });
+      }
+
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`i539Valid-${page}`) === "true";
+
+            el.textContent = el.textContent.replace(" \u2705", "");
+
+            if (isValid) {
+               el.textContent += " \u2705";
+            }
+         });
+      }
+
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            option.textContent = option.textContent.replace(" \u2705", "");
+
+            const isValid = localStorage.getItem(`i539Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " \u2705";
+            }
+         });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+         renderDownloadGate();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+
+         const downloadButton = document.getElementById("downloadPdfBtn");
+         if (downloadButton) {
+            downloadButton.addEventListener("click", downloadI539PreviewedPdf);
+         }
+      });
+   </script>
+
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-539/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+</body>
+</html>

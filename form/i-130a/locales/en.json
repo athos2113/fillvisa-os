@@ -398,5 +398,13 @@
   "completion.2": "Explore SimpleCitizen and check whether its services fit your immigration filing needs.",
   "completion.3": "Explore SimpleCitizen",
   "completion.4": "Use code FILLVISA for 10% off.",
-  "completion.5": "Fillvisa remains free to use."
+  "completion.5": "Fillvisa remains free to use.",
+  "meta.title.info-about-you": "Information About You (Spouse Beneficiary) | I-130A | Fillvisa",
+  "meta.title.employment": "Information About Your Employment | I-130A | Fillvisa",
+  "meta.title.employment-abroad": "Information About Your Employment Outside the United States | I-130A | Fillvisa",
+  "meta.title.beneficiary-info": "Spouse Beneficiary’s Statement, Contact Information, Certification, and Signature | I-130A | Fillvisa",
+  "meta.title.interpreter-info": "Interpreter’s Contact Information, Certification, and Signature | I-130A | Fillvisa",
+  "meta.title.preparer-info": "Preparer’s Contact Information, Declaration, and Signature | I-130A | Fillvisa",
+  "meta.title.download": "Preview and Download | I-130A | Fillvisa",
+  "meta.description": "Complete Form I-130A in your browser, then review and download the USCIS PDF."
 }

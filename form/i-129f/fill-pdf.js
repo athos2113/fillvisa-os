@@ -1,6 +1,7 @@
 /* Parts 1–7 PDF mapping and editable Part 8 continuation pages. */
 (function(root){
 'use strict';
+const fontRoot=typeof document!=='undefined'&&document.currentScript?.dataset.fontRoot||'fonts/';
 const parts=['info-about-you','beneficiary-info','other-info','bio-info','petitioner-info','interpreter-info','preparer-info'];
 const aliases={mailing_number:'mailing_numberFlr',employer_1_city:'employer_1_cityCity or Town_4'};
 const controls=new Set(['has_interpreter','has_preparer','has_other_names','has_physical_2','has_employer_1','has_employer_2','employer_1_current','physical_1_to','has_residence_2','beneficiary_has_other_names','beneficiary_mailing_same_physical','beneficiary_physical_1_to','beneficiary_has_physical_2','beneficiary_has_employment','beneficiary_employer_1_current','beneficiary_has_employer_2','beneficiary_currently_in_us']);
@@ -39,7 +40,7 @@ async function build(source,sections,options={}){
   const names=['NotoSans-Regular.ttf',...scriptFonts.filter(([,re])=>re.test(text)).map(([s])=>'NotoSans'+s+'-Regular.'+(s==='CJKsc'?'otf':'ttf'))];
   for(const name of names){
    if(!fonts.has(name)){
-    const bytes=options.loadFont?await options.loadFont(name):await (async()=>{const r=await fetch('fonts/'+name);if(!r.ok)throw Error('Could not load Unicode font: '+name);return r.arrayBuffer();})();
+    const bytes=options.loadFont?await options.loadFont(name):await (async()=>{const r=await fetch(fontRoot+name);if(!r.ok)throw Error('Could not load Unicode font: '+name);return r.arrayBuffer();})();
     const font=await doc.embedFont(bytes,{subset:!name.endsWith('.otf')});fonts.set(name,{font,chars:new Set(font.getCharacterSet())});
    }
    const {font,chars}=fonts.get(name);

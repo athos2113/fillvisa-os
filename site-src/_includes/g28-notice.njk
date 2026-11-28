@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.notice'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.notice'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.notice'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/g-28/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/g-28/notice.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/g-28/notice.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="breadcrumb" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.g_28_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.notice_of_appearance'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="Section">
+<option data-page="1" value="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</option>
+<option data-page="2" value="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</option>
+<option data-page="3" selected="" value="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</option>
+<option data-page="4" value="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</option>
+<option data-page="5" value="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.part_3_notice_of_appearance_as_attorney_or_accredited_representative'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.this_appearance_relates_to_immigration_matters_before_one_agency_select_only_one_box'] }}</p>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.1_a_u_s_citizenship_and_immigration_services_uscis'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="notice_uscis" name="notice_agency" type="radio" value="uscis"/>
+<label class="form-check-label" for="notice_uscis">USCIS</label>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.1_b_list_the_form_numbers_or_specific_matter_in_which_appearance_is_entered'] }}</label>
+<input class="form-control" id="notice_uscis_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.list_the_uscis_form_numbers_or_specific_matter_when_uscis_is_selected'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.2_a_u_s_immigration_and_customs_enforcement_ice'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="notice_ice" name="notice_agency" type="radio" value="ice"/>
+<label class="form-check-label" for="notice_ice">ICE</label>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.2_b_list_the_specific_matter_in_which_appearance_is_entered'] }}</label>
+<input class="form-control" id="notice_ice_matter" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.list_the_specific_matter_when_ice_is_selected'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.3_a_u_s_customs_and_border_protection_cbp'] }}</label>
+<div class="form-check">
+<input class="form-check-input" id="notice_cbp" name="notice_agency" type="radio" value="cbp"/>
+<label class="form-check-label" for="notice_cbp">CBP</label>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.3_b_list_the_specific_matter_in_which_appearance_is_entered'] }}</label>
+<input class="form-control" id="notice_cbp_matter" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.list_the_specific_matter_when_cbp_is_selected'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.4_receipt_number_if_any'] }}</label>
+<input class="form-control" id="notice_receipt" maxlength="13" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_13_character_receipt_number_or_leave_it_blank'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.5_i_enter_my_appearance_as_an_attorney_or_accredited_representative_at_the_request_of_the_following_'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="appearance_applicant" name="appearance_role" type="radio" value="applicant"/>
+<label class="form-check-label" for="appearance_applicant">{{ formCopy['appearance_applicant'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="appearance_petitioner" name="appearance_role" type="radio" value="petitioner"/>
+<label class="form-check-label" for="appearance_petitioner">{{ formCopy['appearance_petitioner'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="appearance_requestor" name="appearance_role" type="radio" value="requestor"/>
+<label class="form-check-label" for="appearance_requestor">{{ formCopy['appearance_requestor'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="appearance_beneficiary" name="appearance_role" type="radio" value="beneficiary"/>
+<label class="form-check-label" for="appearance_beneficiary">{{ formCopy['appearance_beneficiary'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="appearance_respondent" name="appearance_role" type="radio" value="respondent"/>
+<label class="form-check-label" for="appearance_respondent">{{ formCopy['copy.respondent_ice_cbp'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-5">
+<label class="form-label">{{ formCopy['copy.if_you_need_extra_space_use_this_area'] }}</label>
+<textarea class="form-control" id="appearance_additional" rows="4"></textarea>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.information_about_client'] }}</h4>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.6_a_family_name_last_name'] }}</label>
+<input class="form-control" id="client_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.provide_the_client_s_family_and_given_name_or_provide_an_entity_name'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.6_b_given_name_first_name'] }}</label>
+<input class="form-control" id="client_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.provide_the_client_s_family_and_given_name_or_provide_an_entity_name'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.6_c_middle_name'] }}</label>
+<input class="form-control" id="client_middlename" type="text"/>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.7_a_name_of_entity_if_applicable'] }}</label>
+<input class="form-control" id="client_entity" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.provide_an_entity_name_or_provide_the_client_s_family_and_given_name'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.7_b_title_of_authorized_signatory_for_entity_if_applicable'] }}</label>
+<input class="form-control" id="client_title" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.title_of_authorized_signatory_is_required_when_an_entity_name_is_provided'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.8_client_s_uscis_online_account_number_if_any'] }}</label>
+<input class="form-control" id="client_uscis_number" inputmode="numeric" maxlength="12" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_uscis_online_account_number_up_to_12_digits_or_leave_it_blank'] }}</div>
+</div>
+<div class="mb-5">
+<label class="form-label">{{ formCopy['copy.9_client_s_alien_registration_number_a_number_if_any'] }}</label>
+<input class="form-control" id="client_alien_number" inputmode="numeric" maxlength="9" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_9_digit_alien_registration_number_or_leave_it_blank'] }}</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.client_s_contact_information'] }}</h4>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.10_daytime_telephone_number'] }}</label>
+<input class="form-control" id="client_telephone" type="tel"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_daytime_telephone_number'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.11_mobile_telephone_number_if_any'] }}</label>
+<input class="form-control" id="client_mobile" type="tel"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_mobile_telephone_number_or_leave_it_blank'] }}</div>
+</div>
+<div class="mb-5">
+<label class="form-label">{{ formCopy['copy.12_email_address_if_any'] }}</label>
+<input class="form-control" id="client_email" type="email"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_email_address_or_leave_it_blank'] }}</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.mailing_address_of_client'] }}</h4>
+<p class="mb-4">{{ formCopy['copy.provide_the_client_s_mailing_address_do_not_provide_the_business_mailing_address_of_the_attorney_or_'] }}</p>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.13_a_street_number_and_name'] }}</label>
+<input class="form-control" id="mailing_incare_of_name" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.street_number_and_name_is_required'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.13_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="mailing_apt" name="mailing_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="mailing_apt">{{ formCopy['attorney_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="mailing_ste" name="mailing_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="mailing_ste">{{ formCopy['attorney_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="mailing_flr" name="mailing_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="mailing_flr">{{ formCopy['attorney_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="mailing_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.13_c_city_or_town'] }}</label>
+<input class="form-control" id="mailing_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.city_or_town_is_required'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_d_state'] }}</label>
+<select class="form-select" id="mailing_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">Alabama</option>
+<option value="AK">Alaska</option>
+<option value="AZ">Arizona</option>
+<option value="AR">Arkansas</option>
+<option value="CA">California</option>
+<option value="CO">Colorado</option>
+<option value="CT">Connecticut</option>
+<option value="DE">Delaware</option>
+<option value="DC">District of Columbia</option>
+<option value="FL">Florida</option>
+<option value="GA">Georgia</option>
+<option value="HI">Hawaii</option>
+<option value="ID">Idaho</option>
+<option value="IL">Illinois</option>
+<option value="IN">Indiana</option>
+<option value="IA">Iowa</option>
+<option value="KS">Kansas</option>
+<option value="KY">Kentucky</option>
+<option value="LA">Louisiana</option>
+<option value="ME">Maine</option>
+<option value="MD">Maryland</option>
+<option value="MA">Massachusetts</option>
+<option value="MI">Michigan</option>
+<option value="MN">Minnesota</option>
+<option value="MS">Mississippi</option>
+<option value="MO">Missouri</option>
+<option value="MT">Montana</option>
+<option value="NE">Nebraska</option>
+<option value="NV">Nevada</option>
+<option value="NH">New Hampshire</option>
+<option value="NJ">New Jersey</option>
+<option value="NM">New Mexico</option>
+<option value="NY">New York</option>
+<option value="NC">North Carolina</option>
+<option value="ND">North Dakota</option>
+<option value="OH">Ohio</option>
+<option value="OK">Oklahoma</option>
+<option value="OR">Oregon</option>
+<option value="PA">Pennsylvania</option>
+<option value="RI">Rhode Island</option>
+<option value="SC">South Carolina</option>
+<option value="SD">South Dakota</option>
+<option value="TN">Tennessee</option>
+<option value="TX">Texas</option>
+<option value="UT">Utah</option>
+<option value="VT">Vermont</option>
+<option value="VA">Virginia</option>
+<option value="WA">Washington</option>
+<option value="WV">West Virginia</option>
+<option value="WI">Wisconsin</option>
+<option value="WY">Wyoming</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_mailing_address'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_e_zip_code'] }}</label>
+<input class="form-control" id="mailing_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.13_f_province'] }}</label>
+<input class="form-control" id="mailing_province" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.13_g_postal_code'] }}</label>
+<input class="form-control" id="mailing_postal" type="text"/>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.13_h_country'] }}</label>
+<input class="form-control" id="country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.country_is_required'] }}</div>
+</div>
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center">
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()" type="button">{{ formCopy['copy.submit'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="client-consent.html">{{ formCopy['copy.next_part_4_client_consent_and_signature'] }}</a>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">Something not right?</span>
+        !
+    </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/g-28/maps/notice-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const currentPage = window.location.pathname.split("/").pop();
+
+            document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+                const href = link.getAttribute("href");
+
+                if (href === currentPage) {
+                    document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+                    link.classList.add("active");
+                    link.scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+                }
+            });
+        });
+    </script>
+<script>
+        // === 1. Setup Autosave Toast ===
+        const autosaveToast = document.createElement("div");
+        autosaveToast.id = "autosave-toast";
+        autosaveToast.style.cssText =
+            "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+        autosaveToast.innerText = "\u2705 Autosaved";
+        document.body.appendChild(autosaveToast);
+
+        function showAutosaveToast() {
+            autosaveToast.style.display = "block";
+            setTimeout(() => {
+                autosaveToast.style.display = "none";
+            }, 1500);
+        }
+
+        // === 2. Form Data Handling ===
+        function getFormData() {
+            return {
+                notice_uscis: document.getElementById("notice_uscis").checked,
+                notice_uscis_number: document.getElementById("notice_uscis_number").value,
+                notice_ice: document.getElementById("notice_ice").checked,
+                notice_ice_matter: document.getElementById("notice_ice_matter").value,
+                notice_cbp: document.getElementById("notice_cbp").checked,
+                notice_cbp_matter: document.getElementById("notice_cbp_matter").value,
+                notice_receipt: document.getElementById("notice_receipt").value,
+                appearance_applicant: document.getElementById("appearance_applicant").checked,
+                appearance_petitioner: document.getElementById("appearance_petitioner").checked,
+                appearance_requestor: document.getElementById("appearance_requestor").checked,
+                appearance_beneficiary: document.getElementById("appearance_beneficiary").checked,
+                appearance_respondent: document.getElementById("appearance_respondent").checked,
+                appearance_additional: document.getElementById("appearance_additional").value,
+
+                client_lastname: document.getElementById("client_lastname").value,
+                client_firstname: document.getElementById("client_firstname").value,
+                client_middlename: document.getElementById("client_middlename").value,
+                client_entity: document.getElementById("client_entity").value,
+                client_title: document.getElementById("client_title").value,
+                client_uscis_number: document.getElementById("client_uscis_number").value,
+                client_alien_number: document.getElementById("client_alien_number").value,
+                client_telephone: document.getElementById("client_telephone").value,
+                client_mobile: document.getElementById("client_mobile").value,
+                client_email: document.getElementById("client_email").value,
+
+                mailing_incare_of_name: document.getElementById("mailing_incare_of_name").value,
+                mailing_apt: document.getElementById("mailing_apt").checked,
+                mailing_ste: document.getElementById("mailing_ste").checked,
+                mailing_flr: document.getElementById("mailing_flr").checked,
+                mailing_number: document.getElementById("mailing_number").value,
+                mailing_city: document.getElementById("mailing_city").value,
+                mailing_state: document.getElementById("mailing_state").value,
+                mailing_zip: document.getElementById("mailing_zip").value,
+                mailing_province: document.getElementById("mailing_province").value,
+                mailing_postal: document.getElementById("mailing_postal").value,
+                country: document.getElementById("country").value
+            };
+        }
+
+        let lastSavedData = {};
+        let isRestoring = false;
+        let pageLoaded = false;
+
+        // === 3. Save to localStorage if data changed ===
+        function saveFormToLocalStorage() {
+            const currentData = getFormData();
+
+            const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+            if (!hasChanged) return;
+
+            localStorage.setItem("g28-3", JSON.stringify(currentData));
+            lastSavedData = currentData;
+            showAutosaveToast();
+        }
+
+        // === 4. Load saved data from localStorage ===
+        function loadFormFromLocalStorage() {
+            const saved = JSON.parse(localStorage.getItem("g28-3") || "null");
+            if (!saved) {
+                pageLoaded = true;
+                updateSidebarStatus();
+                updateMobileNavStatus();
+                return;
+            }
+
+            isRestoring = true;
+
+            [
+                "notice_uscis_number",
+                "notice_ice_matter",
+                "notice_cbp_matter",
+                "notice_receipt",
+                "appearance_additional",
+                "client_lastname",
+                "client_firstname",
+                "client_middlename",
+                "client_entity",
+                "client_title",
+                "client_uscis_number",
+                "client_alien_number",
+                "client_telephone",
+                "client_mobile",
+                "client_email",
+                "mailing_incare_of_name",
+                "mailing_number",
+                "mailing_city",
+                "mailing_state",
+                "mailing_zip",
+                "mailing_province",
+                "mailing_postal",
+                "country"
+            ].forEach(id => {
+                document.getElementById(id).value = saved[id] || "";
+            });
+
+            [
+                "notice_uscis",
+                "notice_ice",
+                "notice_cbp",
+                "appearance_applicant",
+                "appearance_petitioner",
+                "appearance_requestor",
+                "appearance_beneficiary",
+                "appearance_respondent",
+                "mailing_apt",
+                "mailing_ste",
+                "mailing_flr"
+            ].forEach(id => {
+                document.getElementById(id).checked = !!saved[id];
+            });
+
+            lastSavedData = saved;
+
+            isRestoring = false;
+            pageLoaded = true;
+
+            updateSidebarStatus();
+            updateMobileNavStatus();
+        }
+
+        function validateFieldById(fieldId) {
+            const config = fields.find(f => f.id === fieldId);
+            if (!config) return "";
+
+            const el = document.getElementById(fieldId);
+            if (!el) return "";
+
+            const value = el.value.trim();
+
+            if (config.condition && !config.condition()) {
+                el.classList.remove("is-invalid", "is-valid");
+                return "";
+            }
+
+            let isValid;
+            if (!config.required && value === "") {
+                isValid = true;
+            } else {
+                isValid = config.validate(value);
+            }
+
+            if (!isValid) {
+                el.classList.remove("is-valid");
+                el.classList.add("is-invalid");
+                return window.FillvisaI18n?.t(config.message || "This field is invalid.") ?? (config.message || "This field is invalid.");
+            }
+
+            el.classList.remove("is-invalid");
+            el.classList.add("is-valid");
+            return "";
+        }
+
+        // === 5. Debounced Input Listener ===
+        let debounceTimer;
+
+        document.querySelectorAll("input, select, textarea").forEach(el => {
+
+            // === Live validation on input ===
+            el.addEventListener("input", () => {
+                runLiveValidation(el);
+
+                localStorage.setItem("g28Valid-3", "false");
+
+                // Debounced save
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus();
+                    updateMobileNavStatus();
+                }, 700);
+            });
+
+            // === Autosave + validation on change ===
+            el.addEventListener("change", () => {
+                localStorage.setItem("g28Valid-3", "false");
+
+                runLiveValidation(el);
+
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus();
+                    updateMobileNavStatus();
+                }, 700);
+            });
+        });
+
+        // === 6. Load on Page Ready ===
+        window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+
+        function runLiveValidation(el) {
+            validateFieldById(el.id);
+
+            if (["notice_uscis", "notice_ice", "notice_cbp"].includes(el.id)) {
+                validateFieldById("notice_uscis");
+                validateFieldById("notice_uscis_number");
+                validateFieldById("notice_ice_matter");
+                validateFieldById("notice_cbp_matter");
+            }
+
+            if (["appearance_applicant", "appearance_petitioner", "appearance_requestor", "appearance_beneficiary", "appearance_respondent"].includes(el.id)) {
+                validateFieldById("appearance_applicant");
+            }
+
+            if (["client_lastname", "client_firstname", "client_entity"].includes(el.id)) {
+                validateFieldById("client_lastname");
+                validateFieldById("client_firstname");
+                validateFieldById("client_entity");
+                validateFieldById("client_title");
+            }
+
+            if (["mailing_apt", "mailing_ste", "mailing_flr"].includes(el.id)) {
+                validateFieldById("mailing_number");
+            }
+
+            if (el.id === "country") {
+                validateFieldById("mailing_state");
+                validateFieldById("mailing_zip");
+            }
+        }
+
+        function submitForm() {
+            const errors = [];
+
+            // Validate all fields based on config
+            fields.forEach(f => {
+                const error = validateFieldById(f.id);
+                if (error) errors.push(error);
+            });
+
+            // If any errors, block submission
+            if (errors.length > 0) {
+                alert((window.FillvisaI18n?.t("Please fix the following issues:") ?? "Please fix the following issues:") + "\n\n" + errors.join("\n"));
+                return;
+            }
+
+            // === Form is correct ===
+            saveFormToLocalStorage();
+            localStorage.setItem("g28Valid-3", "true");
+            alert(window.FillvisaI18n?.t("\u2705 Form validated successfully.") ?? "\u2705 Form validated successfully.");
+            updateSidebarStatus()
+            updateMobileNavStatus();
+        }
+    </script>
+<script>
+        function updateSidebarStatus() {
+            document.querySelectorAll("[data-page]").forEach((el) => {
+                const page = el.getAttribute("data-page");
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+
+                // Remove existing checkmark
+                el.textContent = el.textContent.replace(" \u2705", "");
+
+                if (isValid) {
+                    el.textContent += " \u2705";
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+    </script>
+<script>
+        function updateMobileNavStatus() {
+            const select = document.getElementById("pageSelect");
+
+            if (!select) return;
+
+            Array.from(select.options).forEach(option => {
+                const page = option.dataset.page;
+                if (!page) return;
+
+                // Remove existing checkmark
+                option.textContent = option.textContent.replace(" \u2705", "");
+
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+                if (isValid) {
+                    option.textContent += " \u2705";
+                }
+            });
+        }
+    </script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href]');
+  if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

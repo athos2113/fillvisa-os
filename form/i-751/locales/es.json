@@ -991,5 +991,17 @@
   "copy.dynamic_989": "Sección guardada no válida: spouse-info",
   "copy.extra_990": "Ruta de navegación",
   "copy.extra_991": "1 de abril de 2024",
-  "copy.extra_992": "Fillvisa sigue siendo gratuito para preparar formularios por su cuenta. Si desea ayuda guiada para presentar su solicitud, los paquetes de SimpleCitizen incluyen una revisión por un abogado a través de su plataforma."
+  "copy.extra_992": "Fillvisa sigue siendo gratuito para preparar formularios por su cuenta. Si desea ayuda guiada para presentar su solicitud, los paquetes de SimpleCitizen incluyen una revisión por un abogado a través de su plataforma.",
+  "meta.title.info-about-you": "Información personal | I-751 | Fillvisa",
+  "meta.title.biographic-info": "Información biográfica | I-751 | Fillvisa",
+  "meta.title.basis-for-petition": "Fundamento de la petición | I-751 | Fillvisa",
+  "meta.title.spouse-details": "Datos del cónyuge | I-751 | Fillvisa",
+  "meta.title.children-info": "Información de los hijos | I-751 | Fillvisa",
+  "meta.title.accommodations": "Adaptaciones | I-751 | Fillvisa",
+  "meta.title.petitioner-info": "Declaración del peticionario | I-751 | Fillvisa",
+  "meta.title.spouse-info": "Declaración del cónyuge | I-751 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-751 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-751 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-751 | Fillvisa",
+  "meta.description": "Complete la petición I-751 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

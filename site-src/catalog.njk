@@ -1,0 +1,16 @@
+---
+pagination:
+  data: catalogLocales
+  size: 1
+  alias: version
+permalink: "{{ version.output }}"
+---
+{% set locale = version.locale %}
+{% set copy = version.copy %}
+{% set catalog = version.catalog %}
+{% set rootPath = version.rootPath %}
+{% set homePath = version.homePath %}
+{% set catalogPath = './' %}
+{% set englishPath = rootPath + 'form/' %}
+{% set spanishPath = rootPath + 'es/form/' %}
+{% include "catalog.njk" %}

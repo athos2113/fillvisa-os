@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<meta content="Form I-912, I-912 online, Request for Fee Waiver, USCIS fee waiver request, I-912 fillable form, Fillvisa, free immigration form filler, online USCIS form" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<title>{{ landing['meta.title'] }}</title><meta content="{{ landing['meta.description'] }}" name="description"/><link href="{{ version.canonical }}" rel="canonical"/><link href="https://fillvisa.com/form/n-400/" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/n-400/" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style></head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<section class="container py-lg-8 py-5 px-5" data-cue="fadeIn">
+<div class="row justify-content-center">
+<div class="col-xl-8 col-lg-10 col-12" data-cues="zoomIn" data-delay="700" data-group="page-title">
+<div class="text-center d-flex flex-column gap-5">
+<div class="d-flex justify-content-center">
+<nav aria-label="breadcrumb" class="mb-3 mt-5 mt-md-0">
+<ol class="breadcrumb" id="breadcrumb">
+<li class="breadcrumb-item"><a href="../">{{ landing['text_2'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active" id="currentBreadcrumb">{{ landing['text_3'] }}</li>
+</ol>
+</nav>
+</div>
+<div class="d-flex justify-content-center">
+<span class="bg-primary bg-opacity-10 text-primary border-primary border p-2 fs-6 rounded-pill lh-1 d-flex align-items-center">
+<span class="mx-2">{{ landing['text_4'] }}</span>
+</span>
+</div>
+<div class="d-flex flex-column gap-3 mx-lg-8">
+<h1 class="mb-0 display-4">{{ landing['text_5'] }}</h1>
+<h2 class="lead">{{ landing['text_6'] }}</h2>
+{% if version.edition %}<p class="small text-body-secondary mb-0" data-form-edition="n-400">{{ landing.form_edition }} <time datetime="{{ version.edition.iso }}">{{ version.edition.label }}</time></p>{% endif %}
+</div>
+<div class="d-flex flex-row gap-4 justify-content-center">
+<div class="cta-buttons mt-4 d-flex flex-column flex-md-row gap-4">
+<div class="w-100 w-md-auto mb-2 mb-md-0 text-center">
+<button class="btn btn-primary btn-lg" id="createNewBtn">{{ landing['text_8'] }}</button>
+</div>
+<div class="w-100 w-md-auto my-2 my-md-auto text-center">
+<button class="btn btn-outline-primary btn-lg" id="editBtn" style="display: none;">{{ landing['text_9'] }}</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-8 py-lg-10 px-5 bg-light">
+<div class="container">
+<div class="row align-items-end mb-6">
+<div class="col-lg-5">
+<h2 class="mb-0">{{ landing['text_10'] }}</h2>
+</div>
+<div class="offset-xl-1 col-xl-6">
+<p class="mb-0">{{ landing['text_11'] }}</p>
+</div>
+</div>
+<div class="row g-4">
+<div class="col-lg-4 col-md-6">
+<div class="card border-0 h-100 p-4">
+<div class="mb-4 text-primary fs-1">
+<i class="bi bi-file-earmark-text"></i>
+</div>
+<h3 class="h4">{{ landing['text_12'] }}</h3>
+<p class="mb-0 text-body-secondary">{{ landing['text_13'] }}</p>
+</div>
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="card border-0 h-100 p-4">
+<div class="mb-4 text-success fs-1">
+<i class="bi bi-shield-lock"></i>
+</div>
+<h3 class="h4">{{ landing['text_14'] }}</h3>
+<p class="mb-0 text-body-secondary">{{ landing['text_15'] }}</p>
+</div>
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="card border-0 h-100 p-4">
+<div class="mb-4 text-info fs-1">
+<i class="bi bi-file-earmark-arrow-down"></i>
+</div>
+<h3 class="h4">{{ landing['text_16'] }}</h3>
+<p class="mb-0 text-body-secondary">{{ landing['text_17'] }}</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-8 py-lg-10 px-5">
+<div class="container">
+<div class="row justify-content-center text-center mb-6">
+<div class="col-xl-7 col-lg-9">
+<h2 class="mb-3">{{ landing['text_18'] }}</h2>
+<p class="mb-0 lead">{{ landing['text_19'] }}</p>
+</div>
+</div>
+<div class="row g-4"><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="eligibility-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_0"] }}</span><h3 class="h4">{{ landing["section_0"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="info-about-you.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_1"] }}</span><h3 class="h4">{{ landing["section_1"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="bio-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_2"] }}</span><h3 class="h4">{{ landing["section_2"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="residence-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_3"] }}</span><h3 class="h4">{{ landing["section_3"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="marital-history.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_4"] }}</span><h3 class="h4">{{ landing["section_4"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="children-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_5"] }}</span><h3 class="h4">{{ landing["section_5"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="employment-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_6"] }}</span><h3 class="h4">{{ landing["section_6"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="outside-usa.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_7"] }}</span><h3 class="h4">{{ landing["section_7"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="additional-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_8"] }}</span><h3 class="h4">{{ landing["section_8"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="fee-reduction.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_9"] }}</span><h3 class="h4">{{ landing["section_9"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="applicant-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_10"] }}</span><h3 class="h4">{{ landing["section_10"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="interpreter-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_11"] }}</span><h3 class="h4">{{ landing["section_11"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="preparer-info.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_12"] }}</span><h3 class="h4">{{ landing["section_12"] }}</h3></a></div><div class="col-lg-4 col-md-6"><a class="card h-100 border p-4 text-decoration-none text-reset card-lift" href="download.html"><span class="text-primary fw-semibold mb-3">{{ landing["part_13"] }}</span><h3 class="h4">{{ landing["section_13"] }}</h3></a></div></div>
+</div>
+</section>
+<section class="py-8 py-lg-10 px-5 bg-primary bg-opacity-10">
+<div class="container">
+<div class="row align-items-center justify-content-between g-4">
+<div class="col-lg-7">
+<h2 class="mb-3">{{ landing['text_50'] }}</h2>
+<p class="mb-0">{{ landing['text_51'] }}</p>
+</div>
+<div class="col-lg-auto">
+<button class="btn btn-primary btn-lg" id="bottomCreateNewBtn">{{ landing['text_52'] }}</button>
+</div>
+</div>
+</div>
+</section>
+{% include "form-help.njk" %}
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+<script id="landing-config" type="application/json">{{ version.runtime | jsonLd | safe }}</script>{% include "structured-data.njk" %}<script src="{{ rootPath }}assets/js/form-landing.js"></script><script>document.getElementById("bottomCreateNewBtn").addEventListener("click", () => document.getElementById("createNewBtn").click());</script></body>
+</html>

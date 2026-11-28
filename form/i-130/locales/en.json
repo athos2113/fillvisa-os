@@ -880,5 +880,15 @@
   "completion.3": "You finished the I-130 flow in Fillvisa. If you want guided filing support, SimpleCitizen packages include attorney review through their platform.",
   "completion.4": "Explore SimpleCitizen",
   "completion.5": "Use code FILLVISA for 10% off.",
-  "completion.6": "Fillvisa remains free to use."
+  "completion.6": "Fillvisa remains free to use.",
+  "meta.title.relationship": "Form I-130 - Part 1: Relationship | Fillvisa",
+  "meta.title.info-about-you": "Form I-130 - Part 2: Information About You | Fillvisa",
+  "meta.title.biographic-info": "Form I-130 - Part 3: Biographic Information | Fillvisa",
+  "meta.title.beneficiary-info": "Form I-130 - Part 4: Information About Beneficiary | Fillvisa",
+  "meta.title.other-info": "Form I-130 - Part 5: Other Information | Fillvisa",
+  "meta.title.petitioner-info": "Form I-130 - Part 6: Petitioner's Information | Fillvisa",
+  "meta.title.interpreter-info": "Form I-130 - Part 7: Interpreter's Information | Fillvisa",
+  "meta.title.preparer-info": "Form I-130 - Part 8: Preparer's Information | Fillvisa",
+  "meta.title.download": "Download Your Form I-130 PDF | Fillvisa",
+  "meta.description": "Complete the I-130 petition in your browser, then review and download the USCIS PDF."
 }

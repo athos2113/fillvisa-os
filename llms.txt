@@ -1,0 +1,48 @@
+# Fillvisa
+
+> Browser-based tools for preparing immigration forms. English and Spanish interfaces are available for the form tools listed below.
+
+Fillvisa helps people prepare form answers; it is not a government website or a law firm and does not provide legal advice or submit immigration filings.
+
+Most listed tools generate a completed official PDF for review. DS-160 instead creates a bookmarklet to help transfer saved answers into the official DS-160 website; users handle security questions, CAPTCHA, review, and submission themselves.
+
+Saved form answers use local browser storage on the current device, without cross-device sync. Clearing site storage removes saved progress. DS-160's Security section saves on Submit. Spanish changes the preparation interface, not the user's entered answers; official PDF forms remain in English.
+
+Consult each tool's landing page for its behavior and listed edition. Verify accepted editions, fees, signatures, and filing requirements with the relevant government agency. Availability and pricing may differ between public tools and Fillvisa Plus.
+
+## Start here
+
+- [Form catalog](https://fillvisa.com/form/): Browse form tools and categories.
+- [Catálogo de formularios en español](https://fillvisa.com/es/form/): Spanish form catalog; Spanish tool URLs use /es/form/ instead of /form/.
+- [About Fillvisa](https://fillvisa.com/about.html): Mission and project background.
+- [Privacy and data policy](https://fillvisa.com/privacy.html): Local browser storage and privacy in the open-source distribution; no email gate is configured.
+
+## Form tools
+
+- [AR-11](https://fillvisa.com/form/ar-11/): Aliens Change of Address Card.
+- [DS-160](https://fillvisa.com/form/usa-ds160/): Online Nonimmigrant Visa Application.
+- [G-1145](https://fillvisa.com/form/g-1145/): E-Notification of Application/Petition Acceptance.
+- [G-1450](https://fillvisa.com/form/g-1450/): Authorization for Credit Card Transactions.
+- [G-1650](https://fillvisa.com/form/g-1650/): Authorization for ACH Transactions.
+- [I-129](https://fillvisa.com/form/i-129/): Petition for a Nonimmigrant Worker.
+- [I-129F](https://fillvisa.com/form/i-129f/): K-1 Visa Petition Package.
+- [I-130](https://fillvisa.com/form/i-130/): Immigrant Visa Petition Package.
+- [I-130A](https://fillvisa.com/form/i-130a/): Supplemental Information for Spouse Beneficiary.
+- [I-140](https://fillvisa.com/form/i-140/): Immigrant Petition for Alien Workers.
+- [G-28](https://fillvisa.com/form/g-28/): Notice of Entry of Appearance.
+- [I-907](https://fillvisa.com/form/i-907/): Request for Premium Processing Service.
+- [I-485](https://fillvisa.com/form/i-485/): Adjustment of Status Package.
+- [I-539](https://fillvisa.com/form/i-539/): Application to Extend/Change Nonimmigrant Status.
+- [I-751](https://fillvisa.com/form/i-751/): Removal of Conditions Petition Package.
+- [I-765](https://fillvisa.com/form/i-765/): Employment Authorization Package.
+- [I-864](https://fillvisa.com/form/i-864/): Immigrant Affidavit of Support Package.
+- [I-90](https://fillvisa.com/form/i-90/): Green Card Renewal/Replacement Package.
+- [I-912](https://fillvisa.com/form/i-912/): Request for Fee Waiver.
+- [N-400](https://fillvisa.com/form/n-400/): Naturalization Package.
+
+## Project resources
+
+- [Install Fillvisa OS](https://fillvisa.com/install.html): Source download and self-hosting information.
+- [Source repository](https://github.com/athos2113/fillvisa-os): Inspect the project's code and license.
+- [Support Fillvisa](https://fillvisa.com/support.html): Ways to support the project.
+- [Sitemap](https://fillvisa.com/sitemap.xml): Published page URLs and language alternatives.

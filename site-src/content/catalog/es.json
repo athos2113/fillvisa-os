@@ -1,0 +1,30 @@
+{
+  "title": "Formularios USCIS y de inmigración en español | Fillvisa",
+  "description": "Explora formularios de USCIS y visas para completar en línea gratis. Encuentra herramientas para residencia, ciudadanía, familia y empleo, sin registro ni carga de formularios.",
+  "heading": "Formularios de inmigración gratis para seguir adelante",
+  "intro": "Explora herramientas para formularios oficiales de USCIS y visas de familia, viajes, ciudadanía, ayuda humanitaria y empleo. Las herramientas públicas de Fillvisa son gratuitas, protegen tu privacidad y no requieren registro ni carga de formularios.",
+  "filled": "Más de 1.000 formularios completados",
+  "privacy": "Sin subir formularios",
+  "free": "Herramientas públicas gratuitas",
+  "search": "Buscar",
+  "placeholder": "Busca por título o palabra clave...",
+  "categories": "Categorías",
+  "start": "Completar formulario",
+  "learn": "Más información",
+  "plus": "Inmigración por empleo (PERM) — Fillvisa Plus",
+  "soon": "Próximamente",
+  "empty": "No se encontraron formularios.",
+  "count": "Formularios mostrados:",
+  "categoryNames": {
+    "adoption": "Adopción",
+    "citizenship-naturalization": "Ciudadanía y naturalización",
+    "employment": "Empleo",
+    "family": "Familia",
+    "green-card": "Residencia permanente",
+    "humanitarian": "Ayuda humanitaria",
+    "travel-visa": "Viajes y visas",
+    "web-form": "Formularios web",
+    "pdf-form": "Formularios PDF",
+    "perm": "Certificación laboral permanente"
+  }
+}

@@ -1364,5 +1364,21 @@
   "preview.Dob Month": "Fecha de nacimiento: mes",
   "preview.Dob Year": "Fecha de nacimiento: año",
   "preview.Languages {index}": "Idioma {index}",
-  "preview.CountriesVisited {index}": "País o región visitado {index}"
+  "preview.CountriesVisited {index}": "País o región visitado {index}",
+  "meta.title.personal-1": "DS-160: Información personal 1 | Fillvisa",
+  "meta.description": "Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial.",
+  "meta.title.personal-2": "DS-160: Información personal 2 | Fillvisa",
+  "meta.title.travel": "DS-160: Información del viaje | Fillvisa",
+  "meta.title.companion": "DS-160: Acompañantes de viaje | Fillvisa",
+  "meta.title.previous-usa-travel": "DS-160: Viajes anteriores a Estados Unidos | Fillvisa",
+  "meta.title.address-phone": "DS-160: Dirección y teléfono | Fillvisa",
+  "meta.title.passport": "DS-160: Pasaporte | Fillvisa",
+  "meta.title.us-contact": "DS-160: Contacto en Estados Unidos | Fillvisa",
+  "meta.title.family": "DS-160: Familia | Fillvisa",
+  "meta.title.spouse": "DS-160: Cónyuge | Fillvisa",
+  "meta.title.present-work": "DS-160: Trabajo y educación actuales | Fillvisa",
+  "meta.title.previous-work": "DS-160: Trabajo y educación anteriores | Fillvisa",
+  "meta.title.additional-work": "DS-160: Trabajo y educación adicionales | Fillvisa",
+  "meta.title.security": "DS-160: Seguridad y antecedentes | Fillvisa",
+  "meta.title.automate": "DS-160: Automatizar | Fillvisa"
 }

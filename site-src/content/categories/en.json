@@ -1,0 +1,56 @@
+{
+  "adoption": {
+    "title": "Free Online Form Filler for Adoption-Based USCIS Applications | Fillvisa",
+    "heading": "Free Online Form Filler for Adoption-Based USCIS Applications",
+    "description": "Fillvisa lets you complete adoption-related USCIS forms like I-600, I-600A, and I-800 online — private, secure, and completely free. Fill out adoption immigration applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "citizenship-naturalization": {
+    "title": "Free Online Form Filler for Citizenship & Naturalization Based USCIS Applications | Fillvisa",
+    "heading": "Free Online Form Filler for Citizenship & Naturalization based USCIS Applications",
+    "description": "Fillvisa helps you complete citizenship and naturalization USCIS forms like N-400, N-600, and N-565 online — fast, private, and completely free. Fill out USCIS applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "employment": {
+    "title": "Free Online Form Filler for Employment-Based USCIS Applications | Fillvisa",
+    "heading": "Free Online Form Filler for Employment-Based USCIS Applications",
+    "description": "Fillvisa helps you complete employment-based USCIS forms like I-140, I-485, and I-765 online — fast, private, and completely free. Fill out work and immigration applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "family": {
+    "title": "Free Online Form Filler for Family-Based USCIS Applications | Fillvisa",
+    "heading": "Free Online Form Filler for Family-Based USCIS Applications",
+    "description": "Fillvisa lets you complete family-based USCIS forms like I-130, I-485, and I-864 online — private, secure, and completely free. Fill out family immigration applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "green-card": {
+    "title": "Free Online Form Filler for Green-Card Based USCIS Applications | Fillvisa",
+    "heading": "Free Online Form Filler for Green-card Based USCIS Applications",
+    "description": "Fillvisa helps you complete green card–related USCIS forms like I-485, I-130, and I-751 online — private, secure, and completely free. Fill out green card applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "humanitarian": {
+    "title": "Free Online Form Filler for Humanitarian-Based USCIS Applications | Fillvisa",
+    "heading": "Free Online Form Filler for Humanitarian-Based USCIS Applications",
+    "description": "Fillvisa helps you complete humanitarian-based USCIS forms like I-134A, I-131, and I-730 online — private, secure, and completely free. Fill out refugee, asylum, and parole applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "travel-visa": {
+    "title": "Free Online Form Filler for USA Travel & Visa Forms | Fillvisa",
+    "heading": "Free Online Form Filler for USA Travel & Visa Forms",
+    "description": "Fillvisa helps you complete U.S. travel and visa forms like DS-160, DS-260, and I-131 online — private, secure, and completely free. Fill out visa and travel document applications directly in your browser with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "web-form": {
+    "title": "Free Online Form Filler for Web Based USCIS Forms | Fillvisa",
+    "heading": "Free Online Form Filler for Web Based USCIS Forms",
+    "description": "Fillvisa lets you complete web-based USCIS forms like DS-160, DS-261, and AR-11 directly in your browser — private, secure, and completely free. Fill out official USCIS online applications with no signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  },
+  "pdf-form": {
+    "title": "Free Online Form Filler for PDF Based USCIS Forms | Fillvisa",
+    "heading": "Free Online Form Filler for PDF Based USCIS Forms",
+    "description": "Fillvisa lets you complete USCIS PDF forms like I-90, I-131, and I-864 directly in your browser — private, secure, and completely free. Fill out and save official USCIS PDF applications without signups or uploads.",
+    "intro": "Browse the forms in this category. Available tools, Fillvisa Plus options, and upcoming forms are listed below."
+  }
+}

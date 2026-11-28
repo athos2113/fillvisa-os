@@ -1,0 +1,9 @@
+---
+permalink: robots.txt
+---
+User-agent: *
+Allow: /
+{% for prefix in site.excludedPrefixes %}Disallow: /{{ prefix }}/
+Disallow: /es/{{ prefix }}/
+{% endfor %}
+Sitemap: {{ site.url }}sitemap.xml

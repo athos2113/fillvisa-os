@@ -1,0 +1,30 @@
+{
+  "title": "Free Immigration Form Tools | Fillvisa",
+  "description": "Browse free, privacy-first Fillvisa tools for USCIS and visa forms across family, travel, citizenship, humanitarian, and employment-based pathways. No signup or uploads.",
+  "heading": "Free immigration form tools for the forms that move life forward",
+  "intro": "Browse official USCIS and visa form helpers for family, travel, citizenship, humanitarian, and expanding employment-based pathways. Public Fillvisa tools are free, privacy-first, and require no signup or uploads.",
+  "filled": "1,000+ forms filled",
+  "privacy": "No form uploads",
+  "free": "Free public tools",
+  "search": "Search",
+  "placeholder": "Search by title or keyword...",
+  "categories": "Categories",
+  "start": "Start web form",
+  "learn": "Learn more",
+  "plus": "Employment-Based (PERM) — Fillvisa Plus",
+  "soon": "Coming soon",
+  "empty": "No forms found.",
+  "count": "Forms shown:",
+  "categoryNames": {
+    "adoption": "Adoption-based",
+    "citizenship-naturalization": "Citizenship & Naturalization",
+    "employment": "Employment-based",
+    "family": "Family-based",
+    "green-card": "Green-card based",
+    "humanitarian": "Humanitarian-based",
+    "travel-visa": "Travel & Visa",
+    "web-form": "Web Forms",
+    "pdf-form": "PDF Forms",
+    "perm": "Permanent labor certification"
+  }
+}

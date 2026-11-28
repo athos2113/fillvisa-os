@@ -1,0 +1,15 @@
+{
+  "name": "fillvisa-os",
+  "version": "1.0.0",
+  "description": "English and Spanish static publishing for Fillvisa OS",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.2"
+  },
+  "private": true
+}

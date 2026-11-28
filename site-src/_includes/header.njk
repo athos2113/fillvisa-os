@@ -1,0 +1,161 @@
+<header>
+      <nav class="navbar navbar-expand-lg navbar-light w-100">
+         <div class="container px-3">
+            <a class="navbar-brand" href="{{ homePath }}">
+               <img class="navbar-logo" src="{{ rootPath }}assets/images/logo/logo.svg" alt />
+            </a>
+            <button class="navbar-toggler offcanvas-nav-btn" type="button">
+               <i class="bi bi-list"></i>
+            </button>
+            <div class="offcanvas offcanvas-start offcanvas-nav" style="width: 20rem">
+               <div class="offcanvas-header">
+                  <a href="{{ homePath }}" class="text-inverse">
+                     <img class="navbar-logo" src="{{ rootPath }}assets/images/logo/logo.svg" alt />
+                  </a>
+                  <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="{{ copy.close }}"></button>
+               </div>
+               <div class="offcanvas-body pt-0 align-items-center">
+
+                  <ul class="navbar-nav mx-auto align-items-lg-center">
+                     
+
+                     <li class="nav-item d-none">
+                        <a class="nav-link" href="{{ catalogPath }}">{{ copy.individual_forms }}</a>
+                     </li>
+
+                     <li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="formsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">{{ copy.forms_menu }}</a>
+<ul class="dropdown-menu" aria-labelledby="formsDropdown">
+<li><a class="dropdown-item" href="{{ catalogPath }}">{{ copy.all_forms }}</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/adoption.html">{{ copy.form_category_adoption }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/citizenship-naturalization.html">{{ copy.form_category_citizenship_naturalization }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/employment.html">{{ copy.form_category_employment }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/family.html">{{ copy.form_category_family }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/green-card.html">{{ copy.form_category_green_card }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/humanitarian.html">{{ copy.form_category_humanitarian }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/travel-visa.html">{{ copy.form_category_travel_visa }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/web-form.html">{{ copy.form_category_web_form }}</a></li>
+<li><a class="dropdown-item" href="{{ homePath }}form/pdf-form.html">{{ copy.form_category_pdf_form }}</a></li>
+</ul></li>
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ copy.resources }}</a>
+                        <div class="dropdown-menu dropdown-menu-md" aria-labelledby="resourcesDropdown">
+                              <a class="dropdown-item mb-3 text-body" href="https://help.fillvisa.com/folders/fillvisa">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-question-circle-fill fs-4 text-primary" aria-hidden="true"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">{{ copy.help_center }}</h5>
+                                       <p class="mb-0 fs-6">{{ copy.find_guides_and_answers }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://changelog.fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-clock-history fs-4 text-primary" aria-hidden="true"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       {{ copy.changelog }} <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">{{ copy.see_what_s_new_in_fillvisa }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://blog.fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-journal-text fs-4 text-primary" aria-hidden="true"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       {{ copy.blog }}<span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">{{ copy.explore_tips_and_insights }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-gift-fill fs-4 text-primary" aria-hidden="true"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       {{ copy.fillvisa_free }} <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">{{ copy.free_tools_for_individuals }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://github.com/athos2113/fillvisa-os">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-github fs-4 text-primary" aria-hidden="true"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       {{ copy.fillvisa_os }} <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">{{ copy.explore_the_open_source_project }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                        </div>
+                     </li>
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{ copy.products }}</a>
+                        <div class="dropdown-menu dropdown-menu-md" aria-labelledby="productsDropdown">
+                              <a class="dropdown-item mb-3 text-body" href="https://fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-gift-fill fs-4 text-primary"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">{{ copy.fillvisa_free }}</h5>
+                                       <p class="mb-0 fs-6">{{ copy.for_individuals }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://plus.fillvisa.com/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-cloud-plus-fill fs-4 text-primary"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       {{ copy.fillvisa_plus }} <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">{{ copy.for_professionals }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                              <a class="dropdown-item mb-3 text-body" href="https://github.com/athos2113/fillvisa-os/">
+                                 <div class="d-flex align-items-center">
+                                    <i class="bi bi-github fs-4 text-primary"></i>
+                                    <div class="ms-3 lh-1">
+                                       <h5 class="mb-1">
+                                       {{ copy.fillvisa_os }} <span class="text-primary ms-1" id="changelog"></span>
+                                          </h5>
+                                             <p class="mb-0 fs-6">{{ copy.open_source }}</p>
+                                    </div>
+                                 </div>
+                              </a>
+                        </div>
+                     </li>
+
+                     <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"
+                           aria-expanded="false">{{ copy.about }}</a>
+                        <ul class="dropdown-menu">
+                           <li class="nav-item"><a class="nav-link" href="{{ homePath }}about.html">{{ copy.why }}</a></li>
+                           <li class="nav-item"><a class="nav-link" href="{{ homePath }}privacy.html">{{ copy.privacy_policy }}</a></li>
+                           <li class="nav-item"><a class="nav-link" href="{{ homePath }}support.html">{{ copy.support }}</a></li>
+<li class="nav-item"><a class="nav-link" href="{{ rootPath }}update.html">{{ 'Actualizar OS' if locale == 'es' else 'Update OS' }}</a></li>
+                        </ul>
+                     </li>
+
+                  </ul>
+                  <div class="mt-3 mt-lg-0 d-flex flex-wrap align-items-center gap-2">
+                     {% include "language-switcher.njk" %}
+                     <a class="btn btn-primary" href="https://plus.fillvisa.com/">{{ copy.for_professionals_2 }}</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </nav>
+
+      
+
+   </header>

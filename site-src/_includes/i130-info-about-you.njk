@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.info-about-you'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.info-about-you'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.info-about-you'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-130/info-about-you.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-130/info-about-you.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="relationship.html">{{ formCopy['copy.part_1_relationship'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" data-page="2" href="info-about-you.html">{{ formCopy['copy.part_2_information_about_you'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="biographic-info.html">{{ formCopy['copy.part_3_biographic_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="beneficiary-info.html">{{ formCopy['copy.part_4_information_about_beneficiary'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="other-info.html">{{ formCopy['copy.part_5_other_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="petitioner-info.html">{{ formCopy['copy.part_6_petitioner_s_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="interpreter-info.html">{{ formCopy['copy.part_7_interpreter_s_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="8" href="preparer-info.html">{{ formCopy['copy.part_8_preparer_s_information'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="{{ formCopy['copy.breadcrumb'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.i_130_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.information_about_you'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.section'] }}">
+<option data-page="1" value="relationship.html">{{ formCopy['copy.part_1_relationship'] }}</option>
+<option data-page="2" selected="" value="info-about-you.html">{{ formCopy['copy.part_2_information_about_you'] }}</option>
+<option data-page="3" value="biographic-info.html">{{ formCopy['copy.part_3_biographic_information'] }}</option>
+<option data-page="4" value="beneficiary-info.html">{{ formCopy['copy.part_4_information_about_beneficiary'] }}</option>
+<option data-page="5" value="other-info.html">{{ formCopy['copy.part_5_other_information'] }}</option>
+<option data-page="6" value="petitioner-info.html">{{ formCopy['copy.part_6_petitioner_s_information'] }}</option>
+<option data-page="7" value="interpreter-info.html">{{ formCopy['copy.part_7_interpreter_s_information'] }}</option>
+<option data-page="8" value="preparer-info.html">{{ formCopy['copy.part_8_preparer_s_information'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.part_2_information_about_you'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.enter_the_petitioner_s_identification_names_birth_information_mailing_address_and_add'] }}</p>
+<section class="container my-4 px-0" id="petitioner-information">
+<h4 class="mt-4">{{ formCopy['copy.identification_numbers'] }}</h4>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.1_alien_registration_number_a_number_if_any'] }}</label>
+<input class="form-control" id="a_number" inputmode="numeric" maxlength="9" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_a_number_up_to_9_digits_or_leave_it_blank'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.2_uscis_online_account_number_if_any'] }}</label>
+<input class="form-control" id="uscis_number" inputmode="numeric" maxlength="12" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_uscis_online_account_number_up_to_12_digits_or_leave_it_blank'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.3_u_s_social_security_number_if_any'] }}</label>
+<input class="form-control" id="ssn_number" inputmode="numeric" maxlength="9" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_9_digit_social_security_number_or_leave_it_blank'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.your_full_name'] }}</h4>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.4_a_family_name_last_name'] }}</label>
+<input class="form-control" id="lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.4_b_given_name_first_name'] }}</label>
+<input class="form-control" id="firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.4_c_middle_name'] }}</label>
+<input class="form-control" id="middlename" type="text"/>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.other_names_used_if_any'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.provide_all_other_names_you_have_ever_used_including_aliases_maiden_name_and_nickname'] }}</p>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.5_a_family_name_last_name'] }}</label>
+<input class="form-control" id="other_lastname" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.5_b_given_name_first_name'] }}</label>
+<input class="form-control" id="other_firstname" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.5_c_middle_name'] }}</label>
+<input class="form-control" id="other_middlename" type="text"/>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.other_information'] }}</h4>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.6_city_town_village_of_birth'] }}</label>
+<input class="form-control" id="city_birth" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.city_town_or_village_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.7_country_of_birth'] }}</label>
+<input class="form-control" id="country_birth" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.country_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.8_date_of_birth'] }}</label>
+<input class="form-control" id="dob" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.date_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.9_sex'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="sex_male" name="sex" type="radio" value="male"/>
+<label class="form-check-label" for="sex_male">{{ formCopy['beneficiary_male'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="sex_female" name="sex" type="radio" value="female"/>
+<label class="form-check-label" for="sex_female">{{ formCopy['beneficiary_female'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.mailing_address'] }}</h4>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.10_a_in_care_of_name'] }}</label>
+<input class="form-control" id="mailing_incare" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.10_b_street_number_and_name'] }}</label>
+<input class="form-control" id="mailing_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.mailing_street_number_and_name_is_required'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.10_c_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="mailing_apt" name="mailing_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="mailing_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="mailing_ste" name="mailing_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="mailing_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="mailing_flr" name="mailing_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="mailing_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="mailing_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.10_d_city_or_town'] }}</label>
+<input class="form-control" id="mailing_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.mailing_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.10_e_state'] }}</label>
+<select class="form-select" id="mailing_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_mailing_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.10_f_zip_code'] }}</label>
+<input class="form-control" id="mailing_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.10_g_province'] }}</label>
+<input class="form-control" id="mailing_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.10_h_postal_code'] }}</label>
+<input class="form-control" id="mailing_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.10_i_country'] }}</label>
+<input class="form-control" id="mailing_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.mailing_country_is_required'] }}</div>
+</div>
+</div>
+<div class="mb-5">
+<label class="form-label d-block">{{ formCopy['copy.11_is_your_current_mailing_address_the_same_as_your_physical_address'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="same_physical_yes" name="same_physical" type="radio" value="yes"/>
+<label class="form-check-label" for="same_physical_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="same_physical_no" name="same_physical" type="radio" value="no"/>
+<label class="form-check-label" for="same_physical_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="physicalAddressHistorySection">
+<h4 class="mt-5">{{ formCopy['copy.address_history'] }}</h4>
+<p class="mb-4">{{ formCopy['copy.provide_your_physical_addresses_for_the_last_five_years_provide_your_current_address_'] }}</p>
+<h5 class="mt-4">{{ formCopy['copy.physical_address_1'] }}</h5>
+<div class="mb-3 physical-1-details">
+<label class="form-label">{{ formCopy['copy.12_a_street_number_and_name'] }}</label>
+<input class="form-control" id="physical_1_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_1_street_is_required_when_the_physical_address_is_different'] }}</div>
+</div>
+<div class="row physical-1-details">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.12_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="physical_1_apt" name="physical_1_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="physical_1_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="physical_1_ste" name="physical_1_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="physical_1_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="physical_1_flr" name="physical_1_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="physical_1_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="physical_1_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row physical-1-details">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.12_c_city_or_town'] }}</label>
+<input class="form-control" id="physical_1_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_1_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.12_d_state'] }}</label>
+<select class="form-select" id="physical_1_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_physical_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.12_e_zip_code'] }}</label>
+<input class="form-control" id="physical_1_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row physical-1-details">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.12_f_province'] }}</label>
+<input class="form-control" id="physical_1_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.12_g_postal_code'] }}</label>
+<input class="form-control" id="physical_1_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.12_h_country'] }}</label>
+<input class="form-control" id="physical_1_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_1_country_is_required'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_a_date_from'] }}</label>
+<input class="form-control" id="physical_1_date_from" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.date_from_is_required_for_physical_address_1'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.13_b_date_to'] }}</label>
+<input class="form-control" id="physical_1_date_to" readonly="" type="text" value="PRESENT"/>
+</div>
+</div>
+<h5 class="mt-5">{{ formCopy['copy.physical_address_2'] }}</h5>
+<div class="alert alert-secondary" role="alert">{{ formCopy['copy.complete_this_address_if_you_lived_at_another_physical_address_during_the_last_five_y'] }}</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.14_a_street_number_and_name'] }}</label>
+<input class="form-control" id="physical_2_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_2_street_is_required_when_this_address_is_provided'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.14_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="physical_2_apt" name="physical_2_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="physical_2_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="physical_2_ste" name="physical_2_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="physical_2_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="physical_2_flr" name="physical_2_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="physical_2_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="physical_2_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.14_c_city_or_town'] }}</label>
+<input class="form-control" id="physical_2_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_2_city_or_town_is_required_when_this_address_is_provided'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.14_d_state'] }}</label>
+<select class="form-select" id="physical_2_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_physical_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.14_e_zip_code'] }}</label>
+<input class="form-control" id="physical_2_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.14_f_province'] }}</label>
+<input class="form-control" id="physical_2_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.14_g_postal_code'] }}</label>
+<input class="form-control" id="physical_2_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.14_h_country'] }}</label>
+<input class="form-control" id="physical_2_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.physical_address_2_country_is_required_when_this_address_is_provided'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.15_a_date_from'] }}</label>
+<input class="form-control" id="physical_2_date_from" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.date_from_is_required_when_physical_address_2_is_provided'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.15_b_date_to'] }}</label>
+<input class="form-control" id="physical_2_date_to" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.date_to_is_required_when_physical_address_2_is_provided'] }}</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.your_marital_information'] }}</h4>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.16_how_many_times_have_you_been_married'] }}</label>
+<input class="form-control" id="marital_number" inputmode="numeric" maxlength="2" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_number_of_times_you_have_been_married'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.17_current_marital_status'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="marital_status_single" name="marital_status" type="radio" value="single"/>
+<label class="form-check-label" for="marital_status_single">{{ formCopy['beneficiary_marriage_status_single'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="marital_status_married" name="marital_status" type="radio" value="married"/>
+<label class="form-check-label" for="marital_status_married">{{ formCopy['beneficiary_marriage_status_married'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="marital_status_divorced" name="marital_status" type="radio" value="divorced"/>
+<label class="form-check-label" for="marital_status_divorced">{{ formCopy['beneficiary_marriage_status_divorced'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="marital_status_widowed" name="marital_status" type="radio" value="widowed"/>
+<label class="form-check-label" for="marital_status_widowed">{{ formCopy['beneficiary_marriage_status_widowed'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="marital_status_seperated" name="marital_status" type="radio" value="seperated"/>
+<label class="form-check-label" for="marital_status_seperated">{{ formCopy['beneficiary_marriage_status_separated'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="marital_status_annulled" name="marital_status" type="radio" value="annulled"/>
+<label class="form-check-label" for="marital_status_annulled">{{ formCopy['beneficiary_marriage_status_annulled'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<div class="d-none" id="currentMarriageSection">
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.18_date_of_current_marriage'] }}</label>
+<input class="form-control" id="current_marriage_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_current_marriage_date'] }}</div>
+</div>
+</div>
+<h4 class="mt-4">{{ formCopy['copy.place_of_your_current_marriage'] }}</h4>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.19_a_city_or_town'] }}</label>
+<input class="form-control" id="current_marriage_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.city_or_town_of_current_marriage_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.19_b_state'] }}</label>
+<select class="form-select" id="current_marriage_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_marriage_location'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.19_c_province'] }}</label>
+<input class="form-control" id="current_marriage_province" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.19_d_country'] }}</label>
+<input class="form-control" id="current_marriage_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.country_of_current_marriage_is_required'] }}</div>
+</div>
+</div>
+</div>
+<div class="d-none" id="spouseHistorySection">
+<h4 class="mt-5">{{ formCopy['copy.names_of_all_your_spouses_if_any'] }}</h4>
+<p class="mb-4">{{ formCopy['copy.provide_information_on_your_current_spouse_first_if_currently_married_and_then_list_p'] }}</p>
+<h5>{{ formCopy['copy.spouse_1'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.20_a_family_name_last_name'] }}</label>
+<input class="form-control" id="spouse_1_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_1_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.20_b_given_name_first_name'] }}</label>
+<input class="form-control" id="spouse_1_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_1_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.20_c_middle_name'] }}</label>
+<input class="form-control" id="spouse_1_middlename" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.21_date_marriage_ended'] }}</label>
+<input class="form-control" id="spouse_1_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_date_this_marriage_ended'] }}</div>
+</div>
+</div>
+<h5 class="mt-4">{{ formCopy['copy.spouse_2'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.22_a_family_name_last_name'] }}</label>
+<input class="form-control" id="spouse_2_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_2_family_name_is_required_when_spouse_2_is_provided'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.22_b_given_name_first_name'] }}</label>
+<input class="form-control" id="spouse_2_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.spouse_2_given_name_is_required_when_spouse_2_is_provided'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.22_c_middle_name'] }}</label>
+<input class="form-control" id="spouse_2_middlename" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.23_date_marriage_ended'] }}</label>
+<input class="form-control" id="spouse_2_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_the_date_this_marriage_ended'] }}</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.information_about_your_parents'] }}</h4>
+<h5>{{ formCopy['copy.parent_1_s_information'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.24_a_family_name_last_name'] }}</label>
+<input class="form-control" id="parent_1_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_1_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.24_b_given_name_first_name'] }}</label>
+<input class="form-control" id="parent_1_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_1_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.24_c_middle_name'] }}</label>
+<input class="form-control" id="parent_1_middlename" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.25_date_of_birth'] }}</label>
+<input class="form-control" id="parent_1_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_parent_1_s_date_of_birth'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.26_sex'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="parent_1_male" name="parent_1_sex" type="radio" value="male"/>
+<label class="form-check-label" for="parent_1_male">{{ formCopy['beneficiary_male'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="parent_1_female" name="parent_1_sex" type="radio" value="female"/>
+<label class="form-check-label" for="parent_1_female">{{ formCopy['beneficiary_female'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.27_country_of_birth'] }}</label>
+<input class="form-control" id="parent_1_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_1_country_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.28_city_town_village_of_residence'] }}</label>
+<input class="form-control" id="parent_1_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_1_city_town_or_village_of_residence_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.29_country_of_residence'] }}</label>
+<input class="form-control" id="parent_1_residence" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_1_country_of_residence_is_required'] }}</div>
+</div>
+</div>
+<h5 class="mt-4">{{ formCopy['copy.parent_2_s_information'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.30_a_family_name_last_name'] }}</label>
+<input class="form-control" id="parent_2_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_2_family_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.30_b_given_name_first_name'] }}</label>
+<input class="form-control" id="parent_2_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_2_given_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.30_c_middle_name'] }}</label>
+<input class="form-control" id="parent_2_middlename" type="text"/>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.31_date_of_birth'] }}</label>
+<input class="form-control" id="parent_2_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_parent_2_s_date_of_birth'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.32_sex'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="parent_2_male" name="parent_2_sex" type="radio" value="male"/>
+<label class="form-check-label" for="parent_2_male">{{ formCopy['beneficiary_male'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="parent_2_female" name="parent_2_sex" type="radio" value="female"/>
+<label class="form-check-label" for="parent_2_female">{{ formCopy['beneficiary_female'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.33_country_of_birth'] }}</label>
+<input class="form-control" id="parent_2_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_2_country_of_birth_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.34_city_town_village_of_residence'] }}</label>
+<input class="form-control" id="parent_2_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_2_city_town_or_village_of_residence_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.35_country_of_residence'] }}</label>
+<input class="form-control" id="parent_2_residence" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.parent_2_country_of_residence_is_required'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.additional_information_about_you_petitioner'] }}</h4>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.36_i_am_a'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="citizenship_usa" name="citizenship_status" type="radio" value="usa"/>
+<label class="form-check-label" for="citizenship_usa">{{ formCopy['citizenship_usa'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="citizenship_permanent" name="citizenship_status" type="radio" value="permanent"/>
+<label class="form-check-label" for="citizenship_permanent">{{ formCopy['citizenship_permanent'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="citizenInformationSection">
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.37_my_citizenship_was_acquired_through'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="citizenship_birth" name="citizenship_acquired" type="radio" value="birth"/>
+<label class="form-check-label" for="citizenship_birth">{{ formCopy['citizenship_birth'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="citizenship_naturalization" name="citizenship_acquired" type="radio" value="naturalization"/>
+<label class="form-check-label" for="citizenship_naturalization">{{ formCopy['citizenship_naturalization'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="citizenship_parent" name="citizenship_acquired" type="radio" value="parent"/>
+<label class="form-check-label" for="citizenship_parent">{{ formCopy['citizenship_parent'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.38_have_you_obtained_a_certificate_of_naturalization_or_a_certificate_of_citizenship'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="citizenship_certificate_yes" name="citizenship_certificate" type="radio" value="yes"/>
+<label class="form-check-label" for="citizenship_certificate_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="citizenship_certificate_no" name="citizenship_certificate" type="radio" value="no"/>
+<label class="form-check-label" for="citizenship_certificate_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="certificateInformationSection">
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.39_a_certificate_number'] }}</label>
+<input class="form-control" id="citizenship_certificate_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.certificate_number_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.39_b_place_of_issuance'] }}</label>
+<input class="form-control" id="citizenship_certificate_place" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.place_of_issuance_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.39_c_date_of_issuance'] }}</label>
+<input class="form-control" id="citizenship_certificate_date" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_certificate_date_of_issuance'] }}</div>
+</div>
+</div>
+</div>
+</div>
+<div class="d-none" id="permanentResidentInformationSection">
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.40_a_class_of_admission'] }}</label>
+<input class="form-control" id="class_admission" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.class_of_admission_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.40_b_date_of_admission'] }}</label>
+<input class="form-control" id="date_admission" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_of_admission'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.40_c_city_or_town'] }}</label>
+<input class="form-control" id="city_admission" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.city_or_town_of_admission_is_required'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.40_d_state'] }}</label>
+<select class="form-select" id="state_admission">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_of_admission_is_required'] }}</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.41_did_you_gain_lawful_permanent_resident_status_through_marriage_to_a_u_s_citizen_or'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="resident_marriage_yes" name="resident_marriage" type="radio" value="yes"/>
+<label class="form-check-label" for="resident_marriage_yes">{{ formCopy['beneficiary_filed_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="resident_marriage_no" name="resident_marriage" type="radio" value="no"/>
+<label class="form-check-label" for="resident_marriage_no">{{ formCopy['beneficiary_filed_no'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.employment_history'] }}</h4>
+<p class="mb-3">{{ formCopy['copy.provide_your_employment_history_for_the_last_five_years_provide_your_current_employme'] }}</p>
+<div class="form-check mb-4">
+<input class="form-check-input" id="unemployed" type="checkbox"/>
+<label class="form-check-label" for="unemployed">{{ formCopy['unemployed'] }}</label>
+</div>
+<div id="employmentHistorySection">
+<h5>{{ formCopy['copy.employer_1'] }}</h5>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.42_name_of_employer_company'] }}</label>
+<input class="form-control" id="employer_1_name" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_1_name_is_required_unless_you_are_unemployed'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.43_a_street_number_and_name'] }}</label>
+<input class="form-control" id="employer_1_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_1_street_number_and_name_is_required'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.43_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="employer_1_apt" name="employer_1_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="employer_1_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="employer_1_ste" name="employer_1_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="employer_1_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="employer_1_flr" name="employer_1_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="employer_1_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="employer_1_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.43_c_city_or_town'] }}</label>
+<input class="form-control" id="employer_1_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_1_city_or_town_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.43_d_state'] }}</label>
+<select class="form-select" id="employer_1_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_employer_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.43_e_zip_code'] }}</label>
+<input class="form-control" id="employer_1_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.43_f_province'] }}</label>
+<input class="form-control" id="employer_1_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.43_g_postal_code'] }}</label>
+<input class="form-control" id="employer_1_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.43_h_country'] }}</label>
+<input class="form-control" id="employer_1_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_1_country_is_required'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.44_your_occupation'] }}</label>
+<input class="form-control" id="employer_1_occupation" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_1_occupation_is_required'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.45_a_date_from'] }}</label>
+<input class="form-control" id="employer_1_date_from" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_from_for_employer_1'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.45_b_date_to'] }}</label>
+<input class="form-control" id="employer_1_date_to" readonly="" type="text" value="PRESENT"/>
+</div>
+</div>
+<h5 class="mt-5">{{ formCopy['copy.employer_2'] }}</h5>
+<div class="alert alert-secondary" role="alert">{{ formCopy['copy.complete_this_employer_if_you_had_another_employer_during_the_last_five_years'] }}</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.46_name_of_employer_company'] }}</label>
+<input class="form-control" id="employer_2_name" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_2_name_is_required_when_employer_2_is_provided'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.47_a_street_number_and_name'] }}</label>
+<input class="form-control" id="employer_2_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_2_street_number_and_name_is_required_when_employer_2_is_provided'] }}</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label d-block">{{ formCopy['copy.47_b_unit_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="employer_2_apt" name="employer_2_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="employer_2_apt">{{ formCopy['beneficiary_physical_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="employer_2_ste" name="employer_2_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="employer_2_ste">{{ formCopy['beneficiary_physical_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="employer_2_flr" name="employer_2_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="employer_2_flr">{{ formCopy['beneficiary_physical_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.unit_number'] }}</label>
+<input class="form-control" id="employer_2_number" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.unit_number_is_required_when_apt_ste_or_flr_is_selected'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.47_c_city_or_town'] }}</label>
+<input class="form-control" id="employer_2_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_2_city_or_town_is_required_when_employer_2_is_provided'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.47_d_state'] }}</label>
+<select class="form-select" id="employer_2_state">
+<option value="">{{ formCopy['copy.select'] }}</option>
+<option value="AL">{{ formCopy['copy.alabama'] }}</option><option value="AK">{{ formCopy['copy.alaska'] }}</option><option value="AZ">{{ formCopy['copy.arizona'] }}</option>
+<option value="AR">{{ formCopy['copy.arkansas'] }}</option><option value="CA">{{ formCopy['copy.california'] }}</option><option value="CO">{{ formCopy['copy.colorado'] }}</option>
+<option value="CT">{{ formCopy['copy.connecticut'] }}</option><option value="DE">{{ formCopy['copy.delaware'] }}</option><option value="DC">{{ formCopy['copy.district_of_columbia'] }}</option>
+<option value="FL">{{ formCopy['copy.florida'] }}</option><option value="GA">{{ formCopy['copy.georgia'] }}</option><option value="HI">{{ formCopy['copy.hawaii'] }}</option>
+<option value="ID">{{ formCopy['copy.idaho'] }}</option><option value="IL">{{ formCopy['copy.illinois'] }}</option><option value="IN">{{ formCopy['copy.indiana'] }}</option>
+<option value="IA">{{ formCopy['copy.iowa'] }}</option><option value="KS">{{ formCopy['copy.kansas'] }}</option><option value="KY">{{ formCopy['copy.kentucky'] }}</option>
+<option value="LA">{{ formCopy['copy.louisiana'] }}</option><option value="ME">{{ formCopy['copy.maine'] }}</option><option value="MD">{{ formCopy['copy.maryland'] }}</option>
+<option value="MA">{{ formCopy['copy.massachusetts'] }}</option><option value="MI">{{ formCopy['copy.michigan'] }}</option><option value="MN">{{ formCopy['copy.minnesota'] }}</option>
+<option value="MS">{{ formCopy['copy.mississippi'] }}</option><option value="MO">{{ formCopy['copy.missouri'] }}</option><option value="MT">{{ formCopy['copy.montana'] }}</option>
+<option value="NE">{{ formCopy['copy.nebraska'] }}</option><option value="NV">{{ formCopy['copy.nevada'] }}</option><option value="NH">{{ formCopy['copy.new_hampshire'] }}</option>
+<option value="NJ">{{ formCopy['copy.new_jersey'] }}</option><option value="NM">{{ formCopy['copy.new_mexico'] }}</option><option value="NY">{{ formCopy['copy.new_york'] }}</option>
+<option value="NC">{{ formCopy['copy.north_carolina'] }}</option><option value="ND">{{ formCopy['copy.north_dakota'] }}</option><option value="OH">{{ formCopy['copy.ohio'] }}</option>
+<option value="OK">{{ formCopy['copy.oklahoma'] }}</option><option value="OR">{{ formCopy['copy.oregon'] }}</option><option value="PA">{{ formCopy['copy.pennsylvania'] }}</option>
+<option value="RI">{{ formCopy['copy.rhode_island'] }}</option><option value="SC">{{ formCopy['copy.south_carolina'] }}</option><option value="SD">{{ formCopy['copy.south_dakota'] }}</option>
+<option value="TN">{{ formCopy['copy.tennessee'] }}</option><option value="TX">{{ formCopy['copy.texas'] }}</option><option value="UT">{{ formCopy['copy.utah'] }}</option>
+<option value="VT">{{ formCopy['copy.vermont'] }}</option><option value="VA">{{ formCopy['copy.virginia'] }}</option><option value="WA">{{ formCopy['copy.washington'] }}</option>
+<option value="WV">{{ formCopy['copy.west_virginia'] }}</option><option value="WI">{{ formCopy['copy.wisconsin'] }}</option><option value="WY">{{ formCopy['copy.wyoming'] }}</option>
+</select>
+<div class="invalid-feedback">{{ formCopy['copy.state_is_required_for_a_u_s_employer_address'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.47_e_zip_code'] }}</label>
+<input class="form-control" id="employer_2_zip" inputmode="numeric" maxlength="10" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_zip_code'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.47_f_province'] }}</label>
+<input class="form-control" id="employer_2_province" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.47_g_postal_code'] }}</label>
+<input class="form-control" id="employer_2_postal" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.47_h_country'] }}</label>
+<input class="form-control" id="employer_2_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_2_country_is_required_when_employer_2_is_provided'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.48_your_occupation'] }}</label>
+<input class="form-control" id="employer_2_occupation" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.employer_2_occupation_is_required_when_employer_2_is_provided'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.49_a_date_from'] }}</label>
+<input class="form-control" id="employer_2_date_from" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_from_for_employer_2'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.49_b_date_to'] }}</label>
+<input class="form-control" id="employer_2_date_to" type="date"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_date_to_for_employer_2'] }}</div>
+</div>
+</div>
+</div>
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center mt-5">
+<a class="btn btn-outline-secondary w-50 w-md-auto" href="relationship.html">{{ formCopy['copy.previous_part_1'] }}</a>
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()" type="button">{{ formCopy['copy.submit'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="biographic-info.html">{{ formCopy['copy.next_part_3_biographic_information'] }}</a>
+</div>
+</section>
+</main>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/i-130/maps/info-about-you-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script>
+      document.addEventListener("DOMContentLoaded", function () {
+         const currentPage = window.location.pathname.split("/").pop();
+
+         document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+               document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+               link.classList.add("active");
+               link.scrollIntoView({
+                  behavior: "smooth",
+                  block: "center"
+               });
+            }
+         });
+      });
+   </script>
+<script>
+      const autosaveToast = document.createElement("div");
+      autosaveToast.id = "autosave-toast";
+      autosaveToast.style.cssText =
+         "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+      autosaveToast.innerText = "\u2705 Autosaved";
+      document.body.appendChild(autosaveToast);
+
+      function showAutosaveToast() {
+         autosaveToast.style.display = "block";
+         setTimeout(() => {
+            autosaveToast.style.display = "none";
+         }, 1500);
+      }
+
+      const textFieldIds = [
+         "a_number", "uscis_number", "ssn_number", "lastname", "firstname", "middlename",
+         "other_lastname", "other_firstname", "other_middlename", "city_birth", "country_birth", "dob",
+         "mailing_incare", "mailing_street", "mailing_number", "mailing_city", "mailing_state", "mailing_zip",
+         "mailing_province", "mailing_postal", "mailing_country", "physical_1_street", "physical_1_number",
+         "physical_1_city", "physical_1_state", "physical_1_zip", "physical_1_province", "physical_1_postal",
+         "physical_1_country", "physical_1_date_from", "physical_1_date_to", "physical_2_street",
+         "physical_2_number", "physical_2_city", "physical_2_state", "physical_2_zip", "physical_2_province",
+         "physical_2_postal", "physical_2_country", "physical_2_date_from", "physical_2_date_to",
+         "marital_number", "current_marriage_date", "current_marriage_city", "current_marriage_state",
+         "current_marriage_province", "current_marriage_country", "spouse_1_lastname", "spouse_1_firstname",
+         "spouse_1_middlename", "spouse_1_date", "spouse_2_lastname", "spouse_2_firstname",
+         "spouse_2_middlename", "spouse_2_date", "parent_1_lastname", "parent_1_firstname",
+         "parent_1_middlename", "parent_1_date", "parent_1_country", "parent_1_city", "parent_1_residence",
+         "parent_2_lastname", "parent_2_firstname", "parent_2_middlename", "parent_2_date",
+         "parent_2_country", "parent_2_city", "parent_2_residence", "citizenship_certificate_number",
+         "citizenship_certificate_place", "citizenship_certificate_date", "class_admission", "date_admission",
+         "city_admission", "state_admission", "employer_1_name", "employer_1_street", "employer_1_number",
+         "employer_1_city", "employer_1_state", "employer_1_zip", "employer_1_province", "employer_1_postal",
+         "employer_1_country", "employer_1_occupation", "employer_1_date_from", "employer_1_date_to",
+         "employer_2_name", "employer_2_street", "employer_2_number", "employer_2_city", "employer_2_state",
+         "employer_2_zip", "employer_2_province", "employer_2_postal", "employer_2_country",
+         "employer_2_occupation", "employer_2_date_from", "employer_2_date_to"
+      ];
+
+      const checkboxIds = [
+         "sex_male", "sex_female", "mailing_apt", "mailing_ste", "mailing_flr",
+         "same_physical_yes", "same_physical_no", "physical_1_apt", "physical_1_ste", "physical_1_flr",
+         "physical_2_apt", "physical_2_ste", "physical_2_flr", "marital_status_single",
+         "marital_status_married", "marital_status_divorced", "marital_status_widowed",
+         "marital_status_seperated", "marital_status_annulled", "parent_1_male", "parent_1_female",
+         "parent_2_male", "parent_2_female", "citizenship_usa", "citizenship_permanent",
+         "citizenship_birth", "citizenship_naturalization", "citizenship_parent",
+         "citizenship_certificate_yes", "citizenship_certificate_no", "resident_marriage_yes",
+         "resident_marriage_no", "unemployed", "employer_1_apt", "employer_1_ste", "employer_1_flr",
+         "employer_2_apt", "employer_2_ste", "employer_2_flr"
+      ];
+
+      function getFormData() {
+         const data = {};
+
+         textFieldIds.forEach(id => {
+            data[id] = document.getElementById(id).value;
+         });
+
+         checkboxIds.forEach(id => {
+            data[id] = document.getElementById(id).checked;
+         });
+
+         return data;
+      }
+
+      let lastSavedData = {};
+
+      function saveFormToLocalStorage() {
+         const currentData = getFormData();
+         const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+         if (!hasChanged) return;
+
+         localStorage.setItem("i130-2", JSON.stringify(currentData));
+         lastSavedData = currentData;
+         showAutosaveToast();
+      }
+
+      function loadFormFromLocalStorage() {
+         const saved = JSON.parse(localStorage.getItem("i130-2") || "null");
+         document.getElementById("physical_1_date_to").value = "PRESENT";
+         document.getElementById("employer_1_date_to").value = "PRESENT";
+
+         if (saved) {
+            textFieldIds.forEach(id => {
+               document.getElementById(id).value = saved[id] ||
+                  (["physical_1_date_to", "employer_1_date_to"].includes(id) ? "PRESENT" : "");
+            });
+
+            checkboxIds.forEach(id => {
+               document.getElementById(id).checked = !!saved[id];
+            });
+
+            lastSavedData = saved;
+         }
+
+         toggleAllConditionalSections();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      function validateFieldById(fieldId) {
+         const config = fields.find(f => f.id === fieldId);
+         if (!config) return "";
+
+         const el = document.getElementById(fieldId);
+         if (!el) return "";
+
+         const value = el.value.trim();
+
+         if (config.condition && !config.condition()) {
+            el.classList.remove("is-invalid", "is-valid");
+            return "";
+         }
+
+         let isValid;
+         if (!config.required && value === "") {
+            isValid = true;
+         } else {
+            isValid = config.validate(value);
+         }
+
+         if (!isValid) {
+            el.classList.remove("is-valid");
+            el.classList.add("is-invalid");
+            return config.message || "This field is invalid.";
+         }
+
+         el.classList.remove("is-invalid");
+         el.classList.add("is-valid");
+         return "";
+      }
+
+      let debounceTimer;
+
+      document.querySelectorAll("input, select, textarea").forEach(el => {
+         el.addEventListener("input", () => {
+            runLiveValidation(el);
+            localStorage.setItem("i130Valid-2", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+
+         el.addEventListener("change", () => {
+            runLiveValidation(el);
+            localStorage.setItem("i130Valid-2", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+      });
+
+      function isPhysicalHistoryRequired() {
+         return document.getElementById("same_physical_no")?.checked;
+      }
+
+      function isPhysicalHistoryAnswered() {
+         return ["same_physical_yes", "same_physical_no"].some(id => document.getElementById(id)?.checked);
+      }
+
+      const currentMarriageFieldIds = [
+         "current_marriage_date", "current_marriage_city", "current_marriage_state",
+         "current_marriage_province", "current_marriage_country"
+      ];
+
+      const spouse1FieldIds = [
+         "spouse_1_lastname", "spouse_1_firstname", "spouse_1_middlename", "spouse_1_date"
+      ];
+
+      const spouse2FieldIds = [
+         "spouse_2_lastname", "spouse_2_firstname", "spouse_2_middlename", "spouse_2_date"
+      ];
+
+      const citizenFieldIds = [
+         "citizenship_birth", "citizenship_naturalization", "citizenship_parent",
+         "citizenship_certificate_yes", "citizenship_certificate_no"
+      ];
+
+      const certificateFieldIds = [
+         "citizenship_certificate_number", "citizenship_certificate_place", "citizenship_certificate_date"
+      ];
+
+      const permanentResidentFieldIds = [
+         "class_admission", "date_admission", "city_admission", "state_admission",
+         "resident_marriage_yes", "resident_marriage_no"
+      ];
+
+      const employer1UnitIdsInline = ["employer_1_apt", "employer_1_ste", "employer_1_flr"];
+      const employer2UnitIdsInline = ["employer_2_apt", "employer_2_ste", "employer_2_flr"];
+
+      const employer1FieldIds = [
+         "employer_1_name", "employer_1_street", "employer_1_apt", "employer_1_ste", "employer_1_flr",
+         "employer_1_number", "employer_1_city", "employer_1_state", "employer_1_zip",
+         "employer_1_province", "employer_1_postal", "employer_1_country", "employer_1_occupation",
+         "employer_1_date_from", "employer_1_date_to"
+      ];
+
+      const employer2FieldIds = [
+         "employer_2_name", "employer_2_street", "employer_2_apt", "employer_2_ste", "employer_2_flr",
+         "employer_2_number", "employer_2_city", "employer_2_state", "employer_2_zip",
+         "employer_2_province", "employer_2_postal", "employer_2_country", "employer_2_occupation",
+         "employer_2_date_from", "employer_2_date_to"
+      ];
+
+      const employer2DataFieldIds = [
+         "employer_2_name", "employer_2_street", "employer_2_number", "employer_2_city",
+         "employer_2_state", "employer_2_zip", "employer_2_province", "employer_2_postal",
+         "employer_2_country", "employer_2_occupation", "employer_2_date_from", "employer_2_date_to"
+      ];
+
+      function isElementChecked(id) {
+         return !!document.getElementById(id)?.checked;
+      }
+
+      function fieldHasValue(id) {
+         return (document.getElementById(id)?.value.trim() || "") !== "";
+      }
+
+      function maritalNumberValue() {
+         const value = document.getElementById("marital_number")?.value.trim();
+         if (!value || !/^[0-9]+$/.test(value)) return 0;
+         return Number.parseInt(value, 10);
+      }
+
+      function isCurrentlyMarried() {
+         return isElementChecked("marital_status_married");
+      }
+
+      function hasEverBeenMarried() {
+         const previouslyMarried = [
+            "marital_status_married", "marital_status_divorced", "marital_status_widowed",
+            "marital_status_seperated", "marital_status_annulled"
+         ].some(isElementChecked);
+
+         return maritalNumberValue() > 0 || previouslyMarried;
+      }
+
+      function hasSpouse2DataInline() {
+         return maritalNumberValue() >= 2 || spouse2FieldIds.some(fieldHasValue);
+      }
+
+      function isUsCitizenSelected() {
+         return isElementChecked("citizenship_usa");
+      }
+
+      function isPermanentResidentSelected() {
+         return isElementChecked("citizenship_permanent");
+      }
+
+      function hasCitizenshipCertificate() {
+         return isUsCitizenSelected() && isElementChecked("citizenship_certificate_yes");
+      }
+
+      function isUnemployedInline() {
+         return isElementChecked("unemployed");
+      }
+
+      function hasEmployer2DataInline() {
+         return !isUnemployedInline() && (
+            employer2DataFieldIds.some(fieldHasValue) || employer2UnitIdsInline.some(isElementChecked)
+         );
+      }
+
+      function toggleMaritalSections() {
+         const showCurrentMarriage = isCurrentlyMarried();
+         const showSpouseHistory = hasEverBeenMarried();
+
+         document.getElementById("currentMarriageSection")?.classList.toggle("d-none", !showCurrentMarriage);
+         document.getElementById("spouseHistorySection")?.classList.toggle("d-none", !showSpouseHistory);
+
+         if (!showCurrentMarriage) {
+            clearConditionalFields(currentMarriageFieldIds);
+         }
+
+         if (!showSpouseHistory) {
+            clearConditionalFields([...spouse1FieldIds, ...spouse2FieldIds]);
+         } else if (!hasSpouse2DataInline()) {
+            clearConditionalFields(spouse2FieldIds);
+         }
+      }
+
+      function toggleCitizenshipSections() {
+         const showCitizen = isUsCitizenSelected();
+         const showCertificate = hasCitizenshipCertificate();
+         const showPermanentResident = isPermanentResidentSelected();
+
+         document.getElementById("citizenInformationSection")?.classList.toggle("d-none", !showCitizen);
+         document.getElementById("certificateInformationSection")?.classList.toggle("d-none", !showCertificate);
+         document.getElementById("permanentResidentInformationSection")?.classList.toggle("d-none", !showPermanentResident);
+
+         if (!showCitizen) {
+            clearConditionalFields([...citizenFieldIds, ...certificateFieldIds]);
+         } else if (!showCertificate) {
+            clearConditionalFields(certificateFieldIds);
+         }
+
+         if (!showPermanentResident) {
+            clearConditionalFields(permanentResidentFieldIds);
+         }
+      }
+
+      function toggleEmploymentHistory() {
+         const showEmploymentHistory = !isUnemployedInline();
+         document.getElementById("employmentHistorySection")?.classList.toggle("d-none", !showEmploymentHistory);
+
+         if (!showEmploymentHistory) {
+            clearConditionalFields([...employer1FieldIds, ...employer2FieldIds]);
+         } else if (!hasEmployer2DataInline()) {
+            clearConditionalFields(employer2FieldIds);
+         }
+      }
+
+      function toggleAllConditionalSections() {
+         togglePhysicalAddressHistory();
+         toggleMaritalSections();
+         toggleCitizenshipSections();
+         toggleEmploymentHistory();
+      }
+
+      function validateFieldsById(ids) {
+         ids.forEach(validateFieldById);
+      }
+
+      function clearConditionalFields(ids) {
+         ids.forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+
+            if (el.type === "radio" || el.type === "checkbox") {
+               el.checked = false;
+            } else if (["physical_1_date_to", "employer_1_date_to"].includes(id)) {
+               el.value = "PRESENT";
+            } else {
+               el.value = "";
+            }
+
+            el.classList.remove("is-valid", "is-invalid");
+         });
+      }
+
+      function togglePhysicalAddressHistory() {
+         const show = isPhysicalHistoryAnswered();
+         const showPhysical1Details = isPhysicalHistoryRequired();
+         document.getElementById("physicalAddressHistorySection")?.classList.toggle("d-none", !show);
+         document.querySelectorAll(".physical-1-details").forEach(el => el.classList.toggle("d-none", !showPhysical1Details));
+
+         if (!show) {
+            clearConditionalFields([
+               "physical_1_street", "physical_1_apt", "physical_1_ste", "physical_1_flr", "physical_1_number",
+               "physical_1_city", "physical_1_state", "physical_1_zip", "physical_1_province", "physical_1_postal",
+               "physical_1_country", "physical_1_date_from", "physical_1_date_to", "physical_2_street",
+               "physical_2_apt", "physical_2_ste", "physical_2_flr", "physical_2_number", "physical_2_city",
+               "physical_2_state", "physical_2_zip", "physical_2_province", "physical_2_postal",
+               "physical_2_country", "physical_2_date_from", "physical_2_date_to"
+            ]);
+         } else if (!showPhysical1Details) {
+            clearConditionalFields([
+               "physical_1_street", "physical_1_apt", "physical_1_ste", "physical_1_flr", "physical_1_number",
+               "physical_1_city", "physical_1_state", "physical_1_zip", "physical_1_province", "physical_1_postal",
+               "physical_1_country"
+            ]);
+         }
+      }
+
+      function runLiveValidation(el) {
+         validateFieldById(el.id);
+
+         if (["sex_male", "sex_female"].includes(el.id)) {
+            validateFieldById("sex_male");
+         }
+
+         if ([
+            "marital_status_single", "marital_status_married", "marital_status_divorced",
+            "marital_status_widowed", "marital_status_seperated", "marital_status_annulled",
+            "marital_number"
+         ].includes(el.id)) {
+            toggleMaritalSections();
+            validateFieldById("marital_number");
+            validateFieldById("marital_status_single");
+            validateFieldsById([...currentMarriageFieldIds, ...spouse1FieldIds, ...spouse2FieldIds]);
+         }
+
+         if (spouse2FieldIds.includes(el.id)) {
+            toggleMaritalSections();
+            validateFieldsById(spouse2FieldIds);
+         }
+
+         if (el.id === "current_marriage_country") {
+            validateFieldById("current_marriage_state");
+         }
+
+         if (["parent_1_male", "parent_1_female"].includes(el.id)) {
+            validateFieldById("parent_1_male");
+         }
+
+         if (["parent_2_male", "parent_2_female"].includes(el.id)) {
+            validateFieldById("parent_2_male");
+         }
+
+         if (["citizenship_usa", "citizenship_permanent"].includes(el.id)) {
+            toggleCitizenshipSections();
+            validateFieldById("citizenship_usa");
+            validateFieldsById([
+               "citizenship_birth", "citizenship_certificate_yes", ...certificateFieldIds,
+               ...permanentResidentFieldIds
+            ]);
+         }
+
+         if (["citizenship_birth", "citizenship_naturalization", "citizenship_parent"].includes(el.id)) {
+            validateFieldById("citizenship_birth");
+         }
+
+         if (["citizenship_certificate_yes", "citizenship_certificate_no"].includes(el.id)) {
+            toggleCitizenshipSections();
+            validateFieldById("citizenship_certificate_yes");
+            validateFieldsById(certificateFieldIds);
+         }
+
+         if (certificateFieldIds.includes(el.id)) {
+            validateFieldsById(certificateFieldIds);
+         }
+
+         if (["resident_marriage_yes", "resident_marriage_no"].includes(el.id)) {
+            validateFieldById("resident_marriage_yes");
+         }
+
+         if (el.id === "unemployed") {
+            toggleEmploymentHistory();
+            validateFieldsById([...employer1FieldIds, ...employer2FieldIds]);
+         }
+
+         if (employer1UnitIdsInline.includes(el.id)) {
+            validateFieldById("employer_1_number");
+         }
+
+         if (employer2UnitIdsInline.includes(el.id)) {
+            toggleEmploymentHistory();
+            validateFieldById("employer_2_number");
+         }
+
+         if (employer2FieldIds.includes(el.id)) {
+            toggleEmploymentHistory();
+            validateFieldsById(employer2FieldIds);
+         }
+
+         if (el.id === "employer_1_country") {
+            validateFieldById("employer_1_state");
+            validateFieldById("employer_1_zip");
+         }
+
+         if (el.id === "employer_2_country") {
+            validateFieldById("employer_2_state");
+            validateFieldById("employer_2_zip");
+         }
+
+         if (["mailing_apt", "mailing_ste", "mailing_flr"].includes(el.id)) {
+            validateFieldById("mailing_number");
+         }
+
+         if (["same_physical_yes", "same_physical_no"].includes(el.id)) {
+            togglePhysicalAddressHistory();
+            validateFieldById("same_physical_yes");
+            [
+               "physical_1_street", "physical_1_number", "physical_1_city", "physical_1_state", "physical_1_zip",
+               "physical_1_country", "physical_1_date_from"
+            ].forEach(validateFieldById);
+         }
+
+         if (["physical_1_apt", "physical_1_ste", "physical_1_flr"].includes(el.id)) {
+            validateFieldById("physical_1_number");
+         }
+
+         if (["physical_2_apt", "physical_2_ste", "physical_2_flr"].includes(el.id)) {
+            validateFieldById("physical_2_number");
+         }
+
+         if (el.id === "mailing_country") {
+            validateFieldById("mailing_state");
+            validateFieldById("mailing_zip");
+         }
+
+         if (el.id === "physical_1_country") {
+            validateFieldById("physical_1_state");
+            validateFieldById("physical_1_zip");
+         }
+
+         if (el.id === "physical_2_country") {
+            validateFieldById("physical_2_state");
+            validateFieldById("physical_2_zip");
+         }
+      }
+
+      function submitForm() {
+         const errors = [];
+
+         fields.forEach(f => {
+            const error = validateFieldById(f.id);
+            if (error) errors.push(error);
+         });
+
+         if (errors.length > 0) {
+            i130Alert("Please fix the following issues:\n\n" + errors.join("\n"));
+            return;
+         }
+
+         saveFormToLocalStorage();
+         localStorage.setItem("i130Valid-2", "true");
+         i130Alert("\u2705 Form validated successfully.");
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+   </script>
+<script>
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`i130Valid-${page}`) === "true";
+
+            el.textContent = el.textContent.replace(" \u2705", "");
+
+            if (isValid) {
+               el.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+   </script>
+<script>
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            option.textContent = option.textContent.replace(" \u2705", "");
+
+            const isValid = localStorage.getItem(`i130Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateMobileNavStatus);
+   </script>
+<script src="{{ rootPath }}form/i-130/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-130/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}"></script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+ const link = event.target.closest('a[href]');
+ if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

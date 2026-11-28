@@ -3,6 +3,12 @@
     'use strict';
     // Each form owns its dictionaries; the loader is shared across forms.
     const localeRoot = new URL(document.currentScript.dataset.locales || './locales/', document.baseURI);
+    const pageLocale = document.currentScript.dataset.pageLocale;
+    const showLanguageControl = document.currentScript.dataset.languageControl !== 'false';
+    const pageUrls = pageLocale ? {
+        en: new URL(document.currentScript.dataset.englishUrl, document.baseURI),
+        es: new URL(document.currentScript.dataset.spanishUrl, document.baseURI)
+    } : null;
     const cache = new Map();
     const originals = new WeakMap();
     const attributes = new WeakMap();
@@ -102,6 +108,13 @@
 
     async function setLanguage(lang) {
         if (!['en', 'es'].includes(lang)) return false;
+        if (pageUrls && lang !== pageLocale) {
+            window.dispatchEvent(new Event('fillvisa:before-language-change'));
+            const target = new URL(pageUrls[lang]);
+            target.hash = location.hash;
+            location.assign(target.href);
+            return true;
+        }
         const sequence = ++request;
         try {
             const base = await load('en');
@@ -139,7 +152,8 @@
             status.textContent = '';
             try { localStorage.setItem('fillvisa.language', lang); } catch { /* Storage is optional. */ }
             const url = new URL(location.href);
-            url.searchParams.set('lang', lang);
+            if (pageUrls) url.searchParams.delete('lang');
+            else url.searchParams.set('lang', lang);
             history.replaceState(null, '', url);
             return true;
         } catch (error) {
@@ -155,6 +169,7 @@
     window.FillvisaI18n = { t, setLanguage };
 
     function updateLanguageLabel() {
+        if (!languageLabel) return;
         const selected = document.querySelector(`[data-language-option="${language}"]`);
         const prefix = document.createElement('span');
         prefix.textContent = `${t('Select language')}:`;
@@ -165,6 +180,12 @@
     }
 
     function init() {
+        if (!showLanguageControl && pageLocale) {
+            status = document.createElement('span');
+            observer = new MutationObserver(translateDOM);
+            setLanguage(pageLocale);
+            return;
+        }
         const controls = document.createElement('nav');
         controls.className = 'd-flex flex-wrap align-items-center gap-2';
         controls.dataset.i18nControl = '';
@@ -232,7 +253,7 @@
         }
         updateLanguageLabel();
         observer = new MutationObserver(translateDOM);
-        let preferred = new URLSearchParams(location.search).get('lang');
+        let preferred = pageLocale || new URLSearchParams(location.search).get('lang');
         if (!['en', 'es'].includes(preferred)) {
             try { preferred = localStorage.getItem('fillvisa.language'); } catch { /* English fallback. */ }
         }

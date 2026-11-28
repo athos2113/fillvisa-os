@@ -781,5 +781,17 @@
   "copy.shared_706_complete": "Parte 11 ✅",
   "copy.shared_748_complete": "Parte 7 ✅",
   "copy.shared_749_complete": "Parte 8 ✅",
-  "copy.pdf_edition_date": "7 de junio de 2024"
+  "copy.pdf_edition_date": "7 de junio de 2024",
+  "meta.title.info-filling": "Información de quien presenta la petición | I-140 | Fillvisa",
+  "meta.title.petition-type": "Tipo de petición | I-140 | Fillvisa",
+  "meta.title.info-person": "Información del beneficiario | I-140 | Fillvisa",
+  "meta.title.processing-info": "Información de trámite | I-140 | Fillvisa",
+  "meta.title.info-petitioner": "Información del peticionario | I-140 | Fillvisa",
+  "meta.title.info-employment": "Información del empleo | I-140 | Fillvisa",
+  "meta.title.info-spouse-children": "Cónyuge e hijos | I-140 | Fillvisa",
+  "meta.title.petitioner-info": "Declaración del peticionario | I-140 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-140 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-140 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-140 | Fillvisa",
+  "meta.description": "Complete la petición I-140 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

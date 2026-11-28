@@ -1,0 +1,19 @@
+{
+  "heading": "How this form tool works",
+  "output_question": "What does this tool produce?",
+  "pdf_output": "Complete {form} in your browser, then generate and download a filled PDF for review.",
+  "bookmarklet_output": "Prepare your DS-160 answers, then create a bookmarklet to help fill the official DS-160 website. This tool does not generate a USCIS application PDF.",
+  "save_question": "Where are my answers saved?",
+  "local_save": "Saved answers are stored in this browser on this device. Return using the same browser to continue. Clearing site storage removes saved progress; it does not sync to another device.",
+  "payment_save": "Saved answers, including payment details you enter, are stored in this browser on this device. Clearing site storage removes saved progress; it does not sync to another device.",
+  "ds160_save": "Saved answers are stored in this browser on this device. Most sections autosave; the Security section saves when you submit that section. Clearing site storage removes saved progress; it does not sync to another device.",
+  "language_question": "What changes when I select Spanish?",
+  "pdf_language": "The questionnaire interface changes to Spanish. The official PDF remains in English, and the tool does not translate the answers you type.",
+  "bookmarklet_language": "The preparation interface changes to Spanish. Your saved answers are not translated; the bookmarklet uses the values you entered on the official DS-160 website.",
+  "submit_question": "Does Fillvisa submit my application?",
+  "pdf_submit": "No. Generating or downloading a PDF does not file it with USCIS. Review your answers, follow the form’s signature instructions, and submit it yourself using the applicable official instructions.",
+  "bookmarklet_submit": "No. You open the official DS-160 website, complete security questions and CAPTCHA yourself, and use the bookmarklet to help fill supported fields. Review and complete the official application before submitting it yourself.",
+  "edition_question": "Which form edition does this tool use?",
+  "edition_answer": "The form registry lists edition {edition} for this tool. Check the official instructions for accepted editions before filing.",
+  "privacy_link": "Read the privacy policy"
+}

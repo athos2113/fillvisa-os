@@ -18,7 +18,7 @@
   <h2>
     An open-source platform for U.S. immigration forms. </br>
     Transparent, browser-based, and privacy-first. </br>
-  <br />
+    <br />
   </h2>
 </div>
 
@@ -35,16 +35,28 @@
     </a>
     <figcaption>
       <p align="center">
-        Complete U.S. immigration forms in a private, browser-based workflow and download ready-to-review PDFs.
+        Prepare supported USCIS and U.S. immigration forms in English or Spanish, save your progress in your browser, and download completed PDFs for review.
       </p>
     </figcaption>
   </figure>
 </div>
 
+## Immigration forms in your language
+
+Fillvisa OS makes supported USCIS and U.S. immigration forms available through English and Spanish interfaces. Browse forms, read guidance, and complete your preparation in either language, with shared navigation and language menus that take you to the equivalent page.
+
+- **English and Spanish:** Localized form pages, instructions, validation messages, and PDF feedback.
+- **Switch languages as you work:** Continue with the same saved answers in the same browser.
+- **Prepare locally:** Your form answers stay in your browser, with no account required for the open-source core.
+- **Review official outputs:** Supported USCIS workflows generate completed PDFs. The official forms remain in English; switching the interface language does not translate your entered answers.
+- **DS-160 support:** Prepare your answers and use the bookmarklet to help transfer them to the official CEAC website.
+
+English pages retain their existing URLs. Spanish pages are available under `/es/`.
+
 ## Features
 
 - Free & open-source.
-- Browser-based U.S. immigration form workflows.
+- Multilingual USCIS and U.S. immigration form workflows in English and Spanish.
 - DS-160 support for nonimmigrant visa applications.
 - DS-160 bookmarklet that helps autofill the official CEAC website.
 - Family-based immigration form workflows.
@@ -52,7 +64,7 @@
 - Ready-to-review completed PDFs.
 - Self-hostable static frontend.
 - No backend required for the open-source core.
-- Form-specific validation and guidance.
+- Localized form-specific validation and guidance.
 - Public source code for transparency and auditability.
 - Forkable and customizable for community use.
 - AGPL-licensed open-source core.
@@ -75,6 +87,7 @@ Available now:
 - I-140: Immigrant Petition for Alien Workers
 - I-485: Adjustment of Status Package.
 - I-539: Application to Extend/Change Nonimmigrant Status
+- I-751: Removal of Conditions Petition Package.
 - I-765: Employment Authorization Package.
 - I-864: Immigrant Affidavit of Support Package.
 - I-90: Green Card Renewal/Replacement Package.
@@ -90,7 +103,6 @@ Coming soon:
 - I-131: Travel Document Package.
 - I-131A: Carrier Documentation Package.
 - I-134: Non-immigrant Support Package.
-- I-751: Removal of Conditions Petition Package.
 - I-821D: DACA Application Package.
 - I-864A: Contract Between Sponsor and Household Member.
 - N-565: Citizenship Document Replacement Package.
@@ -129,9 +141,8 @@ Then:
 2. Unzip the file.
 3. Open index.html in your browser.
 
-No npm install, yarn, build step, backend, or package registry is required.
+No backend or Node.js runtime is required to use a generated release. Editing the shared page sources requires the build commands below.
 If your browser blocks a feature when opening files directly, serve the folder with any static web server or use the hosted version at fillvisa.com.
-Installation video: ADD_VIDEO_LINK_HERE
 ```
 
 
@@ -145,13 +156,13 @@ Fillvisa OS is open source, but we are not accepting pull requests right now.
 
 ## For founders, developers, and nonprofits
 
-You can self-host Fillvisa OS, customize it for your community or workflow, and build services with it under the AGPL license.
+You can self-host Fillvisa OS, adapt its multilingual USCIS and immigration form experience for your community, and build services with it under the AGPL license. Shared templates and language dictionaries make it easier to maintain English and Spanish content and contribute additional translations.
 
 This can be useful for:
 
 - Founders exploring immigration-tech products.
 - Developers building custom form workflows or integrations.
-- Nonprofits, clinics, and community organizations supporting applicants.
+- Nonprofits, clinics, and community organizations supporting English- and Spanish-speaking applicants.
 - Attorneys and legal teams that want a private, self-hosted tool.
 
 If you are interested in building with Fillvisa OS, learning more, or talking directly with the founder, you can [share your contact details here](https://tally.so/r/Y5l4B5).
@@ -174,3 +185,25 @@ Need help deploying, customizing, or integrating Fillvisa OS?
 We may be able to help with custom software development, private deployments, workflow automation, integrations, or commercial licensing for organizations that need terms beyond the AGPL.
 
 If you are interested, [share your details here](https://tally.so/r/q45je8) or email [junaid@fillvisa.com](mailto:junaid@fillvisa.com).
+
+
+## English and Spanish publishing (Eleventy)
+
+Install build dependencies with `npm ci`. Run `npm run build` to publish once,
+or `npm run dev` to watch source changes while serving this project with MAMP.
+Node.js is only needed during development; releases remain static sites.
+
+- `site-src/`: Nunjucks entry points, shared navbar/footer and page templates,
+  English/Spanish dictionaries, metadata, structured data, and form-help content.
+- `form/*/locales/`: existing runtime translations plus generated-page metadata.
+- `site-config/published-pages.json`: explicit public HTML output allowlist.
+- `site-config/build-overwrites.json`: migration preflight list of existing HTML
+  files replaced by the first build (212 files).
+- `eleventy.config.cjs`: generates into `_site/`, then copies only registered HTML
+  and `sitemap.xml`, `robots.txt`, `llms.txt` into the existing public folders.
+
+Edit sources rather than generated HTML. English URLs stay unchanged; equivalent
+Spanish pages live under `/es/`. Navbar and footer dropdowns link equivalent pages.
+`_site/` is intermediate output, **not a complete deployment directory**. Deploy
+public HTML and discovery files with the existing assets, scripts, locales, fonts,
+and PDFs. The build does not delete unrelated files.

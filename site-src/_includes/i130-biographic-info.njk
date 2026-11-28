@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.biographic-info'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.biographic-info'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.biographic-info'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-130/biographic-info.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-130/biographic-info.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="relationship.html">{{ formCopy['copy.part_1_relationship'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-about-you.html">{{ formCopy['copy.part_2_information_about_you'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" data-page="3" href="biographic-info.html">{{ formCopy['copy.part_3_biographic_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="beneficiary-info.html">{{ formCopy['copy.part_4_information_about_beneficiary'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="other-info.html">{{ formCopy['copy.part_5_other_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="petitioner-info.html">{{ formCopy['copy.part_6_petitioner_s_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="interpreter-info.html">{{ formCopy['copy.part_7_interpreter_s_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="8" href="preparer-info.html">{{ formCopy['copy.part_8_preparer_s_information'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="{{ formCopy['copy.breadcrumb'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.i_130_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.biographic_information'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.section'] }}">
+<option data-page="1" value="relationship.html">{{ formCopy['copy.part_1_relationship'] }}</option>
+<option data-page="2" value="info-about-you.html">{{ formCopy['copy.part_2_information_about_you'] }}</option>
+<option data-page="3" selected="" value="biographic-info.html">{{ formCopy['copy.part_3_biographic_information'] }}</option>
+<option data-page="4" value="beneficiary-info.html">{{ formCopy['copy.part_4_information_about_beneficiary'] }}</option>
+<option data-page="5" value="other-info.html">{{ formCopy['copy.part_5_other_information'] }}</option>
+<option data-page="6" value="petitioner-info.html">{{ formCopy['copy.part_6_petitioner_s_information'] }}</option>
+<option data-page="7" value="interpreter-info.html">{{ formCopy['copy.part_7_interpreter_s_information'] }}</option>
+<option data-page="8" value="preparer-info.html">{{ formCopy['copy.part_8_preparer_s_information'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.part_3_biographic_information'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.provide_the_biographic_information_requested_for_you_the_petitioner'] }}</p>
+<section class="container my-4 px-0" id="biographic-information">
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.1_ethnicity'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="ethnicity_hispanic" name="ethnicity" type="radio" value="hispanic"/>
+<label class="form-check-label" for="ethnicity_hispanic">{{ formCopy['ethnicity_hispanic'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="ethnicity_not_hispanic" name="ethnicity" type="radio" value="not_hispanic"/>
+<label class="form-check-label" for="ethnicity_not_hispanic">{{ formCopy['ethnicity_not_hispanic'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.2_race_select_all_applicable_boxes'] }}</label>
+<div class="row g-3">
+<div class="col-md-4 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="race_white" type="checkbox"/>
+<label class="form-check-label" for="race_white">{{ formCopy['race_white'] }}</label>
+</div>
+</div>
+<div class="col-md-4 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="race_asian" type="checkbox"/>
+<label class="form-check-label" for="race_asian">{{ formCopy['race_asian'] }}</label>
+</div>
+</div>
+<div class="col-md-4 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="race_black" type="checkbox"/>
+<label class="form-check-label" for="race_black">{{ formCopy['race_black'] }}</label>
+</div>
+</div>
+<div class="col-md-4 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="race_native" type="checkbox"/>
+<label class="form-check-label" for="race_native">{{ formCopy['race_native'] }}</label>
+</div>
+</div>
+<div class="col-md-4 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="race_pacific" type="checkbox"/>
+<label class="form-check-label" for="race_pacific">{{ formCopy['race_pacific'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.3_height_feet'] }}</label>
+<input class="form-control" id="height_feet" inputmode="numeric" max="9" min="1" type="number"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_height_feet_from_1_to_9'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.height_inches'] }}</label>
+<input class="form-control" id="height_inches" inputmode="numeric" max="11" min="0" type="number"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_height_inches_from_0_to_11'] }}</div>
+</div>
+<div class="col-md-3 mb-3">
+<label class="form-label">{{ formCopy['copy.4_weight_pounds'] }}</label>
+<input class="form-control" id="weight" inputmode="numeric" max="999" min="1" type="number"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_weight_in_pounds_from_1_to_999'] }}</div>
+</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.5_eye_color'] }}</label>
+<div class="row g-3">
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Black" name="eye_color" type="radio" value="black"/>
+<label class="form-check-label" for="eye_color_Black">{{ formCopy['eye_color_Black'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Blue" name="eye_color" type="radio" value="blue"/>
+<label class="form-check-label" for="eye_color_Blue">{{ formCopy['eye_color_Blue'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Brown" name="eye_color" type="radio" value="brown"/>
+<label class="form-check-label" for="eye_color_Brown">{{ formCopy['eye_color_Brown'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Gray" name="eye_color" type="radio" value="gray"/>
+<label class="form-check-label" for="eye_color_Gray">{{ formCopy['eye_color_Gray'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Green" name="eye_color" type="radio" value="green"/>
+<label class="form-check-label" for="eye_color_Green">{{ formCopy['eye_color_Green'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Hazel" name="eye_color" type="radio" value="hazel"/>
+<label class="form-check-label" for="eye_color_Hazel">{{ formCopy['eye_color_Hazel'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Maroon" name="eye_color" type="radio" value="maroon"/>
+<label class="form-check-label" for="eye_color_Maroon">{{ formCopy['eye_color_Maroon'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Pink" name="eye_color" type="radio" value="pink"/>
+<label class="form-check-label" for="eye_color_Pink">{{ formCopy['eye_color_Pink'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="eye_color_Other" name="eye_color" type="radio" value="other"/>
+<label class="form-check-label" for="eye_color_Other">{{ formCopy['eye_color_Other'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-5">
+<label class="form-label d-block">{{ formCopy['copy.6_hair_color'] }}</label>
+<div class="row g-3">
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Bald" name="hair_color" type="radio" value="bald"/>
+<label class="form-check-label" for="hair_color_Bald">{{ formCopy['hair_color_Bald'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Black" name="hair_color" type="radio" value="black"/>
+<label class="form-check-label" for="hair_color_Black">{{ formCopy['eye_color_Black'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Blond" name="hair_color" type="radio" value="blond"/>
+<label class="form-check-label" for="hair_color_Blond">{{ formCopy['hair_color_Blond'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Brown" name="hair_color" type="radio" value="brown"/>
+<label class="form-check-label" for="hair_color_Brown">{{ formCopy['eye_color_Brown'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Gray" name="hair_color" type="radio" value="gray"/>
+<label class="form-check-label" for="hair_color_Gray">{{ formCopy['eye_color_Gray'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Red" name="hair_color" type="radio" value="red"/>
+<label class="form-check-label" for="hair_color_Red">{{ formCopy['hair_color_Red'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Sandy" name="hair_color" type="radio" value="sandy"/>
+<label class="form-check-label" for="hair_color_Sandy">{{ formCopy['hair_color_Sandy'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_White" name="hair_color" type="radio" value="white"/>
+<label class="form-check-label" for="hair_color_White">{{ formCopy['race_white'] }}</label>
+</div>
+</div>
+<div class="col-md-3 col-sm-6">
+<div class="form-check">
+<input class="form-check-input" id="hair_color_Unknown" name="hair_color" type="radio" value="unknown"/>
+<label class="form-check-label" for="hair_color_Unknown">{{ formCopy['eye_color_Other'] }}</label>
+</div>
+</div>
+</div>
+</div>
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center mt-5">
+<a class="btn btn-outline-secondary w-50 w-md-auto" href="info-about-you.html">{{ formCopy['copy.previous_part_2'] }}</a>
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()" type="button">{{ formCopy['copy.submit'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="beneficiary-info.html">{{ formCopy['copy.next_part_4_information_about_beneficiary'] }}</a>
+</div>
+</section>
+</main>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/i-130/maps/biographic-info-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script>
+      document.addEventListener("DOMContentLoaded", function () {
+         const currentPage = window.location.pathname.split("/").pop();
+
+         document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+               document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+               link.classList.add("active");
+               link.scrollIntoView({
+                  behavior: "smooth",
+                  block: "center"
+               });
+            }
+         });
+      });
+   </script>
+<script>
+      const autosaveToast = document.createElement("div");
+      autosaveToast.id = "autosave-toast";
+      autosaveToast.style.cssText =
+         "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+      autosaveToast.innerText = "\u2705 Autosaved";
+      document.body.appendChild(autosaveToast);
+
+      function showAutosaveToast() {
+         autosaveToast.style.display = "block";
+         setTimeout(() => {
+            autosaveToast.style.display = "none";
+         }, 1500);
+      }
+
+      const bioTextFieldIds = ["height_feet", "height_inches", "weight"];
+      const bioCheckboxIds = [
+         "ethnicity_hispanic",
+         "ethnicity_not_hispanic",
+         "race_white",
+         "race_asian",
+         "race_black",
+         "race_native",
+         "race_pacific",
+         "eye_color_Black",
+         "eye_color_Blue",
+         "eye_color_Brown",
+         "eye_color_Gray",
+         "eye_color_Green",
+         "eye_color_Hazel",
+         "eye_color_Maroon",
+         "eye_color_Pink",
+         "eye_color_Other",
+         "hair_color_Bald",
+         "hair_color_Black",
+         "hair_color_Blond",
+         "hair_color_Brown",
+         "hair_color_Gray",
+         "hair_color_Red",
+         "hair_color_Sandy",
+         "hair_color_White",
+         "hair_color_Unknown"
+      ];
+
+      function getFormData() {
+         const data = {};
+
+         bioTextFieldIds.forEach(id => {
+            data[id] = document.getElementById(id).value;
+         });
+
+         bioCheckboxIds.forEach(id => {
+            data[id] = document.getElementById(id).checked;
+         });
+
+         return data;
+      }
+
+      let lastSavedData = {};
+
+      function saveFormToLocalStorage() {
+         const currentData = getFormData();
+         const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+         if (!hasChanged) return;
+
+         localStorage.setItem("i130-3", JSON.stringify(currentData));
+         lastSavedData = currentData;
+         showAutosaveToast();
+      }
+
+      function loadFormFromLocalStorage() {
+         const saved = JSON.parse(localStorage.getItem("i130-3") || "null");
+
+         if (saved) {
+            bioTextFieldIds.forEach(id => {
+               document.getElementById(id).value = saved[id] || "";
+            });
+
+            bioCheckboxIds.forEach(id => {
+               document.getElementById(id).checked = !!saved[id];
+            });
+
+            lastSavedData = saved;
+         }
+
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      function validateFieldById(fieldId) {
+         const config = fields.find(f => f.id === fieldId);
+         if (!config) return "";
+
+         const el = document.getElementById(fieldId);
+         if (!el) return "";
+
+         const value = el.value.trim();
+
+         if (config.condition && !config.condition()) {
+            el.classList.remove("is-invalid", "is-valid");
+            return "";
+         }
+
+         let isValid;
+         if (!config.required && value === "") {
+            isValid = true;
+         } else {
+            isValid = config.validate(value);
+         }
+
+         if (!isValid) {
+            el.classList.remove("is-valid");
+            el.classList.add("is-invalid");
+            return config.message || "This field is invalid.";
+         }
+
+         el.classList.remove("is-invalid");
+         el.classList.add("is-valid");
+         return "";
+      }
+
+      let debounceTimer;
+
+      document.querySelectorAll("input, select, textarea").forEach(el => {
+         el.addEventListener("input", () => {
+            runLiveValidation(el);
+            localStorage.setItem("i130Valid-3", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+
+         el.addEventListener("change", () => {
+            runLiveValidation(el);
+            localStorage.setItem("i130Valid-3", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+      });
+
+      function runLiveValidation(el) {
+         validateFieldById(el.id);
+
+         if (["ethnicity_hispanic", "ethnicity_not_hispanic"].includes(el.id)) {
+            validateFieldById("ethnicity_hispanic");
+         }
+
+         if (["race_white", "race_asian", "race_black", "race_native", "race_pacific"].includes(el.id)) {
+            validateFieldById("race_white");
+         }
+
+         if ([
+            "eye_color_Black",
+            "eye_color_Blue",
+            "eye_color_Brown",
+            "eye_color_Gray",
+            "eye_color_Green",
+            "eye_color_Hazel",
+            "eye_color_Maroon",
+            "eye_color_Pink",
+            "eye_color_Other"
+         ].includes(el.id)) {
+            validateFieldById("eye_color_Black");
+         }
+
+         if ([
+            "hair_color_Bald",
+            "hair_color_Black",
+            "hair_color_Blond",
+            "hair_color_Brown",
+            "hair_color_Gray",
+            "hair_color_Red",
+            "hair_color_Sandy",
+            "hair_color_White",
+            "hair_color_Unknown"
+         ].includes(el.id)) {
+            validateFieldById("hair_color_Bald");
+         }
+      }
+
+      function submitForm() {
+         const errors = [];
+
+         fields.forEach(f => {
+            const error = validateFieldById(f.id);
+            if (error) errors.push(error);
+         });
+
+         if (errors.length > 0) {
+            i130Alert("Please fix the following issues:\n\n" + errors.join("\n"));
+            return;
+         }
+
+         saveFormToLocalStorage();
+         localStorage.setItem("i130Valid-3", "true");
+         i130Alert("\u2705 Form validated successfully.");
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+   </script>
+<script>
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`i130Valid-${page}`) === "true";
+
+            el.textContent = el.textContent.replace(" \u2705", "");
+
+            if (isValid) {
+               el.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+   </script>
+<script>
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            option.textContent = option.textContent.replace(" \u2705", "");
+
+            const isValid = localStorage.getItem(`i130Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " \u2705";
+            }
+         });
+      }
+
+      window.addEventListener("DOMContentLoaded", updateMobileNavStatus);
+   </script>
+<script src="{{ rootPath }}form/i-130/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-130/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}"></script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+ const link = event.target.closest('a[href]');
+ if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

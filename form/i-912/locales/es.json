@@ -999,5 +999,16 @@
   "copy.route_6": "Su solicitud incluye las Partes 1, 2, 3, 5, 6, 7, 8, 9.",
   "copy.route_7": "Su solicitud incluye las Partes 1, 2, 3, 4, 5, 6, 7, 8, 9.",
   "copy.extra_999": "22 de julio de 2025",
-  "copy.extra_1000": "Para obtener ayuda con otros trámites de inmigración, explore SimpleCitizen y compruebe si sus servicios se adaptan a sus necesidades."
+  "copy.extra_1000": "Para obtener ayuda con otros trámites de inmigración, explore SimpleCitizen y compruebe si sus servicios se adaptan a sus necesidades.",
+  "meta.title.basis-for-request": "I-912: Motivo de su solicitud | Fillvisa",
+  "meta.description": "Complete el formulario I-912 en su navegador; luego revise y descargue el PDF de USCIS.",
+  "meta.title.info-about-you": "I-912: Información sobre usted | Fillvisa",
+  "meta.title.applications-petitions": "I-912: Solicitudes y peticiones | Fillvisa",
+  "meta.title.means-tested-benefits": "I-912: Beneficios sujetos a verificación de recursos | Fillvisa",
+  "meta.title.income": "I-912: Ingresos | Fillvisa",
+  "meta.title.financial-hardship": "I-912: Dificultades económicas | Fillvisa",
+  "meta.title.requestor-info": "I-912: Información del solicitante | Fillvisa",
+  "meta.title.interpreter-info": "I-912: Información del intérprete | Fillvisa",
+  "meta.title.preparer-info": "I-912: Información del preparador | Fillvisa",
+  "meta.title.download": "I-912: Descarga | Fillvisa"
 }

@@ -1,12 +1,13 @@
 /* Base petition and E, Trade Agreement, H, H data and L supplements. Never represents a filing-ready petition. */
 (function(root){
 'use strict';
+const templateUrl=typeof document!=='undefined'&&document.currentScript?.dataset.pdfUrl||'fillvisa_i129_acro.pdf';
 const base=['petitioner','beneficiary','processing','employment','export','declaration','preparer'];
 const symbols={'H-1B1-CL':'H-1B1','H-1B1-SG':'H-1B1','TN-CA':'TN','TN-MX':'TN','P-1-ML':'P-1','L-BLANKET':'L-1','H-3-SE':'H-3','E-2-CNMI':'E-2'};
 const date=v=>/^\d{4}-\d{2}-\d{2}$/.test(v)?v.slice(5,7)+'/'+v.slice(8)+'/'+v.slice(0,4):v;
 async function fillForm(packet,source,internal=false){
  const {PDFDocument,StandardFonts}=root.PDFLib;
- if(!source){const response=await fetch('fillvisa_i129_acro.pdf');if(!response.ok)throw Error('Unable to load the I-129 PDF template.');source=await response.arrayBuffer();}
+ if(!source){const response=await fetch(templateUrl);if(!response.ok)throw Error('Unable to load the I-129 PDF template.');source=await response.arrayBuffer();}
  const doc=await PDFDocument.load(source),form=doc.getForm(),font=await doc.embedFont(StandardFonts.Helvetica);
  const includeE=['E-1','E-2','E-2-CNMI'].includes(packet.sections.setup.classification)&&packet.selectedSections.includes('e');
  const includeTrade=['TN-CA','TN-MX','H-1B1-CL','H-1B1-SG'].includes(packet.sections.setup.classification)&&packet.selectedSections.includes('trade');

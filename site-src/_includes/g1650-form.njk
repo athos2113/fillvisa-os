@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+<style>
+      .g1650-preview-frame {
+         width: 100%;
+         height: min(78vh, 900px);
+         min-height: 520px;
+         border: 1px solid rgba(17, 24, 39, 0.14);
+         border-radius: 8px;
+         background: #f8f9fa;
+      }
+
+      .g1650-workflow-step {
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+         width: 2rem;
+         height: 2rem;
+         border-radius: 50%;
+         background: #8b3dff;
+         color: #fff;
+         font-weight: 700;
+      }
+
+      @media (max-width: 575.98px) {
+         .g1650-preview-frame {
+            height: 70vh;
+            min-height: 420px;
+         }
+      }
+   </style>
+
+
+<title>{{ formCopy['meta.title'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/g-1650/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/g-1650/form.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/g-1650/form.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link active" data-page="1" href="form.html">{{ formCopy['copy.form_g_1650'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="#preview-download">{{ formCopy['copy.preview_download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="breadcrumb" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.g_1650_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.authorization_for_ach_transactions'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="Section">
+<option data-page="1" selected="" value="form.html">{{ formCopy['copy.form_g_1650'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="#preview-download">{{ formCopy['copy.preview_download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.form_g_1650_authorization_for_ach_transactions'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.complete_the_authorization_details_submit_the_page_then_preview_and_download_the_filled_pdf'] }}</p>
+<section class="container my-4 px-0" id="authorization-information">
+<h4 class="mt-4">{{ formCopy['copy.authorization_information'] }}</h4>
+<div id="g1650FormFields">
+<h5 class="mt-4">{{ formCopy['copy.applicant_s_petitioner_s_requester_s_information'] }}</h5>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.given_name_first_name'] }}</label>
+<input class="form-control" id="applicant_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.applicant_petitioner_or_requester_first_name_is_required'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.middle_name_if_any'] }}</label>
+<input class="form-control" id="applicant_middlename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.family_name_last_name'] }}</label>
+<input class="form-control" id="applicant_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.applicant_petitioner_or_requester_last_name_is_required'] }}</div>
+</div>
+</div>
+<h5 class="mt-5">{{ formCopy['copy.bank_account_holder_information'] }}</h5>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.account_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="bank_holder_business" name="bank_holder_type" type="radio" value="business"/>
+<label class="form-check-label" for="bank_holder_business">{{ formCopy['bank_holder_business'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="bank_holder_personal" name="bank_holder_type" type="radio" value="personal"/>
+<label class="form-check-label" for="bank_holder_personal">{{ formCopy['bank_holder_personal'] }}</label>
+</div>
+</div>
+</div>
+<p class="fw-semibold mb-3">{{ formCopy['copy.account_holder_s_name_as_it_appears_on_the_account'] }}</p>
+<div class="row">
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.given_name_first_name'] }}</label>
+<input class="form-control" id="account_holder_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.account_holder_first_name_is_required_for_a_personal_account'] }}</div>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.middle_name_if_any'] }}</label>
+<input class="form-control" id="account_holder_middilename" type="text"/>
+</div>
+<div class="col-md-4 mb-3">
+<label class="form-label">{{ formCopy['copy.family_name_last_name'] }}</label>
+<input class="form-control" id="account_holder_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.account_holder_last_name_is_required_for_a_personal_account'] }}</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.business_name'] }}</label>
+<input class="form-control" id="account_holder_business" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.business_name_is_required_for_a_business_account'] }}</div>
+</div>
+<h5 class="mt-5">{{ formCopy['copy.bank_account_information'] }}</h5>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.bank_account_type'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="bank_account_checking" name="bank_account_type" type="radio" value="checking"/>
+<label class="form-check-label" for="bank_account_checking">{{ formCopy['bank_account_checking'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="bank_account_saving" name="bank_account_type" type="radio" value="saving"/>
+<label class="form-check-label" for="bank_account_saving">{{ formCopy['bank_account_saving'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.authorized_payment_amount'] }}</label>
+<div class="input-group has-validation">
+<span class="input-group-text">$</span>
+<input class="form-control" id="bank_holder_amount" inputmode="decimal" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.authorized_payment_amount_must_be_greater_than_0'] }}</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.routing_number'] }}</label>
+<input class="form-control" id="bank_holder_routing" inputmode="numeric" maxlength="9" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_9_digit_routing_number'] }}</div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">{{ formCopy['copy.account_number'] }}</label>
+<input class="form-control" id="bank_holder_account" inputmode="numeric" maxlength="17" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.enter_a_valid_bank_account_number'] }}</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.bank_name'] }}</label>
+<input class="form-control" id="bank_holder_bank" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.bank_name_is_required'] }}</div>
+</div>
+<h5 class="mt-5">{{ formCopy['copy.authorization_and_signature'] }}</h5>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.account_holder_s_signature'] }}</label>
+<input id="sign" type="hidden"/>
+<div class="alert alert-primary mb-4" role="alert">{{ formCopy['copy.note_use_your_finger_or_mouse_to_draw_your_signature'] }}<br/><br/>{{ formCopy['copy.don_t_want_to_sign_now_no_worries_leave_it_blank_and_sign_the_pdf_on_paper_or_digitally_later'] }}</div>
+<canvas class="sign-pad w-100" height="180" id="signCanvas" style="max-width: 700px; background: white; border: 2px dashed #6c757d; display: block; touch-action: none;" width="700"></canvas>
+<button class="btn btn-warning mt-3" id="clearSignBtn" type="button">{{ formCopy['clearSignBtn'] }}</button>
+</div>
+</div>
+<div class="d-flex justify-content-center mt-5">
+<button class="btn btn-primary" onclick="submitForm()" type="button">{{ formCopy['copy.submit_form'] }}</button>
+</div>
+</section>
+<section class="container my-5 px-0" id="preview-download">
+<h4 class="mt-4">{{ formCopy['copy.preview_download'] }}</h4>
+<div class="form-section">
+<div class="text-center mt-3">
+<div id="generatePdfContainer"></div>
+</div>
+<div class="d-none mt-5" id="pdfPreviewSection">
+<div class="row align-items-start g-4">
+<div class="col-lg-4">
+<div class="d-flex align-items-center gap-3 mb-3">
+<span class="g1650-workflow-step">1</span>
+<div>
+<small class="text-uppercase text-body-secondary fw-semibold">{{ formCopy['copy.preview_pdf'] }}</small>
+<h3 class="h4 mb-0">{{ formCopy['copy.review_your_completed_g_1650'] }}</h3>
+</div>
+</div>
+<p class="text-body-secondary mb-3">{{ formCopy['copy.checking_the_pdf_is_an_important_part_of_the_review_process_review_it_inside_fillvisa_before_downloading_the_final_pdf'] }}</p>
+<a aria-disabled="true" class="btn btn-secondary disabled" href="#" id="openPdfPreviewBtn" rel="noopener" target="_blank">
+<i class="bi bi-box-arrow-up-right me-2"></i>{{ formCopy['openPdfPreviewBtn'] }}</a>
+</div>
+<div class="col-lg-8">
+<iframe class="g1650-preview-frame" id="pdfPreviewFrame" title="{{ formCopy['copy.completed_g_1650_pdf_preview'] }}"></iframe>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="d-none" id="support">
+<section class="my-lg-9 my-5">
+<div class="container">
+<div class="row mb-lg-9 mb-5">
+<div class="col-xl-10 offset-xl-1 col-md-12">
+<div class="row">
+<div class="col-lg-6 offset-lg-3 col-md-12">
+<div class="text-center mb-5">
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.pay_it_forward'] }}</small>
+<h2 class="mt-3">{{ formCopy['copy.someone_out_there_is_stuck_on_the_same_form_you_just_finished'] }}</h2>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-xl-8 offset-xl-2 col-12">
+<div class="text-center mb-xl-7 mb-5">
+<p class="lead text-center">{{ formCopy['copy.an_honest_review_helps_the_next_person_find_fillvisa_and_know_it_is_free_it_works_and_they_can_trust_it'] }}</p>
+</div>
+<div class="container text-center">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="g1650-workflow-step">2</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.support_fillvisa'] }}</small>
+</div>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+<a class="btn btn-lg btn-primary" href="https://dodo.pe/z466okphgg" rel="noopener" target="_blank">
+<i class="bi bi-cup-hot me-2"></i>{{ formCopy['copy.buy_me_a_coffee'] }}</a>
+<a class="btn btn-lg btn-outline-primary" href="https://www.trustpilot.com/evaluate/fillvisa.com" rel="noopener" target="_blank">
+<i class="bi bi-star me-2"></i>{{ formCopy['copy.leave_a_review'] }}</a>
+</div>
+<div class="text-center border-top pt-5 mt-5">
+<div class="d-inline-flex align-items-center gap-3 mb-3">
+<span class="g1650-workflow-step">3</span>
+<small class="text-uppercase ls-md fw-semibold text-body-tertiary">{{ formCopy['copy.download_pdf'] }}</small>
+</div>
+<div>
+<p class="small text-body-secondary mb-3" data-form-edition="g-1650" hidden="">{{ formCopy['copy.pdf_edition'] }}<time></time></p>
+<button class="btn btn-success btn-lg" disabled="" id="downloadPdfBtn" type="button">
+<i class="bi bi-download me-2"></i>{{ formCopy['downloadPdfBtn'] }}</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: "g-1650",
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: "g1650_complete",
+            preview_download: "g1650_preview",
+            pdf_download_success: "g1650_download_success"
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="{{ homePath }}privacy.html"></script>
+<script src="{{ rootPath }}form/g-1650/maps/form-map.js"></script>
+<script>
+      const G1650_FILLED_PDF_FILENAME = "filled-g1650-editable.pdf";
+      let g1650PreviewPdfBytes = null;
+      let g1650PreviewPdfUrl = "";
+      let lastSavedData = {};
+      let signatureBuffer = null;
+
+      const autosaveToast = document.createElement("div");
+      autosaveToast.id = "autosave-toast";
+      autosaveToast.style.cssText =
+         "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+      autosaveToast.innerText = "Autosaved";
+      document.body.appendChild(autosaveToast);
+
+      function showAutosaveToast() {
+         autosaveToast.style.display = "block";
+         setTimeout(() => {
+            autosaveToast.style.display = "none";
+         }, 1500);
+      }
+
+      const signCanvas = document.getElementById("signCanvas");
+      const signCtx = signCanvas.getContext("2d");
+      const signInput = document.getElementById("sign");
+      let drawing = false;
+      let hasDrawn = false;
+      let prevX = 0;
+      let prevY = 0;
+
+      function getValidationFields() {
+         return typeof fields !== "undefined" && Array.isArray(fields) ? fields : [];
+      }
+
+      function getSignaturePos(e) {
+         const rect = signCanvas.getBoundingClientRect();
+         const scaleX = signCanvas.width / rect.width;
+         const scaleY = signCanvas.height / rect.height;
+
+         if (e.touches && e.touches.length > 0) {
+            return {
+               x: (e.touches[0].clientX - rect.left) * scaleX,
+               y: (e.touches[0].clientY - rect.top) * scaleY
+            };
+         }
+
+         return {
+            x: (e.clientX - rect.left) * scaleX,
+            y: (e.clientY - rect.top) * scaleY
+         };
+      }
+
+      function startSignature(e) {
+         drawing = true;
+         const pos = getSignaturePos(e);
+         prevX = pos.x;
+         prevY = pos.y;
+      }
+
+      function drawSignature(e) {
+         if (!drawing) return;
+
+         e.preventDefault();
+
+         const pos = getSignaturePos(e);
+
+         signCtx.lineWidth = 4;
+         signCtx.lineCap = "round";
+         signCtx.strokeStyle = "#000";
+
+         signCtx.beginPath();
+         signCtx.moveTo(prevX, prevY);
+         signCtx.lineTo(pos.x, pos.y);
+         signCtx.stroke();
+
+         prevX = pos.x;
+         prevY = pos.y;
+         hasDrawn = true;
+      }
+
+      function markPageDirty() {
+         localStorage.setItem("g1650Valid-1", "false");
+         updateGeneratePdfButton();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      function saveSignature() {
+         signatureBuffer = signCanvas.toDataURL("image/png");
+         signInput.value = signatureBuffer;
+         markPageDirty();
+         saveFormToLocalStorage();
+         validateFieldById("sign");
+      }
+
+      function stopSignature() {
+         if (!drawing) return;
+
+         drawing = false;
+         if (hasDrawn) {
+            saveSignature();
+         }
+      }
+
+      signCanvas.addEventListener("mousedown", startSignature);
+      signCanvas.addEventListener("mousemove", drawSignature);
+      signCanvas.addEventListener("mouseup", stopSignature);
+      signCanvas.addEventListener("mouseleave", stopSignature);
+
+      signCanvas.addEventListener("touchstart", startSignature);
+      signCanvas.addEventListener("touchmove", drawSignature);
+      signCanvas.addEventListener("touchend", stopSignature);
+      signCanvas.addEventListener("touchcancel", stopSignature);
+
+      document.getElementById("clearSignBtn").addEventListener("click", () => {
+         signCtx.clearRect(0, 0, signCanvas.width, signCanvas.height);
+         signatureBuffer = null;
+         signInput.value = "";
+         hasDrawn = false;
+         markPageDirty();
+         saveFormToLocalStorage();
+         validateFieldById("sign");
+      });
+
+      function getFormData() {
+         return {
+            applicant_firstname: document.getElementById("applicant_firstname").value,
+            applicant_middlename: document.getElementById("applicant_middlename").value,
+            applicant_lastname: document.getElementById("applicant_lastname").value,
+            bank_holder_business: document.getElementById("bank_holder_business").checked,
+            bank_holder_personal: document.getElementById("bank_holder_personal").checked,
+            account_holder_firstname: document.getElementById("account_holder_firstname").value,
+            account_holder_middilename: document.getElementById("account_holder_middilename").value,
+            account_holder_lastname: document.getElementById("account_holder_lastname").value,
+            account_holder_business: document.getElementById("account_holder_business").value,
+            bank_account_checking: document.getElementById("bank_account_checking").checked,
+            bank_account_saving: document.getElementById("bank_account_saving").checked,
+            bank_holder_amount: document.getElementById("bank_holder_amount").value,
+            bank_holder_routing: document.getElementById("bank_holder_routing").value,
+            bank_holder_account: document.getElementById("bank_holder_account").value,
+            bank_holder_bank: document.getElementById("bank_holder_bank").value,
+            sign: signatureBuffer === null ? "" : signatureBuffer || signInput.value || lastSavedData.sign || ""
+         };
+      }
+
+      function saveFormToLocalStorage(force = false) {
+         const currentData = getFormData();
+         const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+         if (!force && !hasChanged) return;
+
+         localStorage.setItem("g1650-1", JSON.stringify(currentData));
+         lastSavedData = currentData;
+         showAutosaveToast();
+      }
+
+      function loadFormFromLocalStorage() {
+         const saved = JSON.parse(localStorage.getItem("g1650-1") || "null");
+         if (!saved) {
+            updateGeneratePdfButton();
+            updateSidebarStatus();
+            updateMobileNavStatus();
+            return;
+         }
+
+         [
+            "applicant_firstname",
+            "applicant_middlename",
+            "applicant_lastname",
+            "account_holder_firstname",
+            "account_holder_middilename",
+            "account_holder_lastname",
+            "account_holder_business",
+            "bank_holder_amount",
+            "bank_holder_routing",
+            "bank_holder_account",
+            "bank_holder_bank"
+         ].forEach(id => {
+            document.getElementById(id).value = saved[id] || "";
+         });
+
+         [
+            "bank_holder_business",
+            "bank_holder_personal",
+            "bank_account_checking",
+            "bank_account_saving"
+         ].forEach(id => {
+            document.getElementById(id).checked = !!saved[id];
+         });
+
+         signatureBuffer = saved.sign || "";
+         signInput.value = signatureBuffer;
+
+         if (signatureBuffer) {
+            const img = new Image();
+            img.onload = () => {
+               signCtx.clearRect(0, 0, signCanvas.width, signCanvas.height);
+               signCtx.drawImage(img, 0, 0, signCanvas.width, signCanvas.height);
+            };
+            img.src = signatureBuffer;
+         }
+
+         lastSavedData = saved;
+         updateGeneratePdfButton();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      function validateFieldById(fieldId) {
+         const config = getValidationFields().find(f => f.id === fieldId);
+         if (!config) return "";
+
+         const el = document.getElementById(fieldId);
+         if (!el) return "";
+
+         const value = el.value.trim();
+
+         if (config.condition && !config.condition()) {
+            el.classList.remove("is-invalid", "is-valid");
+            return "";
+         }
+
+         let isValid;
+         if (!config.required && value === "") {
+            isValid = true;
+         } else {
+            isValid = config.validate(value);
+         }
+
+         if (!isValid) {
+            el.classList.remove("is-valid");
+            el.classList.add("is-invalid");
+            return window.FillvisaI18n?.t(config.message || "This field is invalid.") ?? (config.message || "This field is invalid.");
+         }
+
+         el.classList.remove("is-invalid");
+         el.classList.add("is-valid");
+         return "";
+      }
+
+      let debounceTimer;
+
+      document.querySelectorAll("input, select, textarea").forEach(el => {
+         el.addEventListener("input", () => {
+            runLiveValidation(el);
+            localStorage.setItem("g1650Valid-1", "false");
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateGeneratePdfButton();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+
+         el.addEventListener("change", () => {
+            localStorage.setItem("g1650Valid-1", "false");
+            runLiveValidation(el);
+
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+               saveFormToLocalStorage();
+               updateGeneratePdfButton();
+               updateSidebarStatus();
+               updateMobileNavStatus();
+            }, 700);
+         });
+      });
+
+      function runLiveValidation(el) {
+         validateFieldById(el.id);
+
+         if (typeof bankHolderTypeIds !== "undefined" && bankHolderTypeIds.includes(el.id)) {
+            validateFieldById("bank_holder_business");
+            validateFieldById("account_holder_firstname");
+            validateFieldById("account_holder_lastname");
+            validateFieldById("account_holder_business");
+         }
+
+         if (typeof bankAccountTypeIds !== "undefined" && bankAccountTypeIds.includes(el.id)) {
+            validateFieldById("bank_account_checking");
+         }
+      }
+
+      function submitForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         const errors = [];
+
+         getValidationFields().forEach(f => {
+            const error = validateFieldById(f.id);
+            if (error) errors.push(error);
+         });
+
+         if (errors.length > 0) {
+            alert((window.FillvisaI18n?.t("Please fix the following issues:") ?? "Please fix the following issues:") + "\n\n" + errors.join("\n"));
+            return;
+         }
+
+         saveFormToLocalStorage(true);
+         localStorage.setItem("g1650Valid-1", "true");
+         updateGeneratePdfButton();
+         fillForm();
+         updateSidebarStatus();
+         updateMobileNavStatus();
+      }
+
+      function updateGeneratePdfButton() {
+         const container = document.getElementById("generatePdfContainer");
+         if (!container) return;
+
+         container.innerHTML = "";
+         resetG1650PdfPreviewWorkflow();
+
+         const isValid = localStorage.getItem("g1650Valid-1") === "true";
+
+         if (isValid) {
+            const btn = document.createElement("button");
+            btn.className = "btn btn-success glow-btn";
+            btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+            btn.id = "generatePdfBtn";
+            btn.type = "button";
+            btn.addEventListener("click", () => {
+               fillForm();
+            });
+            container.appendChild(btn);
+            window.FillvisaSimpleCitizen?.mount({
+               form: "g-1650",
+               placement: "download_gate",
+               target: container,
+               copy: {
+                  title: "Looking for immigration filing support?",
+                  body: "Your G-1650 payment authorization is ready to preview. Looking for help with your broader immigration application? Explore SimpleCitizen and check whether its services fit your needs."
+               }
+            });
+         }
+      }
+
+      function resetG1650PdfPreviewWorkflow() {
+         if (g1650PreviewPdfUrl) {
+            URL.revokeObjectURL(g1650PreviewPdfUrl);
+         }
+
+         g1650PreviewPdfBytes = null;
+         g1650PreviewPdfUrl = "";
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewSection) previewSection.classList.add("d-none");
+         if (previewFrame) previewFrame.removeAttribute("src");
+         if (previewLink) {
+            previewLink.href = "#";
+            previewLink.classList.add("disabled");
+            previewLink.setAttribute("aria-disabled", "true");
+         }
+         if (supportSection) supportSection.classList.add("d-none");
+         if (downloadButton) downloadButton.disabled = true;
+      }
+
+      function setG1650PreviewButtonReady() {
+         const generateButton = document.getElementById("generatePdfBtn");
+
+         if (generateButton) {
+            generateButton.disabled = false;
+            generateButton.classList.remove("disabled");
+            generateButton.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+         }
+      }
+
+      function showG1650PdfPreview(pdfBytes) {
+         if (g1650PreviewPdfUrl) {
+            URL.revokeObjectURL(g1650PreviewPdfUrl);
+         }
+
+         g1650PreviewPdfBytes = pdfBytes;
+         g1650PreviewPdfUrl = URL.createObjectURL(new Blob([pdfBytes], {
+            type: "application/pdf"
+         }));
+
+         const previewSection = document.getElementById("pdfPreviewSection");
+         const previewFrame = document.getElementById("pdfPreviewFrame");
+         const previewLink = document.getElementById("openPdfPreviewBtn");
+         const supportSection = document.getElementById("support");
+         const downloadButton = document.getElementById("downloadPdfBtn");
+
+         if (previewFrame) previewFrame.src = g1650PreviewPdfUrl;
+         if (previewLink) {
+            previewLink.href = g1650PreviewPdfUrl;
+            previewLink.classList.remove("disabled");
+            previewLink.removeAttribute("aria-disabled");
+         }
+         if (previewSection) {
+            previewSection.classList.remove("d-none");
+            previewSection.scrollIntoView({
+               behavior: "smooth",
+               block: "start"
+            });
+         }
+         if (supportSection) supportSection.classList.remove("d-none");
+         if (downloadButton) downloadButton.disabled = false;
+
+         if (supportSection) {
+            window.FillvisaSimpleCitizen?.mount({
+               form: "g-1650",
+               placement: "preview_download",
+               target: supportSection,
+               copy: {
+                  title: "Looking for immigration filing support?",
+                  body: "Review your G-1650 PDF for free in Fillvisa. Looking for help with your broader immigration application? Explore SimpleCitizen and check whether its services fit your needs."
+               }
+            });
+         }
+      }
+
+      function downloadG1650PreviewedPdf() {
+         if (!g1650PreviewPdfBytes) {
+            alert(window.FillvisaI18n?.t("Please preview the PDF before downloading.") ?? "Please preview the PDF before downloading.");
+            return;
+         }
+
+         download(g1650PreviewPdfBytes, G1650_FILLED_PDF_FILENAME, "application/pdf");
+         catchSuccess();
+      }
+
+      function collectFormData(formKey, pageKeys = [1]) {
+         const result = {};
+
+         pageKeys.forEach((key) => {
+            const storageKey = `${formKey}-${key}`;
+            const data = JSON.parse(localStorage.getItem(storageKey) || "{}");
+            result[`formData-${key}`] = data;
+         });
+
+         return result;
+      }
+
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         catchStart();
+
+         try {
+            const {
+               PDFDocument,
+               StandardFonts
+            } = PDFLib;
+
+            const formUrl = "{{ rootPath }}form/g-1650/fillvisa_g1650_acro.pdf";
+            if (!await window.FillvisaReviewInvite.beforePdf()) return;
+            const existingPdfBytes = await fetch(
+               `${formUrl}?v=${Date.now()}`,
+               { cache: "no-store" }
+            ).then(res => {
+               if (!res.ok) {
+                  throw new Error(`Unable to load ${formUrl}: ${res.status}`);
+               }
+               return res.arrayBuffer();
+            });
+
+            const pdfDoc = await PDFDocument.load(existingPdfBytes);
+            const helvetica = await pdfDoc.embedFont(StandardFonts.Helvetica);
+            const form = pdfDoc.getForm();
+            const g1650Data_1 = JSON.parse(localStorage.getItem("g1650-1") || "{}");
+            const formDataMeta = collectFormData("g1650", [1]);
+
+            try {
+               const metaFormNameField = form.getTextField("meta_form_name");
+               metaFormNameField.setText("g1650");
+               metaFormNameField.enableReadOnly();
+            } catch (err) {
+               console.warn("PDF text field not found: meta_form_name", err);
+            }
+
+            console.log("Loaded G-1650 localStorage data:", {
+               g1650Data_1
+            });
+
+            function setTextField(fieldName, value, formatter = value => value) {
+               if (value === undefined || value === null || String(value).trim() === "") return;
+
+               try {
+                  form.getTextField(fieldName).setText(formatter(String(value).trim()));
+               } catch (err) {
+                  console.warn(`PDF text field not found: ${fieldName}`, err);
+               }
+            }
+
+            function setCheckBoxField(fieldName, checked) {
+               try {
+                  const field = form.getCheckBox(fieldName);
+                  if (checked) {
+                     field.check();
+                  } else {
+                     field.uncheck();
+                  }
+               } catch (err) {
+                  console.warn(`PDF checkbox field not found: ${fieldName}`, err);
+               }
+            }
+
+            function digitsOnly(value) {
+               return String(value || "").replace(/\D/g, "");
+            }
+
+            function formatPaymentAmount(value) {
+               const amount = Number(String(value || "").replace(/[$,\s]/g, ""));
+               if (!Number.isFinite(amount)) return String(value || "").trim();
+               return amount.toFixed(2);
+            }
+
+            async function drawSignature(fieldName, dataUrl) {
+               if (!dataUrl || !dataUrl.includes(",")) return;
+
+               try {
+                  const sigField = form.getField(fieldName);
+                  const widget = sigField.acroField.getWidgets()[0];
+                  const rect = widget.getRectangle();
+                  const widgetPageRef = widget.P();
+                  const sigPage = pdfDoc.getPages().find(page => widgetPageRef && page.ref === widgetPageRef) ||
+                     pdfDoc.getPages()[0];
+
+                  if (!sigPage) {
+                     throw new Error(`Signature page not found for ${fieldName}`);
+                  }
+
+                  const pngBytes = Uint8Array.from(
+                     atob(dataUrl.split(",")[1]),
+                     char => char.charCodeAt(0)
+                  );
+                  const pngImage = await pdfDoc.embedPng(pngBytes);
+
+                  sigPage.drawImage(pngImage, {
+                     x: rect.x,
+                     y: rect.y,
+                     width: rect.width,
+                     height: rect.height,
+                     opacity: 1
+                  });
+
+                  if (typeof sigField.setText === "function") {
+                     sigField.setText("");
+                  }
+
+                  widget.setRectangle({
+                     x: -2000,
+                     y: -2000,
+                     width: 0,
+                     height: 0
+                  });
+               } catch (err) {
+                  console.warn(`Signature embed failed for ${fieldName}`, err);
+               }
+            }
+
+            // Applicant's/Petitioner's/Requester's Information
+            setTextField("applicant_firstname", g1650Data_1.applicant_firstname);
+            setTextField("applicant_middlename", g1650Data_1.applicant_middlename);
+            setTextField("applicant_lastname", g1650Data_1.applicant_lastname);
+
+            // Bank Account Holder Information
+            setCheckBoxField("bank_holder_business", g1650Data_1.bank_holder_business);
+            setCheckBoxField("bank_holder_personal", g1650Data_1.bank_holder_personal);
+            setTextField("account_holder_firstname", g1650Data_1.account_holder_firstname);
+            setTextField("account_holder_middlename", g1650Data_1.account_holder_middilename);
+            setTextField("account_holder_lastname", g1650Data_1.account_holder_lastname);
+            setTextField("account_holder_business", g1650Data_1.account_holder_business);
+
+            // Bank Account Information
+            setCheckBoxField("bank_account_checking", g1650Data_1.bank_account_checking);
+            setCheckBoxField("bank_account_saving", g1650Data_1.bank_account_saving);
+            setTextField("bank_holder_amount", g1650Data_1.bank_holder_amount, formatPaymentAmount);
+            setTextField("bank_holder_routing", g1650Data_1.bank_holder_routing, digitsOnly);
+            setTextField("bank_holder_account", g1650Data_1.bank_holder_account, digitsOnly);
+            setTextField("bank_holder_bank", g1650Data_1.bank_holder_bank);
+
+            // Authorization and Signature
+            await drawSignature("sign", g1650Data_1.sign);
+
+            form.updateFieldAppearances(helvetica);
+
+            const pdfBytes = await pdfDoc.save();
+            showG1650PdfPreview(pdfBytes);
+
+            console.log("Editable G-1650 PDF preview generated successfully");
+            setG1650PreviewButtonReady();
+         } catch (err) {
+            catchError(err);
+         }
+      }
+
+      function updateSidebarStatus() {
+         document.querySelectorAll("[data-page]").forEach((el) => {
+            const page = el.getAttribute("data-page");
+            const isValid = localStorage.getItem(`g1650Valid-${page}`) === "true";
+
+            el.textContent = el.textContent.replace(" \u2705", "");
+
+            if (isValid) {
+               el.textContent += " \u2705";
+            }
+         });
+      }
+
+      function updateMobileNavStatus() {
+         const select = document.getElementById("pageSelect");
+
+         if (!select) return;
+
+         Array.from(select.options).forEach(option => {
+            const page = option.dataset.page;
+            if (!page) return;
+
+            option.textContent = option.textContent.replace(" \u2705", "");
+
+            const isValid = localStorage.getItem(`g1650Valid-${page}`) === "true";
+            if (isValid) {
+               option.textContent += " \u2705";
+            }
+         });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+         loadFormFromLocalStorage();
+
+         const downloadButton = document.getElementById("downloadPdfBtn");
+         if (downloadButton) {
+            downloadButton.addEventListener("click", downloadG1650PreviewedPdf);
+         }
+      });
+
+      window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+      document.addEventListener('click', event => {
+         if (event.target.closest('.language-switcher a[hreflang]')) saveFormToLocalStorage();
+      }, true);
+      window.addEventListener("beforeunload", function () {
+         if (g1650PreviewPdfUrl) {
+            URL.revokeObjectURL(g1650PreviewPdfUrl);
+         }
+      });
+   </script>
+
+</body>
+</html>

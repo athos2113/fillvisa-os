@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.download'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="noindex, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.download'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.download'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link href="{{ version.canonical }}" rel="canonical"/><link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-751/download.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-751/download.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body data-page="download">
+
+{% include "header.njk" %}
+<main class="container py-5">
+<div class="mb-4"><a href="index.html">{{ formCopy['copy.text_0'] }}</a> <span class="text-body-secondary">{{ formCopy['copy.text_20'] }}</span></div>
+<div class="alert alert-warning" hidden="" id="storageNotice" role="alert">{{ formCopy['copy.text_2'] }}</div>
+<div class="d-lg-none mb-4"><label class="form-label" for="mobileSectionNav">{{ formCopy['copy.text_3'] }}</label><select aria-label="{{ formCopy['copy.text_3'] }}" class="form-select" id="mobileSectionNav"></select></div>
+<div class="row g-4">
+<aside class="col-lg-4 col-xl-3 d-none d-lg-block">
+<div class="card p-3">
+<h2 class="h5">{{ formCopy['copy.text_4'] }}</h2>
+<p class="small text-body-secondary" id="routeLabel"></p>
+<nav aria-label="{{ formCopy['copy.text_3'] }}" class="list-group list-group-flush" id="sectionNav"></nav>
+</div>
+</aside>
+<div class="col-lg-8 col-xl-9">
+<div class="card p-4 p-md-5">
+<nav aria-label="{{ formCopy['copy.extra_990'] }}"><ol class="breadcrumb mb-4"><li aria-current="page" class="breadcrumb-item active" id="stepLabel"></li></ol></nav>
+<h1 class="h2">{{ formCopy['copy.text_21'] }}</h1>
+<p class="text-body-secondary">{{ formCopy['copy.text_22'] }}</p>
+<div class="text-center mb-4" id="generatePdfContainer">
+<div aria-live="polite" class="mb-4" id="downloadGate"></div>
+<button class="btn btn-primary btn-lg" disabled="" id="generatePdfBtn" type="button"><i class="bi bi-file-earmark-pdf me-2"></i>{{ formCopy['copy.text_23'] }}</button>
+</div>
+<div id="downloadGateReferral"></div>
+<section aria-labelledby="pdfPreviewHeading" class="d-none mt-5" id="pdfPreviewSection">
+<h2 class="h4" id="pdfPreviewHeading">{{ formCopy['copy.text_24'] }}</h2>
+<iframe class="w-100 border rounded" id="pdfPreviewFrame" style="height:75vh;min-height:400px;" title="{{ formCopy['copy.text_25'] }}"></iframe>
+<p class="mt-3"><a aria-disabled="true" class="disabled" id="openPdfPreviewBtn" rel="noopener" target="_blank">{{ formCopy['copy.text_26'] }}</a></p>
+</section>
+<div class="d-none text-center border-top pt-4 mt-4" id="pdfDownloadSection">
+<p class="small text-body-secondary mb-3" data-form-edition="i-751" hidden="">{{ formCopy['copy.text_27'] }}<time></time></p>
+<button class="btn btn-success btn-lg radiate" disabled="" id="downloadPdfBtn" type="button"><i class="bi bi-download me-2"></i>{{ formCopy['copy.text_28'] }}</button>
+<p class="small text-body-secondary mt-3">{{ formCopy['copy.text_29'] }}</p>
+<div class="mt-4" id="previewDownloadReferral"></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: 'i-751', showDownloadSuccessReferral: false,
+         campaigns: {download_gate: 'i751_complete', preview_download: 'i751_preview', pdf_download_success: 'i751_download_success'}
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="{{ homePath }}privacy.html"></script>
+<script src="{{ rootPath }}form/i-751/maps/info-about-you-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/biographic-info-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/basis-for-petition-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/spouse-details-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/children-info-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/accommodations-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/petitioner-info-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/spouse-info-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/interpreter-info-map.js"></script>
+<script src="{{ rootPath }}form/i-751/maps/preparer-info-map.js"></script>
+<script src="{{ rootPath }}form/i-751/form.js"></script>
+<script src="{{ rootPath }}form/i-751/page.js"></script>
+<script src="{{ rootPath }}form/i-751/fill-pdf.js"></script>
+<script>
+      const I751_FILLED_PDF_FILENAME = 'fillvisa_i-751.pdf';
+      let i751PreviewPdfBytes = null;
+      let i751PreviewPdfUrl = '';
+
+      function resetI751PdfPreviewWorkflow() {
+         document.getElementById('pdfPreviewFrame').removeAttribute('src');
+         document.getElementById('pdfPreviewSection').classList.add('d-none');
+         const link = document.getElementById('openPdfPreviewBtn');
+         link.removeAttribute('href');
+         link.classList.add('disabled');
+         link.setAttribute('aria-disabled', 'true');
+         document.getElementById('downloadPdfBtn').disabled = true;
+         document.getElementById('pdfDownloadSection').classList.add('d-none');
+         document.getElementById('previewDownloadReferral').replaceChildren();
+         if (i751PreviewPdfUrl) URL.revokeObjectURL(i751PreviewPdfUrl);
+         i751PreviewPdfBytes = null;
+         i751PreviewPdfUrl = '';
+      }
+
+      function setI751PreviewButtonReady() {
+         const btn = document.getElementById('generatePdfBtn');
+         btn.disabled = false;
+         btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-2"></i>{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+      }
+
+      // Display the completed PDF before enabling its download.
+      function showI751PdfPreview(pdfBytes) {
+         if (!pdfBytes || !pdfBytes.byteLength) throw new Error('No PDF data was generated.');
+         resetI751PdfPreviewWorkflow();
+         i751PreviewPdfBytes = pdfBytes;
+         i751PreviewPdfUrl = URL.createObjectURL(new Blob([pdfBytes], {type: 'application/pdf'}));
+         document.getElementById('pdfPreviewFrame').src = i751PreviewPdfUrl;
+         const link = document.getElementById('openPdfPreviewBtn');
+         link.href = i751PreviewPdfUrl;
+         link.classList.remove('disabled');
+         link.removeAttribute('aria-disabled');
+         const section = document.getElementById('pdfPreviewSection');
+         section.classList.remove('d-none');
+         document.getElementById('downloadPdfBtn').disabled = false;
+         document.getElementById('pdfDownloadSection').classList.remove('d-none');
+         setI751PreviewButtonReady();
+         window.FillvisaSimpleCitizen?.mount({form: 'i-751', placement: 'preview_download', target: '#previewDownloadReferral'});
+         section.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+
+      function downloadI751PreviewedPdf() {
+         if (!i751PreviewPdfBytes) return;
+         try {
+            download(i751PreviewPdfBytes, I751_FILLED_PDF_FILENAME, 'application/pdf');
+            catchSuccess();
+         } catch (err) { catchError(err); }
+      }
+
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         catchStart();
+         const sections = {}, snapshots = {};
+         for (const page of I751Pages.route().filter(page => page !== 'download')) {
+            let data;
+            try { snapshots[page] = localStorage.getItem('i751-' + page); data = JSON.parse(snapshots[page] || '{}'); }
+            catch (err) { throw new Error('Unable to read saved answers for ' + I751Pages.parts[page][0]); }
+            if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid saved section: ' + page);
+            const fields = I751Base.maps[page];
+            const invalid = fields.filter(field => I751Base.error(field, String(data[field.id] ?? ''), data, {}));
+            if (invalid.length) {
+               localStorage.setItem('i751Valid-' + page, 'false');
+               throw new Error('Please review and submit ' + I751Pages.parts[page][0] + ' before previewing.');
+            }
+            sections[page] = data;
+         }
+         if (!await window.FillvisaReviewInvite.beforePdf()) return;
+         const response = await fetch('{{ rootPath }}form/i-751/fillvisa_i-751_acro.pdf?v=' + Date.now(), {cache: 'no-store'});
+         if (!response.ok) throw new Error('Unable to load the I-751 PDF template (' + response.status + ').');
+         const bytes = await I751Pdf.buildPdf(await response.arrayBuffer(), sections);
+         if (Object.keys(snapshots).some(page => localStorage.getItem('i751-' + page) !== snapshots[page])) throw new Error('Your answers changed while the PDF was generating. Preview again to use the latest answers.');
+         showI751PdfPreview(bytes);
+      }
+
+      function renderDownloadGate() {
+         resetI751PdfPreviewWorkflow();
+         const gate = document.getElementById('downloadGate');
+         gate.replaceChildren();
+         document.getElementById('generatePdfBtn').disabled = true;
+         document.getElementById('downloadGateReferral').replaceChildren();
+         let incomplete;
+         try {
+            incomplete = I751Pages.route().filter(page => page !== 'download' && localStorage.getItem('i751Valid-' + page) !== 'true');
+         } catch (err) {
+            gate.textContent = 'Browser storage is unavailable. Enable storage to review your saved sections.';
+            return;
+         }
+         if (incomplete.length) {
+            const heading = document.createElement('h2');
+            heading.className = 'h5 text-danger';
+            heading.textContent = 'Complete and submit these sections first:';
+            gate.append(heading);
+            incomplete.forEach(page => {
+               const row = document.createElement('p');
+               const link = document.createElement('a');
+               link.href = page + '.html';
+               link.textContent = I751Pages.parts[page][0];
+               row.append(link); gate.append(row);
+            });
+            return;
+         }
+         gate.textContent = 'All sections completed. Preview your PDF before downloading.';
+         setI751PreviewButtonReady();
+         window.FillvisaSimpleCitizen?.mount({form: 'i-751', placement: 'download_gate', target: '#downloadGateReferral'});
+      }
+
+      document.getElementById('generatePdfBtn').addEventListener('click', () => {
+         resetI751PdfPreviewWorkflow();
+         fillForm().catch(err => { catchError(err); setI751PreviewButtonReady(); });
+      });
+      document.getElementById('downloadPdfBtn').addEventListener('click', downloadI751PreviewedPdf);
+      window.addEventListener('storage', event => {
+         if (!event.key || event.key.startsWith('i751-') || event.key.startsWith('i751Valid-')) renderDownloadGate();
+      });
+      window.addEventListener('i751-validation-changed', renderDownloadGate);
+      window.addEventListener('beforeunload', () => { if (i751PreviewPdfUrl) URL.revokeObjectURL(i751PreviewPdfUrl); });
+      renderDownloadGate();
+   </script>
+
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-751/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "marriage-based-green-card": {
+    "title": "Solicitud de tarjeta de residencia por matrimonio",
+    "subtitle": "Para solicitantes elegibles que viven en Estados Unidos y desean solicitar una tarjeta de residencia a través de su cónyuge ciudadano estadounidense o residente permanente legal."
+  },
+  "petition-by-spouse": {
+    "title": "Solicitud de petición por cónyuge",
+    "subtitle": "Para ciudadanos estadounidenses y residentes permanentes legales que presentan una petición para su cónyuge, con los siguientes pasos para solicitantes dentro o fuera de Estados Unidos."
+  },
+  "removal-of-conditions": {
+    "title": "Solicitud de eliminación de condiciones",
+    "subtitle": "Para residentes permanentes condicionales elegibles que buscan eliminar las condiciones de su tarjeta de residencia de dos años obtenida por matrimonio."
+  },
+  "citizenship": {
+    "title": "Solicitud de ciudadanía",
+    "subtitle": "Para residentes permanentes legales elegibles que buscan la ciudadanía estadounidense mediante la naturalización."
+  },
+  "eb-1a": {
+    "title": "Solicitud EB-1A por aptitudes extraordinarias",
+    "subtitle": "Para personas con reconocimiento nacional o internacional sostenido en ciencias, artes, educación, negocios o deportes que buscan una tarjeta de residencia basada en el empleo."
+  },
+  "eb-1b": {
+    "title": "Solicitud EB-1B para profesores o investigadores destacados",
+    "subtitle": "Para profesores e investigadores reconocidos internacionalmente con experiencia que cumpla los requisitos y un empleador estadounidense que ofrezca un puesto docente elegible o de investigación permanente."
+  },
+  "eb-1c": {
+    "title": "Solicitud EB-1C para gerentes o ejecutivos de multinacionales",
+    "subtitle": "Para gerentes y ejecutivos con empleo en el extranjero que cumpla los requisitos y que buscan una tarjeta de residencia basada en el empleo a través de un empleador estadounidense relacionado."
+  },
+  "eb-2-niw": {
+    "title": "Solicitud EB-2 con exención por interés nacional (NIW)",
+    "subtitle": "Para profesionales con títulos avanzados y personas con aptitudes excepcionales que buscan una tarjeta de residencia mediante una exención de los requisitos de oferta de empleo y certificación laboral por interés nacional de Estados Unidos."
+  },
+  "eb-2": {
+    "title": "Solicitud de tarjeta de residencia EB-2 patrocinada por empleador",
+    "subtitle": "Para profesionales con títulos avanzados y personas con aptitudes excepcionales que buscan una tarjeta de residencia a través de un empleador estadounidense, generalmente con certificación laboral PERM."
+  },
+  "eb-3": {
+    "title": "Solicitud de tarjeta de residencia EB-3 patrocinada por empleador",
+    "subtitle": "Para trabajadores especializados, profesionales y otros trabajadores que buscan una tarjeta de residencia mediante una oferta de empleo permanente en Estados Unidos, generalmente con certificación laboral PERM."
+  },
+  "employment-based-adjustment-of-status": {
+    "title": "Solicitud de tarjeta de residencia basada en el empleo",
+    "subtitle": "Para solicitantes elegibles dentro de Estados Unidos con un I-140 aprobado y una visa disponible que buscan ajustar su estatus por empleo; incluye orientación sobre presentaciones simultáneas elegibles y familiares."
+  },
+  "h-1b": {
+    "title": "Solicitud H-1B para ocupación especializada",
+    "subtitle": "Para trabajadores con una oferta de ocupación especializada que cumpla los requisitos de un empleador estadounidense, incluidos los pasos aplicables de registro sujeto al límite, LCA y petición I-129."
+  },
+  "o-1": {
+    "title": "Solicitud O-1 por aptitudes o logros extraordinarios",
+    "subtitle": "Para personas con aptitudes o logros extraordinarios que buscan trabajo temporal en Estados Unidos a través de un empleador o agente elegible bajo O-1A u O-1B."
+  },
+  "k-1": {
+    "title": "Solicitud de visa K-1 por petición de prometido",
+    "subtitle": "Para prometidos extranjeros de ciudadanos estadounidenses que planean entrar en Estados Unidos para casarse con su pareja peticionaria dentro de los 90 días posteriores a su admisión."
+  },
+  "employment-authorization-document": {
+    "title": "Solicitud de documento de autorización de empleo",
+    "subtitle": "Para solicitantes elegibles iniciales y de renovación que preparan el formulario I-765 para solicitar autorización de empleo o un documento de autorización de empleo."
+  },
+  "travel-document": {
+    "title": "Solicitud de documento de viaje",
+    "subtitle": "Para solicitantes elegibles que buscan un permiso adelantado de viaje, un permiso de reingreso o un documento de viaje para refugiados mediante el formulario I-131."
+  },
+  "extension-of-status": {
+    "title": "Solicitud de extensión de estatus",
+    "subtitle": "Para no inmigrantes elegibles que buscan más tiempo en Estados Unidos, con orientación sobre solicitudes I-539 y extensiones de programas de estudiantes o intercambio."
+  },
+  "parent-petitioned-consular-green-card": {
+    "title": "Solicitud consular de tarjeta de residencia por petición de padre o madre",
+    "subtitle": "Para hijos solteros elegibles menores de 21 años que viven fuera de Estados Unidos y son patrocinados por un padre o una madre ciudadano estadounidense o residente permanente legal."
+  },
+  "parent-petitioned-aos-green-card": {
+    "title": "Solicitud de tarjeta de residencia por ajuste de estatus y petición de padre o madre",
+    "subtitle": "Para hijos solteros elegibles menores de 21 años que viven en Estados Unidos y buscan ajustar su estatus a través de un padre o una madre ciudadano estadounidense o residente permanente legal."
+  },
+  "child-petitioned-consular-green-card": {
+    "title": "Solicitud consular de tarjeta de residencia por petición de hijo o hija",
+    "subtitle": "Para padres elegibles que viven fuera de Estados Unidos y buscan la residencia permanente mediante el patrocinio de su hijo o hija ciudadano estadounidense de 21 años o más."
+  },
+  "child-petitioned-aos-green-card": {
+    "title": "Solicitud de tarjeta de residencia por ajuste de estatus y petición de hijo o hija",
+    "subtitle": "Para padres elegibles que viven en Estados Unidos y buscan ajustar su estatus mediante el patrocinio de su hijo o hija ciudadano estadounidense de 21 años o más."
+  },
+  "green-card-renewal": {
+    "title": "Solicitud de renovación de tarjeta de residencia",
+    "subtitle": "Para residentes permanentes elegibles que renuevan una tarjeta de residencia de 10 años vencida o próxima a vencer, o reemplazan una tarjeta perdida, robada, dañada o incorrecta."
+  },
+  "daca-renewal": {
+    "title": "Solicitud de renovación de DACA",
+    "subtitle": "Para beneficiarios elegibles de DACA que buscan renovar la acción diferida y la autorización de trabajo asociada. Actualmente no se pueden conceder solicitudes iniciales debido a restricciones judiciales."
+  }
+}

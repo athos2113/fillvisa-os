@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.download'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="noindex, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.download'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.download'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link href="{{ version.canonical }}" rel="canonical"/><link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-129f/download.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-129f/download.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body data-page="download">
+
+{% include "header.njk" %}
+<main class="container py-5">
+<div class="mb-4"><a href="index.html">{{ formCopy['copy.text_0'] }}</a> <span class="text-body-secondary">{{ formCopy['copy.text_12'] }}</span></div>
+<div class="alert alert-warning" hidden="" id="storageNotice" role="alert">{{ formCopy['copy.text_2'] }}</div>
+<div class="row g-4">
+<aside class="col-lg-4 col-xl-3">
+<div class="card p-3">
+<h2 class="h5">{{ formCopy['copy.text_3'] }}</h2>
+<p class="small text-body-secondary" id="routeLabel"></p>
+<nav aria-label="{{ formCopy['copy.text_4'] }}" class="list-group list-group-flush" id="sectionNav"></nav>
+</div>
+</aside>
+<div class="col-lg-8 col-xl-9">
+<div class="card p-4 p-md-5">
+<nav aria-label="{{ formCopy['copy.extra_744'] }}"><ol class="breadcrumb mb-4"><li aria-current="page" class="breadcrumb-item active" id="stepLabel"></li></ol></nav>
+<h1 class="h2">{{ formCopy['copy.text_13'] }}</h1>
+<p class="small text-body-secondary">{{ formCopy['copy.text_0'] }}</p>
+<div aria-live="polite" id="downloadGate"></div>
+<p class="alert alert-info">{{ formCopy['copy.text_14'] }}</p>
+<button class="btn btn-primary" disabled="" id="generatePdfBtn" type="button">{{ formCopy['copy.text_15'] }}</button>
+<section class="mt-4" hidden="" id="pdfPreviewSection">
+<h2 class="h5">{{ formCopy['copy.text_16'] }}</h2>
+<iframe id="pdfPreviewFrame" style="width:100%;height:750px;border:1px solid #ddd;" title="{{ formCopy['copy.text_17'] }}"></iframe>
+</section>
+<div class="border-top mt-4 pt-4">
+<div class="text-center">
+<p class="small text-body-secondary mb-3" data-form-edition="i-129f" hidden="">{{ formCopy['copy.text_18'] }}<time></time></p>
+<button class="btn btn-lg btn-success radiate" disabled="" id="downloadPdfBtn" type="button">{{ formCopy['copy.text_19'] }}</button>
+</div>
+<div id="reviewInvite"></div>
+</div>
+<div class="mt-4" id="simpleCitizenReferral"></div>
+<p class="small text-body-secondary mt-4">{{ formCopy['copy.text_20'] }}</p>
+</div>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}form/i-129f/maps/info-about-you-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/maps/beneficiary-info-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/maps/other-info-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/maps/bio-info-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/maps/petitioner-info-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/maps/interpreter-info-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/maps/preparer-info-map.js"></script>
+<script src="{{ rootPath }}form/i-129f/form.js"></script>
+<script src="{{ rootPath }}form/i-129f/page.js"></script>
+<script>
+      window.FillvisaSimpleCitizenConfig = {
+         form: 'i-129f',
+         showDownloadSuccessReferral: false,
+         campaigns: {
+            download_gate: 'i129f_complete',
+            preview_download: 'i129f_preview',
+            pdf_download_success: 'i129f_download_success'
+         }
+      };
+   </script>
+<script src="{{ rootPath }}assets/js/simplecitizen-referral.js"></script>
+<script src="{{ rootPath }}assets/js/review-invite.js?v=20261127-language-2"></script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://unpkg.com/downloadjs@1.4.7"></script>
+<script src="{{ rootPath }}form/i-129f/vendor/fontkit.umd.min.js"></script>
+<script data-font-root="{{ rootPath }}form/i-129f/fonts/" src="{{ rootPath }}form/i-129f/fill-pdf.js?v=locale-path-1"></script>
+<script>
+      let previewBytes = null, previewUrl = null, generation = 0, generating = false;
+      function resetPreview() {
+         previewBytes = null;
+         if (previewUrl) URL.revokeObjectURL(previewUrl);
+         previewUrl = null;
+         document.getElementById('pdfPreviewFrame').removeAttribute('src');
+         document.getElementById('pdfPreviewSection').hidden = true;
+         document.getElementById('downloadPdfBtn').disabled = true;
+      }
+      async function fillForm() {
+         if (window.FillvisaReviewInvite?.isPending() || document.getElementById("generatePdfBtn")?.disabled) return;
+         if (generating) return;
+         generating = true;
+         const run = ++generation;
+         const button = document.getElementById('generatePdfBtn');
+         button.disabled = true;
+         button.textContent = 'Generating PDF…';
+         resetPreview();
+         try {
+            const sections = {};
+            for (const id of ['info-about-you', 'beneficiary-info', 'other-info', 'bio-info', 'petitioner-info', 'interpreter-info', 'preparer-info']) {
+               const data = JSON.parse(localStorage.getItem('i129f-' + id) || '{}');
+               if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error(i129fTranslate('Saved answers could not be read. Revisit this section:') + ' ' + i129fTranslate(I129FPages.parts[id][0]) + '.');
+               sections[id] = data;
+               for (const field of I129FBase.maps[id]) {
+                  const value = field.derive ? field.derive(data, {}) : String(data[field.id] ?? '');
+                  const error = I129FBase.error(field, value, data, {});
+                  if (error) throw new Error(i129fTranslate(field.label) + ': ' + i129fTranslate(error));
+               }
+            }
+            if (!await window.FillvisaReviewInvite.beforePdf()) return;
+            const response = await fetch('{{ rootPath }}form/i-129f/fillvisa_i-129f_acro.pdf');
+            if (!response.ok) throw new Error('Could not load the PDF template.');
+            const bytes = await I129FPdf.build(await response.arrayBuffer(), sections);
+            if (run !== generation) return;
+            previewBytes = bytes;
+            previewUrl = URL.createObjectURL(new Blob([bytes], {type: 'application/pdf'}));
+            document.getElementById('pdfPreviewFrame').src = previewUrl;
+            document.getElementById('pdfPreviewSection').hidden = false;
+            document.getElementById('downloadPdfBtn').disabled = false;
+         } catch (error) {
+            if (run === generation) { resetPreview(); alert(i129fTranslate('Unable to create PDF:') + ' ' + i129fTranslate(error.message)); }
+         } finally {
+            generating = false;
+            button.textContent = '{{ 'Enviar PDF' if locale == 'es' else 'Submit PDF' }}';
+            renderDownloadGate();
+         }
+      }
+      document.getElementById('downloadPdfBtn').addEventListener('click', () => {
+         if (!previewBytes) return;
+         download(previewBytes, 'I-129F.pdf', 'application/pdf');
+      });
+      window.addEventListener('beforeunload', resetPreview);
+      window.addEventListener('storage', event => {
+         if (event.key === null || event.key.startsWith('i129f')) { generation++; resetPreview(); }
+      });
+
+      function renderDownloadGate() {
+         const target = document.getElementById('downloadGate');
+         target.replaceChildren();
+         let complete = true;
+         for (const [id, [label]] of Object.entries(I129FPages.parts)) {
+            if (!['info-about-you', 'beneficiary-info', 'other-info', 'bio-info', 'petitioner-info', 'interpreter-info', 'preparer-info'].includes(id)) continue;
+            let valid = false;
+            try { valid = localStorage.getItem('i129fValid-' + id) === 'true'; }
+            catch (error) { document.getElementById('storageNotice').hidden = false; }
+            if (!valid) {
+               complete = false;
+               const row = document.createElement('p');
+               const link = document.createElement('a');
+               link.href = id + '.html';
+               link.textContent = label;
+               row.append('Please complete and validate ', link, '.');
+               target.append(row);
+            }
+         }
+         if (complete) {
+            const message = document.createElement('p');
+            message.className = 'text-success';
+            message.textContent = 'All sections have been validated and are ready to preview.';
+            target.append(message);
+         }
+         document.getElementById('generatePdfBtn').disabled = !complete || generating;
+      }
+      document.getElementById('generatePdfBtn').addEventListener('click', fillForm);
+      renderDownloadGate();
+      window.addEventListener('storage', renderDownloadGate);
+      window.addEventListener('i129f-validation-changed', renderDownloadGate);
+      window.FillvisaSimpleCitizen?.mount({
+         form: 'i-129f',
+         placement: 'download_gate',
+         target: document.getElementById('simpleCitizenReferral'),
+         copy: {
+            title: 'Looking for immigration filing support?',
+            body: 'Explore SimpleCitizen and check whether its services fit your immigration filing needs.'
+         }
+      });
+   </script>
+
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-129f/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}"></script>
+</body>
+</html>

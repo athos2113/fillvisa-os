@@ -646,5 +646,14 @@
   "copy.pdf_644": "Seleccione Sí o No para la Parte 4, punto 13.",
   "copy.pdf_645": "Seleccione Sí o No para la Parte 4, punto 14.",
   "copy.pdf_646": "Seleccione Sí o No para la Parte 4, punto 15.",
-  "copy.extra_647": "15 de septiembre de 2026"
+  "copy.extra_647": "15 de septiembre de 2026",
+  "meta.title.info-about-you": "Información personal | I-539 | Fillvisa",
+  "meta.title.application-type": "Tipo de solicitud | I-539 | Fillvisa",
+  "meta.title.processing-info": "Información de trámite | I-539 | Fillvisa",
+  "meta.title.additional-applicant-info": "Información adicional del solicitante | I-539 | Fillvisa",
+  "meta.title.applicant-info": "Declaración del solicitante | I-539 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-539 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-539 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-539 | Fillvisa",
+  "meta.description": "Complete el formulario I-539 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

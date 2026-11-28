@@ -1,0 +1,54 @@
+{
+  "faq": [
+    {
+      "questionKey": "text_189",
+      "answerKey": "text_190"
+    },
+    {
+      "questionKey": "text_191",
+      "answerKey": "text_192"
+    },
+    {
+      "questionKey": "text_193",
+      "answerKey": "text_194"
+    },
+    {
+      "questionKey": "text_195",
+      "answerKey": "text_196"
+    },
+    {
+      "questionKey": "text_197",
+      "answerKey": "text_198"
+    },
+    {
+      "questionKey": "text_199",
+      "answerKey": "text_200"
+    },
+    {
+      "questionKey": "text_201",
+      "answerKey": "text_202"
+    },
+    {
+      "questionKey": "text_203",
+      "answerKey": "text_204"
+    },
+    {
+      "questionKey": "text_205",
+      "answerKey": "text_206"
+    },
+    {
+      "questionKey": "text_207",
+      "answerKey": "text_208"
+    },
+    {
+      "questionKey": "text_209",
+      "answerKey": "text_210"
+    },
+    {
+      "questionKey": "text_211",
+      "answerKey": "text_212"
+    }
+  ],
+  "reviewed": "2026-10-29",
+  "name": "LollyLaw"
+}

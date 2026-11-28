@@ -809,5 +809,20 @@
   "copy.download_extra_3": "You finished the N-400 flow in Fillvisa. If you want guided filing support, SimpleCitizen packages include attorney review through their platform.",
   "copy.download_extra_4": "Explore SimpleCitizen",
   "copy.download_extra_5": "Use code FILLVISA for 10% off.",
-  "copy.download_extra_6": "Fillvisa remains free to use."
+  "copy.download_extra_6": "Fillvisa remains free to use.",
+  "meta.title.eligibility-info": "N-400: Eligibility Information | Fillvisa",
+  "meta.description": "Complete Form N-400 in your browser, then review and download the USCIS PDF.",
+  "meta.title.info-about-you": "N-400: Information About You | Fillvisa",
+  "meta.title.bio-info": "N-400: Biographic Information | Fillvisa",
+  "meta.title.residence-info": "N-400: Residence Information | Fillvisa",
+  "meta.title.marital-history": "N-400: Marital History | Fillvisa",
+  "meta.title.children-info": "N-400: Children’s Information | Fillvisa",
+  "meta.title.employment-info": "N-400: Employment and Education | Fillvisa",
+  "meta.title.outside-usa": "N-400: Time Outside the United States | Fillvisa",
+  "meta.title.additional-info": "N-400: Additional Information | Fillvisa",
+  "meta.title.fee-reduction": "N-400: Request for Fee Reduction | Fillvisa",
+  "meta.title.applicant-info": "N-400: Applicant’s Information | Fillvisa",
+  "meta.title.interpreter-info": "N-400: Interpreter’s Information | Fillvisa",
+  "meta.title.preparer-info": "N-400: Preparer’s Information | Fillvisa",
+  "meta.title.download": "N-400: Download | Fillvisa"
 }

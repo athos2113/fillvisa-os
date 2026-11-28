@@ -1,0 +1,8 @@
+---
+permalink: false
+pagination:
+  data: applicationLocales
+  size: 1
+  alias: version
+---
+{{ version.applicationData | jsonLd | safe }}

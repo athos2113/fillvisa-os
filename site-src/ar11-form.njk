@@ -1,0 +1,17 @@
+---
+pagination:
+  data: ar11FormLocales
+  size: 1
+  alias: version
+permalink: "{{ version.output }}"
+---
+{% set locale = version.locale %}
+{% set copy = version.copy %}
+{% set landing = version.landing %}
+{% set rootPath = version.rootPath %}
+{% set homePath = version.homePath %}
+{% set catalogPath = version.catalogPath %}
+{% set englishPath = rootPath + 'form/ar-11/form.html' %}
+{% set spanishPath = rootPath + 'es/form/ar-11/form.html' %}
+{% set formCopy = version.formCopy %}
+{% include "ar11-form.njk" %}

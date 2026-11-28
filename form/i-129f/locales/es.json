@@ -826,5 +826,14 @@
   "copy.extra_824": "Borrar",
   "copy.extra_825": "Vista previa y descarga ✅",
   "copy.extra_826": "No se pudieron leer las respuestas guardadas. Vuelva a esta sección:",
-  "copy.extra_827": "Correo electrónico"
+  "copy.extra_827": "Correo electrónico",
+  "meta.title.info-about-you": "Información personal | I-129F | Fillvisa",
+  "meta.title.beneficiary-info": "Información sobre su beneficiario | I-129F | Fillvisa",
+  "meta.title.other-info": "Otra información | I-129F | Fillvisa",
+  "meta.title.bio-info": "Información biográfica | I-129F | Fillvisa",
+  "meta.title.petitioner-info": "Información de contacto, certificación y firma del peticionario | I-129F | Fillvisa",
+  "meta.title.interpreter-info": "Información de contacto, certificación y firma del intérprete | I-129F | Fillvisa",
+  "meta.title.preparer-info": "Información de contacto, declaración y firma del preparador | I-129F | Fillvisa",
+  "meta.title.download": "Vista previa y descarga | I-129F | Fillvisa",
+  "meta.description": "Complete la petición I-129F en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

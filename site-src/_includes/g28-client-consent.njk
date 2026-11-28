@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.client-consent'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.client-consent'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.client-consent'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/g-28/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/g-28/client-consent.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/g-28/client-consent.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.preview_download'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.download'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<section>
+<nav aria-label="breadcrumb" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.g_28_form'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.client_consent_and_signature'] }}</li>
+</ol>
+</nav>
+</section>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="Section">
+<option data-page="1" value="info-attorney.html">{{ formCopy['copy.part_1_attorney_or_accredited_representative'] }}</option>
+<option data-page="2" value="info-eligibility.html">{{ formCopy['copy.part_2_eligibility_information'] }}</option>
+<option data-page="3" value="notice.html">{{ formCopy['copy.part_3_notice_of_appearance'] }}</option>
+<option data-page="4" selected="" value="client-consent.html">{{ formCopy['copy.part_4_client_consent_and_signature'] }}</option>
+<option data-page="5" value="sign-attorney.html">{{ formCopy['copy.part_5_attorney_or_representative_signature'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.preview_download'] }}">
+<option value="download.html">{{ formCopy['copy.download'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.part_4_client_s_consent_to_representation_and_signature'] }}</h2>
+<h4 class="mt-4">{{ formCopy['copy.consent_to_representation_and_release_of_information'] }}</h4>
+<p class="mb-5">{{ formCopy['copy.i_have_requested_the_representation_of_and_consented_to_being_represented_by_the_attorney_or_accredi'] }}</p>
+<h4>{{ formCopy['copy.options_regarding_receipt_of_uscis_notices_and_documents'] }}</h4>
+<p>{{ formCopy['copy.uscis_will_send_notices_to_both_a_represented_party_the_client_and_his_her_or_its_attorney_or_accred'] }}</p>
+<p class="mb-4">{{ formCopy['copy.if_you_want_to_have_notices_and_or_secure_identity_documents_sent_to_your_attorney_or_accredited_rep'] }}</p>
+<div class="mb-4">
+<div class="form-check mb-3">
+<input class="form-check-input" id="request_original" type="checkbox"/>
+<label class="form-check-label" for="request_original">
+<strong>1.a.</strong>{{ formCopy['copy.i_request_that_uscis_send_original_notices_on_an_application_or_petition_to_the_business_address_of_'] }}</label>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="request_secure" type="checkbox"/>
+<label class="form-check-label" for="request_secure">
+<strong>1.b.</strong>{{ formCopy['copy.i_request_that_uscis_send_any_secure_identity_document_permanent_resident_card_employment_authorizat'] }}</label>
+</div>
+<p class="mb-3"><strong>{{ formCopy['copy.note'] }}</strong>{{ formCopy['copy.if_your_notice_contains_form_i_94_arrival_departure_record_uscis_will_send_the_notice_to_the_u_s_bus'] }}</p>
+<div class="form-check">
+<input class="form-check-input" id="request_i94" type="checkbox"/>
+<label class="form-check-label" for="request_i94">
+<strong>1.c.</strong>{{ formCopy['copy.i_request_that_uscis_send_my_notice_containing_form_i_94_to_me_at_my_u_s_mailing_address'] }}</label>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.signature_of_client_or_authorized_signatory_for_an_entity'] }}</h4>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.2_a_signature_of_client_or_authorized_signatory_for_an_entity'] }}</label>
+<input id="client_sign" type="hidden"/>
+<div class="alert alert-primary mb-4" role="alert">{{ formCopy['copy.note_use_your_finger_or_mouse_to_draw_your_signature'] }}<br/><br/>{{ formCopy['copy.don_t_want_to_sign_now_no_worries_leave_it_blank_and_sign_the_pdf_on_paper_or_digitally_later'] }}</div>
+<canvas class="sign-pad w-100" height="180" id="clientSignCanvas" style="max-width: 700px; background: white; border: 2px dashed #6c757d; display: block; touch-action: none;" width="700"></canvas>
+<button class="btn btn-warning mt-3" id="clearClientSignBtn" type="button">{{ formCopy['clearClientSignBtn'] }}</button>
+</div>
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center">
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()" type="button">{{ formCopy['copy.submit'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="sign-attorney.html">{{ formCopy['copy.next_part_5_attorney_or_representative_signature'] }}</a>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">Something not right?</span>
+        !
+    </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}form/g-28/maps/client-consent-map.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const currentPage = window.location.pathname.split("/").pop();
+
+            document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+                const href = link.getAttribute("href");
+
+                if (href === currentPage) {
+                    document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove("active"));
+                    link.classList.add("active");
+                    link.scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+                }
+            });
+        });
+    </script>
+<script>
+        // === 1. Setup Autosave Toast ===
+        const autosaveToast = document.createElement("div");
+        autosaveToast.id = "autosave-toast";
+        autosaveToast.style.cssText =
+            "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+        autosaveToast.innerText = "\u2705 Autosaved";
+        document.body.appendChild(autosaveToast);
+
+        function showAutosaveToast() {
+            autosaveToast.style.display = "block";
+            setTimeout(() => {
+                autosaveToast.style.display = "none";
+            }, 1500);
+        }
+
+        const canvas = document.getElementById("clientSignCanvas");
+        const ctx = canvas.getContext("2d");
+        const clientSignInput = document.getElementById("client_sign");
+        let drawing = false;
+        let hasDrawn = false;
+        let prevX = 0;
+        let prevY = 0;
+        let signatureBuffer = null;
+
+        function getPos(e) {
+            const rect = canvas.getBoundingClientRect();
+            const scaleX = canvas.width / rect.width;
+            const scaleY = canvas.height / rect.height;
+
+            if (e.touches && e.touches.length > 0) {
+                return {
+                    x: (e.touches[0].clientX - rect.left) * scaleX,
+                    y: (e.touches[0].clientY - rect.top) * scaleY
+                };
+            }
+
+            return {
+                x: (e.clientX - rect.left) * scaleX,
+                y: (e.clientY - rect.top) * scaleY
+            };
+        }
+
+        function startDrawing(e) {
+            drawing = true;
+            const pos = getPos(e);
+            prevX = pos.x;
+            prevY = pos.y;
+        }
+
+        function draw(e) {
+            if (!drawing) return;
+
+            e.preventDefault();
+
+            const pos = getPos(e);
+
+            ctx.lineWidth = 4;
+            ctx.lineCap = "round";
+            ctx.strokeStyle = "#000";
+
+            ctx.beginPath();
+            ctx.moveTo(prevX, prevY);
+            ctx.lineTo(pos.x, pos.y);
+            ctx.stroke();
+
+            prevX = pos.x;
+            prevY = pos.y;
+            hasDrawn = true;
+        }
+
+        function markPageDirty() {
+            if (isRestoring) return;
+
+            localStorage.setItem("g28Valid-4", "false");
+            updateSidebarStatus();
+            updateMobileNavStatus();
+        }
+
+        function saveSignature() {
+            signatureBuffer = canvas.toDataURL("image/png");
+            clientSignInput.value = signatureBuffer;
+            markPageDirty();
+            saveFormToLocalStorage();
+            validateFieldById("client_sign");
+        }
+
+        function stopDrawing() {
+            if (!drawing) return;
+
+            drawing = false;
+            if (hasDrawn) {
+                saveSignature();
+            }
+        }
+
+        canvas.addEventListener("mousedown", startDrawing);
+        canvas.addEventListener("mousemove", draw);
+        canvas.addEventListener("mouseup", stopDrawing);
+        canvas.addEventListener("mouseleave", stopDrawing);
+
+        canvas.addEventListener("touchstart", startDrawing);
+        canvas.addEventListener("touchmove", draw);
+        canvas.addEventListener("touchend", stopDrawing);
+        canvas.addEventListener("touchcancel", stopDrawing);
+
+        document.getElementById("clearClientSignBtn").addEventListener("click", () => {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            signatureBuffer = null;
+            clientSignInput.value = "";
+            hasDrawn = false;
+            markPageDirty();
+            saveFormToLocalStorage();
+            validateFieldById("client_sign");
+        });
+
+        // === 2. Form Data Handling ===
+        function getFormData() {
+            return {
+                request_original: document.getElementById("request_original").checked,
+                request_secure: document.getElementById("request_secure").checked,
+                request_i94: document.getElementById("request_i94").checked,
+                client_sign: signatureBuffer === null ? "" : signatureBuffer || clientSignInput.value || lastSavedData.client_sign || ""
+            };
+        }
+
+        let lastSavedData = {};
+        let isRestoring = false;
+        let pageLoaded = false;
+
+        // === 3. Save to localStorage if data changed ===
+        function saveFormToLocalStorage() {
+            const currentData = getFormData();
+
+            const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+            if (!hasChanged) return;
+
+            localStorage.setItem("g28-4", JSON.stringify(currentData));
+            lastSavedData = currentData;
+            showAutosaveToast();
+        }
+
+        // === 4. Load saved data from localStorage ===
+        function loadFormFromLocalStorage() {
+            const saved = JSON.parse(localStorage.getItem("g28-4") || "null");
+            if (!saved) {
+                pageLoaded = true;
+                updateSidebarStatus();
+                updateMobileNavStatus();
+                return;
+            }
+
+            isRestoring = true;
+
+            document.getElementById("request_original").checked = !!saved.request_original;
+            document.getElementById("request_secure").checked = !!saved.request_secure;
+            document.getElementById("request_i94").checked = !!saved.request_i94;
+
+            signatureBuffer = saved.client_sign || "";
+            clientSignInput.value = signatureBuffer;
+
+            if (signatureBuffer) {
+                const img = new Image();
+                img.onload = () => {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                };
+                img.src = signatureBuffer;
+            }
+
+            lastSavedData = saved;
+
+            isRestoring = false;
+            pageLoaded = true;
+
+            updateSidebarStatus();
+            updateMobileNavStatus();
+        }
+
+        function validateFieldById(fieldId) {
+            const config = fields.find(f => f.id === fieldId);
+            if (!config) return "";
+
+            const el = document.getElementById(fieldId);
+            if (!el) return "";
+
+            const value = el.value.trim();
+
+            if (config.condition && !config.condition()) {
+                el.classList.remove("is-invalid", "is-valid");
+                return "";
+            }
+
+            let isValid;
+            if (!config.required && value === "") {
+                isValid = true;
+            } else {
+                isValid = config.validate(value);
+            }
+
+            if (!isValid) {
+                el.classList.remove("is-valid");
+                el.classList.add("is-invalid");
+                return window.FillvisaI18n?.t(config.message || "This field is invalid.") ?? (config.message || "This field is invalid.");
+            }
+
+            el.classList.remove("is-invalid");
+            el.classList.add("is-valid");
+            return "";
+        }
+
+        // === 5. Debounced Input Listener ===
+        let debounceTimer;
+
+        document.querySelectorAll("input, select, textarea").forEach(el => {
+
+            // === Live validation on input ===
+            el.addEventListener("input", () => {
+                runLiveValidation(el);
+
+                localStorage.setItem("g28Valid-4", "false");
+
+                // Debounced save
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus();
+                    updateMobileNavStatus();
+                }, 700);
+            });
+
+            // === Autosave + validation on change ===
+            el.addEventListener("change", () => {
+                localStorage.setItem("g28Valid-4", "false");
+
+                runLiveValidation(el);
+
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus();
+                    updateMobileNavStatus();
+                }, 700);
+            });
+        });
+
+        // === 6. Load on Page Ready ===
+        window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+
+        function runLiveValidation(el) {
+            validateFieldById(el.id);
+
+            if (el.id === "client_sign") {
+                validateFieldById("client_sign");
+            }
+        }
+
+        function submitForm() {
+            const errors = [];
+
+            // Validate all fields based on config
+            fields.forEach(f => {
+                const error = validateFieldById(f.id);
+                if (error) errors.push(error);
+            });
+
+            // If any errors, block submission
+            if (errors.length > 0) {
+                alert((window.FillvisaI18n?.t("Please fix the following issues:") ?? "Please fix the following issues:") + "\n\n" + errors.join("\n"));
+                return;
+            }
+
+            // === Form is correct ===
+            saveFormToLocalStorage();
+            localStorage.setItem("g28Valid-4", "true");
+            alert(window.FillvisaI18n?.t("\u2705 Form validated successfully.") ?? "\u2705 Form validated successfully.");
+            updateSidebarStatus()
+            updateMobileNavStatus();
+        }
+    </script>
+<script>
+        function updateSidebarStatus() {
+            document.querySelectorAll("[data-page]").forEach((el) => {
+                const page = el.getAttribute("data-page");
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+
+                // Remove existing checkmark
+                el.textContent = el.textContent.replace(" \u2705", "");
+
+                if (isValid) {
+                    el.textContent += " \u2705";
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+    </script>
+<script>
+        function updateMobileNavStatus() {
+            const select = document.getElementById("pageSelect");
+
+            if (!select) return;
+
+            Array.from(select.options).forEach(option => {
+                const page = option.dataset.page;
+                if (!page) return;
+
+                // Remove existing checkmark
+                option.textContent = option.textContent.replace(" \u2705", "");
+
+                const isValid = localStorage.getItem(`g28Valid-${page}`) === "true";
+                if (isValid) {
+                    option.textContent += " \u2705";
+                }
+            });
+        }
+    </script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href]');
+  if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

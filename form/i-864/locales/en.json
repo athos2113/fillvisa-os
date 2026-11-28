@@ -793,5 +793,17 @@
   "copy.extra_791": "Part 7 should be completed if assets are needed to qualify.",
   "copy.extra_792": "✅ Part 7 marked complete because it can be skipped.",
   "copy.extra_793": "Add Additional Information",
-  "copy.extra_794": "Aug 24, 2026"
+  "copy.extra_794": "Aug 24, 2026",
+  "meta.title.affidavit-support": "Form I-864 - Part 1: Basis For Filing Affidavit of Support | Fillvisa",
+  "meta.title.sponsor-info": "Form I-864 - Part 2: Information About You (Sponsor) | Fillvisa",
+  "meta.title.principal-immigrant-info": "Form I-864 - Part 3: Information About the Principal Immigrant | Fillvisa",
+  "meta.title.sponsor-immigrant-info": "Form I-864 - Part 4: Information About the Immigrants You Are Sponsoring | Fillvisa",
+  "meta.title.household-size": "Form I-864 - Part 5: Sponsor's Household Size | Fillvisa",
+  "meta.title.income": "Form I-864 - Part 6: Sponsor's Employment and Income | Fillvisa",
+  "meta.title.asset-supplement": "Form I-864 - Part 7: Use of Assets to Supplement Income | Fillvisa",
+  "meta.title.sponsor-signature": "Form I-864 - Part 8: Sponsor's Certification | Fillvisa",
+  "meta.title.interpreter-info": "Form I-864 - Part 9: Interpreter's Info | Fillvisa",
+  "meta.title.preparer-info": "Form I-864 - Part 10: Preparer's Info | Fillvisa",
+  "meta.title.download": "Download Your Form I-864 PDF | Fillvisa",
+  "meta.description": "Complete Form I-864 in your browser, then review and download the USCIS PDF."
 }

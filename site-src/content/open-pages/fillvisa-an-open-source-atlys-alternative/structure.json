@@ -1,0 +1,54 @@
+{
+  "faq": [
+    {
+      "questionKey": "text_172",
+      "answerKey": "text_173"
+    },
+    {
+      "questionKey": "text_174",
+      "answerKey": "text_175"
+    },
+    {
+      "questionKey": "text_176",
+      "answerKey": "text_177"
+    },
+    {
+      "questionKey": "text_178",
+      "answerKey": "text_179"
+    },
+    {
+      "questionKey": "text_180",
+      "answerKey": "text_181"
+    },
+    {
+      "questionKey": "text_182",
+      "answerKey": "text_183"
+    },
+    {
+      "questionKey": "text_184",
+      "answerKey": "text_185"
+    },
+    {
+      "questionKey": "text_186",
+      "answerKey": "text_187"
+    },
+    {
+      "questionKey": "text_188",
+      "answerKey": "text_189"
+    },
+    {
+      "questionKey": "text_190",
+      "answerKey": "text_191"
+    },
+    {
+      "questionKey": "text_192",
+      "answerKey": "text_193"
+    },
+    {
+      "questionKey": "text_194",
+      "answerKey": "text_195"
+    }
+  ],
+  "reviewed": "2026-10-29",
+  "name": "Atlys"
+}

@@ -1,6 +1,6 @@
 // utils.js
 
-window.FILLVISA_OS_CURRENT_VERSION = "1.8.0";
+window.FILLVISA_OS_CURRENT_VERSION = "2.0.0";
 window.REPO_NAME = "fillvisa-os";
 
 const fillvisaOsUtilsScriptUrl = document.currentScript?.src || "";
@@ -27,7 +27,7 @@ function displayFillvisaOsFooterVersion() {
   document.querySelectorAll("footer .col-lg-3.col-12 .me-7").forEach(footerColumn => {
     const heading = footerColumn.querySelector("h4");
     const description = Array.from(footerColumn.querySelectorAll("p")).find(paragraph =>
-      paragraph.textContent.includes("privacy-first tools")
+      paragraph.textContent.includes("privacy-first tools") || paragraph.closest("[data-os-brand]")
     );
 
     if (!heading || heading.textContent.trim() !== "Fillvisa" || !description) return;

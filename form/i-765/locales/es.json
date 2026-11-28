@@ -597,5 +597,12 @@
   "copy.runtime_595": "Asistencia guiada opcional",
   "copy.runtime_596": "Explorar SimpleCitizen",
   "copy.runtime_597": "Utilice el código FILLVISA para obtener un 10 % de descuento.",
-  "copy.runtime_598": "Fillvisa sigue siendo gratuito."
+  "copy.runtime_598": "Fillvisa sigue siendo gratuito.",
+  "meta.title.reason": "Motivo de la solicitud | I-765 | Fillvisa",
+  "meta.title.info-about-you": "Información personal | I-765 | Fillvisa",
+  "meta.title.applicant-info": "Declaración del solicitante | I-765 | Fillvisa",
+  "meta.title.interpreter-info": "Información del intérprete | I-765 | Fillvisa",
+  "meta.title.preparer-info": "Información del preparador | I-765 | Fillvisa",
+  "meta.title.download": "Descargar PDF | I-765 | Fillvisa",
+  "meta.description": "Complete el formulario I-765 en español en su navegador; después revise y descargue el PDF de USCIS en inglés."
 }

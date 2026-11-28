@@ -1,0 +1,9 @@
+<div class="dropdown language-switcher d-inline-block">
+  <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="{{ 'Seleccionar idioma' if locale == 'es' else 'Select language' }}">
+    {{ 'Español' if locale == 'es' else 'English' }}
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item{% if locale == 'en' %} active{% endif %}" href="{{ englishPath }}" lang="en" hreflang="en"{% if locale == 'en' %} aria-current="page"{% endif %}>English</a></li>
+    <li><a class="dropdown-item{% if locale == 'es' %} active{% endif %}" href="{{ spanishPath }}" lang="es" hreflang="es"{% if locale == 'es' %} aria-current="page"{% endif %}>Español</a></li>
+  </ul>
+</div>

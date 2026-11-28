@@ -1,0 +1,17 @@
+---
+pagination:
+  data: n400FormLocales
+  size: 1
+  alias: version
+permalink: "{{ version.output }}"
+---
+{% set locale = version.locale %}
+{% set copy = version.copy %}
+{% set landing = version.landing %}
+{% set rootPath = version.rootPath %}
+{% set homePath = version.homePath %}
+{% set catalogPath = version.catalogPath %}
+{% set englishPath = rootPath + 'form/n-400/' + version.filename %}
+{% set spanishPath = rootPath + 'es/form/n-400/' + version.filename %}
+{% set formCopy = version.formCopy %}
+{% include version.templatePath %}

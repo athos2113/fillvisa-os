@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.op'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="noindex, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.op'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.op'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link href="{{ version.canonical }}" rel="canonical"/><link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-129/op.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-129/op.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body data-page="op">
+
+{% include "header.njk" %}
+<main class="container py-5">
+<nav aria-label="breadcrumb" class="mb-4"><ol class="breadcrumb mb-0"><li class="breadcrumb-item"><a href="index.html">{{ formCopy['ui.form_i_129'] }}</a></li><li aria-current="page" class="breadcrumb-item active">{{ formCopy['ui.questionnaire'] }}</li></ol></nav>
+<div class="alert alert-warning" hidden="" id="storageNotice" role="alert">{{ formCopy['ui.browser_storage_is_unavailable_or_the_saved_setup_could_not_be_read_enable_storage_to_save_and_continue'] }}</div>
+<div class="row g-4">
+<aside class="col-lg-4 col-xl-3">
+<div class="card p-3">
+<h2 class="h5">{{ formCopy['ui.your_petition'] }}</h2>
+<p class="small text-body-secondary" id="routeLabel"></p>
+<nav aria-label="{{ formCopy['ui.reference.1'] }}" class="list-group list-group-flush" id="sectionNav"></nav>
+</div>
+</aside>
+<div class="col-lg-8 col-xl-9">
+<div class="card p-4 p-md-5">
+<p class="text-primary small mb-2" id="stepLabel"></p>
+<h1 class="h2">{{ formCopy['nav.op.0'] }}</h1>
+<p class="small text-body-secondary">{{ formCopy['nav.op.1'] }}</p>
+<div id="content"></div>
+<div class="d-flex justify-content-between gap-3 mt-4 border-top pt-4">
+<a class="btn btn-outline-secondary" href="setup.html" id="previous">{{ formCopy['ui.previous'] }}</a>
+<a class="btn btn-primary" href="setup.html" id="next">{{ formCopy['ui.next'] }}</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/js/catchError.js?v=20261127-i18n-1"></script>
+<script src="{{ rootPath }}form/i-129/workflow.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/base-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/e-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/trade-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/h-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/hdata-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/l-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/op-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/q-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/r-map.js"></script>
+<script src="{{ rootPath }}form/i-129/maps/attachment-map.js"></script>
+<script src="{{ rootPath }}form/i-129/base-form.js"></script>
+<script src="{{ rootPath }}form/i-129/questionnaire.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-129/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}"></script>
+</body>
+</html>

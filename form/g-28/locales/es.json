@@ -205,5 +205,12 @@
   "copy.optional_guided_support": "Asistencia opcional",
   "copy.explore_simplecitizen": "Explorar SimpleCitizen",
   "copy.use_code_fillvisa_for_10_off": "Use el código FILLVISA para obtener un 10 % de descuento.",
-  "copy.fillvisa_remains_free_to_use": "Fillvisa sigue siendo gratuito."
+  "copy.fillvisa_remains_free_to_use": "Fillvisa sigue siendo gratuito.",
+  "meta.title.info-attorney": "G-28: Información del representante | Fillvisa",
+  "meta.title.info-eligibility": "G-28: Elegibilidad del representante | Fillvisa",
+  "meta.title.notice": "G-28: Notificación de comparecencia | Fillvisa",
+  "meta.title.client-consent": "G-28: Consentimiento del cliente | Fillvisa",
+  "meta.title.sign-attorney": "G-28: Firma del representante | Fillvisa",
+  "meta.title.download": "G-28: Descargar PDF | Fillvisa",
+  "meta.description": "Complete las secciones del G-28 en español y prepare el PDF de USCIS en inglés para revisarlo."
 }

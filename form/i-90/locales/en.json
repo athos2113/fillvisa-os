@@ -663,5 +663,14 @@
   "copy.shared_616_complete": "Part 8 ✅",
   "copy.shared_632_complete": "Part 5. ✅",
   "copy.pdf_edition_date": "Jan 20, 2025",
-  "copy.pdf_ready": "✅ All sections completed. Preview your PDF before downloading."
+  "copy.pdf_ready": "✅ All sections completed. Preview your PDF before downloading.",
+  "meta.title.info-about-you": "Form I-90 – Page 1: Information About You | Fillvisa",
+  "meta.title.application-type": "Form I-90 – Page 2: Application Type | Fillvisa",
+  "meta.title.processing-info": "Form I-90 – Page 3: Processing Information | Fillvisa",
+  "meta.title.disabilities": "Form I-90 – Page 4: Disabilities & Impairments Information | Fillvisa",
+  "meta.title.applicant-info": "Form I-90 – Page 5: Applicant’s Information | Fillvisa",
+  "meta.title.interpreter-info": "Form I-90: Page 6: Interpreter's Information | Fillvisa",
+  "meta.title.preparer-info": "Form I-90 – Page 7: Preparer’s Information | Fillvisa",
+  "meta.title.download": "Form I-90 – Page 8: Download Your Completed Form | Fillvisa",
+  "meta.description": "Complete the I-90 sections in your browser and prepare the USCIS PDF for review."
 }

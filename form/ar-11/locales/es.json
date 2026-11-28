@@ -124,5 +124,8 @@
   "copy.referral_free": "Fillvisa sigue siendo gratuito.",
   "copy.referral_ready": "¿No sabe si está listo para presentarlo?",
   "copy.referral_preview": "Revise el PDF gratis en Fillvisa. Si busca asistencia antes de enviarlo, los paquetes de SimpleCitizen incluyen revisión por un abogado a través de su plataforma.",
-  "language_label": "Seleccionar idioma"
+  "language_label": "Seleccionar idioma",
+  "meta.title": "Completar el formulario AR-11 en español | Fillvisa",
+  "meta.description": "Complete el formulario AR-11 de USCIS en español y descargue el PDF en inglés para revisarlo.",
+  "copy.submit_pdf": "Preparar PDF"
 }

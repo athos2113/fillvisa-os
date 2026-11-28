@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+
+<title>{{ formCopy['meta.title.processing-info'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+
+<meta content="{{ formCopy['meta.title.processing-info'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+
+
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.processing-info'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+
+
+<link href="{{ version.canonical }}" rel="canonical"/>
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-140/processing-info.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-140/processing-info.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+
+{% include "header.njk" %}
+<main>
+
+<div class="container-fluid">
+<div class="row">
+
+<nav class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-filling.html" id="nav-personal-1">{{ formCopy['nav-personal-1'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="2" href="petition-type.html" id="nav-personal-2">{{ formCopy['nav-personal-2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="info-person.html" id="nav-personal-2">{{ formCopy['copy.unique_2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="processing-info.html" id="nav-personal-2">{{ formCopy['copy.unique_3'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="info-petitioner.html" id="nav-personal-2">{{ formCopy['copy.unique_4'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="info-employment.html" id="nav-personal-2">{{ formCopy['copy.unique_5'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="info-spouse-children.html" id="nav-personal-2">{{ formCopy['copy.unique_6'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="8" href="petitioner-info.html" id="nav-personal-2">{{ formCopy['copy.unique_7'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="9" href="interpreter-info.html" id="nav-personal-2">{{ formCopy['copy.unique_8'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="10" href="preparer-info.html" id="nav-personal-2">{{ formCopy['copy.unique_9'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.text_10'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" href="download.html">{{ formCopy['copy.text_11'] }}</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<main class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+
+<section class="">
+<nav aria-label="{{ formCopy['copy.text_12'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_13'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_334'] }}</li>
+</ol>
+</nav>
+</section>
+
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.shared_691'] }}">
+<option data-page="1" value="info-filling.html">{{ formCopy['nav-personal-1'] }}</option>
+<option data-page="2" value="petition-type.html">{{ formCopy['nav-personal-2'] }}</option>
+<option data-page="3" value="info-person.html">{{ formCopy['copy.unique_2'] }}</option>
+<option data-page="4" selected="" value="processing-info.html">{{ formCopy['copy.unique_3'] }}</option>
+<option data-page="5" value="info-petitioner.html">{{ formCopy['copy.unique_4'] }}</option>
+<option data-page="6" value="info-employment.html">{{ formCopy['copy.unique_5'] }}</option>
+<option data-page="7" value="info-spouse-children.html">{{ formCopy['copy.unique_6'] }}</option>
+<option data-page="8" value="petitioner-info.html">{{ formCopy['copy.unique_7'] }}</option>
+<option data-page="9" value="interpreter-info.html">{{ formCopy['copy.unique_8'] }}</option>
+<option data-page="10" value="preparer-info.html">{{ formCopy['copy.unique_9'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.text_10'] }}">
+<option value="download.html">{{ formCopy['copy.text_11'] }}</option>
+</optgroup>
+</select>
+</div>
+<h2>{{ formCopy['copy.text_335'] }}</h2>
+<p class="mb-4">{{ formCopy['copy.text_336'] }}<strong>{{ formCopy['copy.text_337'] }}</strong>
+</p>
+<div class="form-check mb-3">
+<input class="form-check-input" id="processing_visa_abroad" name="processing_type" type="radio" value="visa_abroad"/>
+<label class="form-check-label" for="processing_visa_abroad">{{ formCopy['processing_visa_abroad'] }}</label>
+</div>
+<div class="d-none ms-md-4" id="visaAbroadBlock">
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_339'] }}</label>
+<input class="form-control" id="processing_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_340'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.text_341'] }}</label>
+<input class="form-control" id="processing_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_342'] }}</div>
+</div>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="processing_adjustment_status" name="processing_type" type="radio" value="adjustment_status"/>
+<label class="form-check-label" for="processing_adjustment_status">{{ formCopy['processing_adjustment_status'] }}</label>
+</div>
+<div class="d-none ms-md-4" id="adjustmentStatusBlock">
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.text_344'] }}</label>
+<input class="form-control" id="processing_residence_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_345'] }}</div>
+</div>
+</div>
+<p class="mb-4">{{ formCopy['copy.text_346'] }}</p>
+<h4 class="mt-4">{{ formCopy['copy.text_347'] }}</h4>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_348'] }}</label>
+<input class="form-control" id="processing_foreign_street" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.text_349'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="processing_foreign_apt" name="processing_foreign_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="processing_foreign_apt">{{ formCopy['worksite_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="processing_foreign_ste" name="processing_foreign_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="processing_foreign_ste">{{ formCopy['worksite_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="processing_foreign_flr" name="processing_foreign_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="processing_foreign_flr">{{ formCopy['worksite_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_72'] }}</label>
+<input class="form-control" id="processing_foreign_number" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_350'] }}</label>
+<input class="form-control" id="processing_foreign_city" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_351'] }}</label>
+<input class="form-control" id="processing_foreign_province" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_352'] }}</label>
+<input class="form-control" id="processing_foreign_postal" type="text"/>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.text_353'] }}</label>
+<input class="form-control" id="processing_foreign_country" type="text"/>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.text_354'] }}</h4>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.text_355'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="native_alphabet_yes" name="native_alphabet" type="radio" value="yes"/>
+<label class="form-check-label" for="native_alphabet_yes">{{ formCopy['fulltime_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="native_alphabet_no" name="native_alphabet" type="radio" value="no"/>
+<label class="form-check-label" for="native_alphabet_no">{{ formCopy['fulltime_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none" id="nativeAlphabetBlock">
+<p class="mb-4">{{ formCopy['copy.text_356'] }}</p>
+<h4 class="mt-4">{{ formCopy['copy.text_357'] }}</h4>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_358'] }}</label>
+<input class="form-control" id="processing_lastname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_359'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_360'] }}</label>
+<input class="form-control" id="processing_firstname" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_361'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.text_362'] }}</label>
+<input class="form-control" id="processing_middlename" type="text"/>
+</div>
+<h4 class="mt-4">{{ formCopy['copy.text_146'] }}</h4>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_363'] }}</label>
+<input class="form-control" id="processing_mailing_incare_of_name" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_364'] }}</label>
+<input class="form-control" id="processing_mailing_street" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_365'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label d-block">{{ formCopy['copy.text_366'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="processing_mailing_apt" name="processing_mailing_unit" type="radio" value="apt"/>
+<label class="form-check-label" for="processing_mailing_apt">{{ formCopy['worksite_apt'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="processing_mailing_ste" name="processing_mailing_unit" type="radio" value="ste"/>
+<label class="form-check-label" for="processing_mailing_ste">{{ formCopy['worksite_ste'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="processing_mailing_flr" name="processing_mailing_unit" type="radio" value="flr"/>
+<label class="form-check-label" for="processing_mailing_flr">{{ formCopy['worksite_flr'] }}</label>
+</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_72'] }}</label>
+<input class="form-control" id="processing_mailing_number" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_367'] }}</label>
+<input class="form-control" id="processing_mailing_city" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_368'] }}</div>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_369'] }}</label>
+<input class="form-control" id="processing_mailing_province" type="text"/>
+</div>
+<div class="mb-3">
+<label class="form-label">{{ formCopy['copy.text_370'] }}</label>
+<input class="form-control" id="processing_mailing_postal" type="text"/>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.text_371'] }}</label>
+<input class="form-control" id="processing_mailing_country" type="text"/>
+<div class="invalid-feedback">{{ formCopy['copy.text_372'] }}</div>
+</div>
+</div>
+<h4 class="mt-5">{{ formCopy['copy.text_373'] }}</h4>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.text_374'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="filing_other_yes" name="filing_other" type="radio" value="yes"/>
+<label class="form-check-label" for="filing_other_yes">{{ formCopy['fulltime_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="filing_other_no" name="filing_other" type="radio" value="no"/>
+<label class="form-check-label" for="filing_other_no">{{ formCopy['fulltime_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none ms-md-4" id="filingOtherBlock">
+<label class="form-label d-block">{{ formCopy['copy.text_375'] }}</label>
+<div class="form-check mb-2">
+<input class="form-check-input" id="filing_other_485" type="checkbox"/>
+<label class="form-check-label" for="filing_other_485">{{ formCopy['filing_other_485'] }}</label>
+</div>
+<div class="form-check mb-2">
+<input class="form-check-input" id="filing_other_131" type="checkbox"/>
+<label class="form-check-label" for="filing_other_131">{{ formCopy['filing_other_131'] }}</label>
+</div>
+<div class="form-check mb-2">
+<input class="form-check-input" id="filing_other_765" type="checkbox"/>
+<label class="form-check-label" for="filing_other_765">{{ formCopy['filing_other_765'] }}</label>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="filing_other_other" type="checkbox"/>
+<label class="form-check-label" for="filing_other_other">{{ formCopy['filing_other_other'] }}</label>
+</div>
+<div class="mb-4">
+<label class="form-label">{{ formCopy['copy.text_380'] }}</label>
+<textarea class="form-control" id="filing_other_details" placeholder="{{ formCopy['copy.text_381'] }}" rows="4"></textarea>
+<div class="invalid-feedback">{{ formCopy['copy.text_382'] }}</div>
+</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.text_383'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="person_removal_yes" name="person_removal" type="radio" value="yes"/>
+<label class="form-check-label" for="person_removal_yes">{{ formCopy['fulltime_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="person_removal_no" name="person_removal" type="radio" value="no"/>
+<label class="form-check-label" for="person_removal_no">{{ formCopy['fulltime_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none mb-4 ms-md-4" id="personRemovalDetailsBlock">
+<label class="form-label">{{ formCopy['copy.text_384'] }}</label>
+<textarea class="form-control" id="person_removal_details" placeholder="{{ formCopy['copy.text_381'] }}" rows="4"></textarea>
+<div class="invalid-feedback">{{ formCopy['copy.text_382'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.text_385'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="visa_petition_yes" name="visa_petition" type="radio" value="yes"/>
+<label class="form-check-label" for="visa_petition_yes">{{ formCopy['fulltime_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="visa_petition_no" name="visa_petition" type="radio" value="no"/>
+<label class="form-check-label" for="visa_petition_no">{{ formCopy['fulltime_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none mb-4 ms-md-4" id="visaPetitionDetailsBlock">
+<label class="form-label">{{ formCopy['copy.text_386'] }}</label>
+<textarea class="form-control" id="visa_petition_details" placeholder="{{ formCopy['copy.text_381'] }}" rows="4"></textarea>
+<div class="invalid-feedback">{{ formCopy['copy.text_382'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.text_387'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="original_labor_yes" name="original_labor" type="radio" value="yes"/>
+<label class="form-check-label" for="original_labor_yes">{{ formCopy['fulltime_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="original_labor_no" name="original_labor" type="radio" value="no"/>
+<label class="form-check-label" for="original_labor_no">{{ formCopy['fulltime_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none mb-4 ms-md-4" id="originalLaborDetailsBlock">
+<label class="form-label">{{ formCopy['copy.text_388'] }}</label>
+<textarea class="form-control" id="original_labor_details" placeholder="{{ formCopy['copy.text_381'] }}" rows="4"></textarea>
+<div class="invalid-feedback">{{ formCopy['copy.text_382'] }}</div>
+</div>
+<div class="mb-4">
+<label class="form-label d-block">{{ formCopy['copy.text_389'] }}</label>
+<div class="d-flex gap-4 flex-wrap">
+<div class="form-check">
+<input class="form-check-input" id="dol_yes" name="dol" type="radio" value="yes"/>
+<label class="form-check-label" for="dol_yes">{{ formCopy['fulltime_yes'] }}</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="dol_no" name="dol" type="radio" value="no"/>
+<label class="form-check-label" for="dol_no">{{ formCopy['fulltime_no'] }}</label>
+</div>
+</div>
+</div>
+<div class="d-none mb-4 ms-md-4" id="dolDetailsBlock">
+<label class="form-label">{{ formCopy['copy.text_390'] }}</label>
+<textarea class="form-control" id="dol_details" placeholder="{{ formCopy['copy.text_381'] }}" rows="4"></textarea>
+<div class="invalid-feedback">{{ formCopy['copy.text_382'] }}</div>
+</div>
+
+<div class="form-section d-flex flex-column gap-4 justify-content-center align-items-center">
+<button class="btn btn-primary w-50 w-md-auto" onclick="submitForm()">{{ formCopy['copy.text_131'] }}</button>
+<a class="btn btn-outline-success w-50 w-md-auto" href="info-petitioner.html">{{ formCopy['copy.text_391'] }}</a>
+</div>
+</main>
+</div>
+</div>
+</main>
+<a class="floating-help rounded" href="https://tally.so/r/q45je8" target="_blank">
+<span class="label">{{ formCopy['copy.shared_542'] }}</span>
+        ❗
+    </a>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+
+<script src="{{ rootPath }}form/i-140/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+
+<script src="{{ rootPath }}form/i-140/maps/processing-info-map.js"></script>
+
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+
+<script>
+        const conditionalPairs = [
+            {
+                yes: "native_alphabet_yes",
+                no: "native_alphabet_no",
+                block: "nativeAlphabetBlock",
+                clear: [
+                    "processing_lastname",
+                    "processing_firstname",
+                    "processing_middlename",
+                    "processing_mailing_incare_of_name",
+                    "processing_mailing_street",
+                    "processing_mailing_apt",
+                    "processing_mailing_ste",
+                    "processing_mailing_flr",
+                    "processing_mailing_number",
+                    "processing_mailing_city",
+                    "processing_mailing_province",
+                    "processing_mailing_postal",
+                    "processing_mailing_country"
+                ]
+            },
+            {
+                yes: "filing_other_yes",
+                no: "filing_other_no",
+                block: "filingOtherBlock",
+                clear: [
+                    "filing_other_485",
+                    "filing_other_131",
+                    "filing_other_765",
+                    "filing_other_other",
+                    "filing_other_details"
+                ]
+            },
+            {
+                yes: "person_removal_yes",
+                no: "person_removal_no",
+                block: "personRemovalDetailsBlock",
+                clear: ["person_removal_details"]
+            },
+            {
+                yes: "visa_petition_yes",
+                no: "visa_petition_no",
+                block: "visaPetitionDetailsBlock",
+                clear: ["visa_petition_details"]
+            },
+            {
+                yes: "original_labor_yes",
+                no: "original_labor_no",
+                block: "originalLaborDetailsBlock",
+                clear: ["original_labor_details"]
+            },
+            {
+                yes: "dol_yes",
+                no: "dol_no",
+                block: "dolDetailsBlock",
+                clear: ["dol_details"]
+            }
+        ];
+
+        function clearConditionalFields(ids) {
+            ids.forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+
+                if (el.type === "checkbox" || el.type === "radio") {
+                    el.checked = false;
+                } else {
+                    el.value = "";
+                }
+                el.classList.remove("is-valid", "is-invalid");
+            });
+        }
+
+        function updateConditionalBlock(config) {
+            const shouldShow = document.getElementById(config.yes)?.checked;
+            document.getElementById(config.block)?.classList.toggle("d-none", !shouldShow);
+
+            if (!shouldShow) {
+                clearConditionalFields(config.clear);
+            }
+        }
+
+        function updateProcessingTypeBlocks() {
+            const visaAbroad = document.getElementById("processing_visa_abroad").checked;
+            const adjustmentStatus = document.getElementById("processing_adjustment_status").checked;
+
+            document.getElementById("visaAbroadBlock").classList.toggle("d-none", !visaAbroad);
+            document.getElementById("adjustmentStatusBlock").classList.toggle("d-none", !adjustmentStatus);
+
+            if (!visaAbroad) {
+                ["processing_city", "processing_country"].forEach(id => {
+                    const el = document.getElementById(id);
+                    el.value = "";
+                    el.classList.remove("is-valid", "is-invalid");
+                });
+            }
+
+            if (!adjustmentStatus) {
+                const country = document.getElementById("processing_residence_country");
+                country.value = "";
+                country.classList.remove("is-valid", "is-invalid");
+            }
+        }
+
+        ["processing_visa_abroad", "processing_adjustment_status"].forEach(id => {
+            document.getElementById(id).addEventListener("change", () => {
+                updateProcessingTypeBlocks();
+                saveFormToLocalStorage?.();
+                updateSidebarStatus?.();
+                updateMobileNavStatus?.();
+            });
+        });
+
+        conditionalPairs.forEach(config => {
+            [config.yes, config.no].forEach(id => {
+                document.getElementById(id).addEventListener("change", () => {
+                    updateConditionalBlock(config);
+                    saveFormToLocalStorage?.();
+                    updateSidebarStatus?.();
+                    updateMobileNavStatus?.();
+                });
+            });
+        });
+    </script>
+
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const currentPage = window.location.pathname.split("/").pop(); // e.g. "family.html"
+
+            document.querySelectorAll(".sidebar a.nav-link").forEach(link => {
+                const href = link.getAttribute("href");
+
+                if (href === currentPage) {
+                    // Clear any previous "active"
+                    document.querySelectorAll(".sidebar a.nav-link").forEach(l => l.classList.remove(
+                        "active"));
+
+                    // Set current page active
+                    link.classList.add("active");
+
+                    // Optional: Scroll to make it visible
+                    link.scrollIntoView({
+                        behavior: "smooth",
+                        block: "center"
+                    });
+                }
+            });
+        });
+    </script>
+<script>
+        // === 1. Setup Autosave Toast ===
+        const autosaveToast = document.createElement("div");
+        autosaveToast.id = "autosave-toast";
+        autosaveToast.style.cssText =
+            "display:none; position:fixed; bottom:30px; right:30px; background:#d1e7dd; color:#0f5132; padding:12px 20px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.15); z-index:1000;";
+        autosaveToast.innerText = "✅ Autosaved";
+        document.body.appendChild(autosaveToast);
+
+        function showAutosaveToast() {
+            autosaveToast.style.display = "block";
+            setTimeout(() => {
+                autosaveToast.style.display = "none";
+            }, 1500);
+        }
+
+        // === 2. Form Data Handling ===
+        function getFormData() {
+            return {
+
+                processing_visa_abroad: document.getElementById("processing_visa_abroad").checked,
+                processing_city: document.getElementById("processing_city").value,
+                processing_country: document.getElementById("processing_country").value,
+                processing_adjustment_status: document.getElementById("processing_adjustment_status").checked,
+                processing_residence_country: document.getElementById("processing_residence_country").value,
+
+                processing_foreign_street: document.getElementById("processing_foreign_street").value,
+                processing_foreign_apt: document.getElementById("processing_foreign_apt").checked,
+                processing_foreign_ste: document.getElementById("processing_foreign_ste").checked,
+                processing_foreign_flr: document.getElementById("processing_foreign_flr").checked,
+                processing_foreign_number: document.getElementById("processing_foreign_number").value,
+                processing_foreign_city: document.getElementById("processing_foreign_city").value,
+                processing_foreign_province: document.getElementById("processing_foreign_province").value,
+                processing_foreign_postal: document.getElementById("processing_foreign_postal").value,
+                processing_foreign_country: document.getElementById("processing_foreign_country").value,
+
+                native_alphabet_yes: document.getElementById("native_alphabet_yes").checked,
+                native_alphabet_no: document.getElementById("native_alphabet_no").checked,
+                processing_lastname: document.getElementById("processing_lastname").value,
+                processing_firstname: document.getElementById("processing_firstname").value,
+                processing_middlename: document.getElementById("processing_middlename").value,
+                processing_mailing_incare_of_name: document.getElementById("processing_mailing_incare_of_name").value,
+                processing_mailing_street: document.getElementById("processing_mailing_street").value,
+                processing_mailing_apt: document.getElementById("processing_mailing_apt").checked,
+                processing_mailing_ste: document.getElementById("processing_mailing_ste").checked,
+                processing_mailing_flr: document.getElementById("processing_mailing_flr").checked,
+                processing_mailing_number: document.getElementById("processing_mailing_number").value,
+                processing_mailing_city: document.getElementById("processing_mailing_city").value,
+                processing_mailing_province: document.getElementById("processing_mailing_province").value,
+                processing_mailing_postal: document.getElementById("processing_mailing_postal").value,
+                processing_mailing_country: document.getElementById("processing_mailing_country").value,
+
+                filing_other_yes: document.getElementById("filing_other_yes").checked,
+                filing_other_no: document.getElementById("filing_other_no").checked,
+                filing_other_485: document.getElementById("filing_other_485").checked,
+                filing_other_131: document.getElementById("filing_other_131").checked,
+                filing_other_765: document.getElementById("filing_other_765").checked,
+                filing_other_other: document.getElementById("filing_other_other").checked,
+                filing_other_details: document.getElementById("filing_other_details").value,
+                person_removal_yes: document.getElementById("person_removal_yes").checked,
+                person_removal_no: document.getElementById("person_removal_no").checked,
+                person_removal_details: document.getElementById("person_removal_details").value,
+                visa_petition_yes: document.getElementById("visa_petition_yes").checked,
+                visa_petition_no: document.getElementById("visa_petition_no").checked,
+                visa_petition_details: document.getElementById("visa_petition_details").value,
+                original_labor_yes: document.getElementById("original_labor_yes").checked,
+                original_labor_no: document.getElementById("original_labor_no").checked,
+                original_labor_details: document.getElementById("original_labor_details").value,
+                dol_yes: document.getElementById("dol_yes").checked,
+                dol_no: document.getElementById("dol_no").checked,
+                dol_details: document.getElementById("dol_details").value
+
+            };
+        }
+
+        let lastSavedData = {};
+        let isRestoring = false; // NEW
+        let pageLoaded = false; // NEW
+
+        // === 3. Save to localStorage if data changed ===
+        function saveFormToLocalStorage() {
+            const currentData = getFormData();
+
+            const hasChanged = JSON.stringify(currentData) !== JSON.stringify(lastSavedData);
+            if (!hasChanged) return;
+
+            localStorage.setItem("i140-4", JSON.stringify(currentData));
+            lastSavedData = currentData;
+            showAutosaveToast();
+        }
+
+        // === 4. Load saved data from localStorage ===
+        function loadFormFromLocalStorage() {
+            const saved = JSON.parse(localStorage.getItem("i140-4") || "null");
+            if (!saved) {
+                pageLoaded = true; // NEW
+                updateSidebarStatus(); // NEW
+                updateMobileNavStatus(); // NEW
+                return;
+            }
+
+            isRestoring = true; // NEW
+
+
+            [
+                "processing_city",
+                "processing_country",
+                "processing_residence_country",
+                "processing_foreign_street",
+                "processing_foreign_number",
+                "processing_foreign_city",
+                "processing_foreign_province",
+                "processing_foreign_postal",
+                "processing_foreign_country",
+                "processing_lastname",
+                "processing_firstname",
+                "processing_middlename",
+                "processing_mailing_incare_of_name",
+                "processing_mailing_street",
+                "processing_mailing_number",
+                "processing_mailing_city",
+                "processing_mailing_province",
+                "processing_mailing_postal",
+                "processing_mailing_country",
+                "filing_other_details",
+                "person_removal_details",
+                "visa_petition_details",
+                "original_labor_details",
+                "dol_details"
+            ].forEach(id => {
+                document.getElementById(id).value = saved[id] || "";
+            });
+
+            [
+                "processing_visa_abroad",
+                "processing_adjustment_status",
+                "processing_foreign_apt",
+                "processing_foreign_ste",
+                "processing_foreign_flr",
+                "native_alphabet_yes",
+                "native_alphabet_no",
+                "processing_mailing_apt",
+                "processing_mailing_ste",
+                "processing_mailing_flr",
+                "filing_other_yes",
+                "filing_other_no",
+                "filing_other_485",
+                "filing_other_131",
+                "filing_other_765",
+                "filing_other_other",
+                "person_removal_yes",
+                "person_removal_no",
+                "visa_petition_yes",
+                "visa_petition_no",
+                "original_labor_yes",
+                "original_labor_no",
+                "dol_yes",
+                "dol_no"
+            ].forEach(id => {
+                document.getElementById(id).checked = !!saved[id];
+            });
+
+            updateProcessingTypeBlocks();
+            conditionalPairs.forEach(updateConditionalBlock);
+
+
+
+
+            // // Set in-memory tracker
+            lastSavedData = saved;
+
+            isRestoring = false; // NEW
+            pageLoaded = true; // NEW
+
+            updateSidebarStatus(); // NEW
+            updateMobileNavStatus(); // NEW
+
+
+        }
+
+
+        function validateFieldById(fieldId) {
+            const config = fields.find(f => f.id === fieldId);
+            if (!config) return "";
+
+            const el = document.getElementById(fieldId);
+            if (!el) return "";
+
+            const value = el.value.trim();
+
+            // If we later add conditional logic, handle it here:
+            if (config.condition && !config.condition()) {
+                // Not applicable → clear classes and treat as valid
+                el.classList.remove("is-invalid", "is-valid");
+                return "";
+            }
+
+            // For optional fields: empty is always valid
+            let isValid;
+            if (!config.required && value === "") {
+                isValid = true;
+            } else {
+                isValid = config.validate(value);
+            }
+
+            if (!isValid) {
+                el.classList.remove("is-valid");
+                el.classList.add("is-invalid");
+                return config.message || "This field is invalid.";
+            }
+
+            el.classList.remove("is-invalid");
+            el.classList.add("is-valid");
+            return "";
+        }
+
+        // === 5. Debounced Input Listener ===
+        let debounceTimer;
+
+        document.querySelectorAll("input, select, textarea").forEach(el => {
+
+            // === Live validation on input ===
+            el.addEventListener("input", () => {
+                runLiveValidation(el);
+
+                localStorage.setItem("i140Valid-4", "false");
+
+                // Debounced save
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus(); // Update ✅ status after autosave
+                    updateMobileNavStatus(); // Update ✅ status after autosave
+                }, 700);
+            });
+
+            // === Autosave + validation on change ===
+            el.addEventListener("change", () => {
+                localStorage.setItem("i140Valid-4", "false");
+
+                runLiveValidation(el);
+
+                clearTimeout(debounceTimer);
+                debounceTimer = setTimeout(() => {
+                    saveFormToLocalStorage();
+                    updateSidebarStatus(); // Update ✅ status after autosave
+                    updateMobileNavStatus(); // Update ✅ status after autosave
+                }, 700);
+            });
+        });
+
+
+        // === 6. Load on Page Ready ===
+        window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
+
+
+
+        function runLiveValidation(el) {
+            if (["processing_visa_abroad", "processing_adjustment_status"].includes(el.id)) {
+                validateFieldById("processing_visa_abroad");
+                validateFieldById("processing_city");
+                validateFieldById("processing_country");
+                validateFieldById("processing_residence_country");
+                return;
+            }
+
+            if (["native_alphabet_yes", "native_alphabet_no"].includes(el.id)) {
+                validateFieldById("native_alphabet_yes");
+                return;
+            }
+
+            if (["filing_other_yes", "filing_other_no"].includes(el.id)) {
+                validateFieldById("filing_other_yes");
+                validateFieldById("filing_other_485");
+                validateFieldById("filing_other_details");
+                return;
+            }
+
+            if (["filing_other_485", "filing_other_131", "filing_other_765", "filing_other_other"].includes(el.id)) {
+                validateFieldById("filing_other_485");
+                return;
+            }
+
+            const yesNoGroups = {
+                person_removal_yes: ["person_removal_yes", "person_removal_details"],
+                person_removal_no: ["person_removal_yes", "person_removal_details"],
+                visa_petition_yes: ["visa_petition_yes", "visa_petition_details"],
+                visa_petition_no: ["visa_petition_yes", "visa_petition_details"],
+                original_labor_yes: ["original_labor_yes", "original_labor_details"],
+                original_labor_no: ["original_labor_yes", "original_labor_details"],
+                dol_yes: ["dol_yes", "dol_details"],
+                dol_no: ["dol_yes", "dol_details"]
+            };
+
+            if (yesNoGroups[el.id]) {
+                yesNoGroups[el.id].forEach(validateFieldById);
+                return;
+            }
+
+            validateFieldById(el.id);
+        }
+
+
+
+        function submitForm() {
+            const errors = [];
+
+            // Validate all fields based on config
+            fields.forEach(f => {
+                const error = validateFieldById(f.id);
+                if (error) errors.push(error);
+            });
+
+            // If any errors, block submission
+            if (errors.length > 0) {
+                i140Alert("Please fix the following issues:\n\n" + errors.join("\n"));
+                return;
+            }
+
+            // === Form is correct ===
+            localStorage.setItem("i140Valid-4", "true");
+            i140Alert("✅ Form validated successfully.");
+            updateSidebarStatus()
+            updateMobileNavStatus();
+
+        }
+    </script>
+<script>
+        function updateSidebarStatus() {
+            document.querySelectorAll("[data-page]").forEach((el) => {
+                const page = el.getAttribute("data-page");
+                const isValid = localStorage.getItem(`i140Valid-${page}`) === "true";
+
+                // Remove existing ✅
+                el.textContent = (el.dataset.navigationLabel ||= el.textContent).replace(" ✅", "");
+
+                if (isValid) {
+                    el.textContent += " ✅";
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", updateSidebarStatus);
+    </script>
+<script>
+        function updateMobileNavStatus() {
+            const select = document.getElementById("pageSelect");
+
+            if (!select) return;
+
+            Array.from(select.options).forEach(option => {
+                const page = option.dataset.page;
+                if (!page) return;
+
+                // Remove existing ✅
+                option.textContent = (option.dataset.navigationLabel ||= option.textContent).replace(" ✅", "");
+
+                const isValid = localStorage.getItem(`i140Valid-${page}`) === "true";
+                if (isValid) {
+                    option.textContent += " ✅";
+                }
+            });
+        }
+    </script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-140/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+<script>
+window.addEventListener('fillvisa:before-language-change', () => saveFormToLocalStorage());
+document.addEventListener('click', event => {
+ const link = event.target.closest('a[href]');
+ if (link && new URL(link.href).origin === location.origin && new URL(link.href).pathname.endsWith('.html')) saveFormToLocalStorage();
+}, true);
+document.getElementById('pageSelect')?.addEventListener('change', () => saveFormToLocalStorage(), true);
+</script></body>
+</html>

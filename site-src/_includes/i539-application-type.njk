@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html lang="{{ locale }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<link href="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="apple-touch-icon" sizes="180x180"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="32x32" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="icon" sizes="16x16" type="image/png"/>
+<link href="{{ rootPath }}assets/images/favicon/site.webmanifest" rel="manifest"/>
+<link color="#8b3dff" href="{{ rootPath }}assets/images/favicon/block-safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="{{ rootPath }}assets/images/favicon/fillvisa-favicon.svg" rel="shortcut icon"/>
+<meta content="#8b3dff" name="msapplication-TileColor"/>
+<meta content="{{ rootPath }}assets/images/favicon/tile.xml" name="msapplication-config"/>
+<script src="{{ rootPath }}assets/js/vendors/color-modes.js"></script>
+<link href="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/libs/scrollcue/scrollCue.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/fonts/css/boxicons.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/theme.min.css" rel="stylesheet"/>
+<link href="{{ rootPath }}assets/css/custom.css?v=professional-nav-1" rel="stylesheet"/>
+
+
+<title>{{ formCopy['meta.title.application-type'] }}</title>
+<meta content="{{ formCopy['meta.description'] }}" name="description"/>
+
+<meta content="index, follow" name="robots"/>
+<meta content="{{ formCopy['meta.title.application-type'] }}" property="og:title"/>
+<meta content="{{ formCopy['meta.description'] }}" property="og:description"/>
+<meta content="{{ version.canonical }}" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="{{ formCopy['meta.title.application-type'] }}" name="twitter:title"/>
+<meta content="{{ formCopy['meta.description'] }}" name="twitter:description"/>
+<link href="{{ version.canonical }}" rel="canonical"/>
+
+<link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
+<link rel="alternate" hreflang="en" href="https://fillvisa.com/form/i-539/application-type.html"/>
+<link rel="alternate" hreflang="es" href="https://fillvisa.com/es/form/i-539/application-type.html"/>
+<style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>
+{% include "structured-data.njk" %}
+</head>
+<body>
+
+{% include "header.njk" %}
+<main>
+<div class="container-fluid">
+<div class="row">
+<nav aria-label="{{ formCopy['copy.text_0'] }}" class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar py-4">
+<div class="position-sticky">
+<div class="mb-3">
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link" data-page="1" href="info-about-you.html">{{ formCopy['copy.text_1'] }}</a>
+</li>
+<li class="nav-item">
+<a aria-current="page" class="nav-link active" data-page="2" href="application-type.html">{{ formCopy['copy.text_2'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="3" href="processing-info.html">{{ formCopy['copy.text_3'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="4" href="additional-applicant-info.html">{{ formCopy['copy.text_4'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="5" href="applicant-info.html">{{ formCopy['copy.text_5'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="6" href="interpreter-info.html">{{ formCopy['copy.text_6'] }}</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-page="7" href="preparer-info.html">{{ formCopy['copy.text_7'] }}</a>
+</li>
+</ul>
+</div>
+<div class="mb-3">
+<h6 class="text-uppercase text-muted px-3">{{ formCopy['copy.text_8'] }}</h6>
+<ul class="nav flex-column">
+<li class="nav-item"><a class="nav-link" href="download.html">{{ formCopy['copy.text_9'] }}</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="col-md-9 ms-sm-auto col-lg-10 px-4 py-4">
+<nav aria-label="{{ formCopy['copy.text_10'] }}" class="mb-4">
+<ol class="breadcrumb px-3 px-md-0 py-2">
+<li class="breadcrumb-item"><a href="index.html">{{ formCopy['copy.text_11'] }}</a></li>
+<li aria-current="page" class="breadcrumb-item active">{{ formCopy['copy.text_85'] }}</li>
+</ol>
+</nav>
+<div class="mobile-nav">
+<label class="form-label" for="pageSelect">{{ formCopy['pageSelect'] }}</label>
+<select class="form-select" id="pageSelect" onchange="location.href=this.value">
+<optgroup label="{{ formCopy['copy.shared_479'] }}">
+<option data-page="1" value="info-about-you.html">{{ formCopy['copy.text_1'] }}</option>
+<option data-page="2" selected="" value="application-type.html">{{ formCopy['copy.text_2'] }}</option>
+<option data-page="3" value="processing-info.html">{{ formCopy['copy.text_3'] }}</option>
+<option data-page="4" value="additional-applicant-info.html">{{ formCopy['copy.text_4'] }}</option>
+<option data-page="5" value="applicant-info.html">{{ formCopy['copy.text_5'] }}</option>
+<option data-page="6" value="interpreter-info.html">{{ formCopy['copy.text_6'] }}</option>
+<option data-page="7" value="preparer-info.html">{{ formCopy['copy.text_7'] }}</option>
+</optgroup>
+<optgroup label="{{ formCopy['copy.text_8'] }}">
+<option value="download.html">{{ formCopy['copy.text_9'] }}</option>
+</optgroup>
+</select>
+</div>
+<h1 class="h2">{{ formCopy['copy.text_2'] }}</h1>
+<p class="mb-4">{{ formCopy['copy.text_15'] }}</p>
+<form id="i539Form" novalidate="">
+<section aria-label="{{ formCopy['copy.text_86'] }}" class="container my-4 px-0">
+<fieldset class="mb-5">
+<legend class="h4 mb-3">{{ formCopy['copy.text_87'] }}</legend>
+<div class="form-check mb-2">
+<input aria-describedby="applying-feedback" class="form-check-input" id="applying_reinstatement" name="applying" type="radio" value="reinstatement"/>
+<label class="form-check-label" for="applying_reinstatement">{{ formCopy['applying_reinstatement'] }}</label>
+</div>
+<div class="form-check mb-2">
+<input aria-describedby="applying-feedback" class="form-check-input" id="applying_extension" name="applying" type="radio" value="extension"/>
+<label class="form-check-label" for="applying_extension">{{ formCopy['applying_extension'] }}</label>
+</div>
+<div class="form-check">
+<input aria-controls="statusChangeSection" aria-describedby="applying-feedback" class="form-check-input" id="applying_change_status" name="applying" type="radio" value="change_status"/>
+<label class="form-check-label" for="applying_change_status">{{ formCopy['applying_change_status'] }}</label>
+</div>
+<div class="invalid-feedback" id="applying-feedback"></div>
+</fieldset>
+<section aria-labelledby="statusChangeHeading" class="d-none mt-6" id="statusChangeSection">
+<h2 class="h4 mb-3" id="statusChangeHeading">{{ formCopy['statusChangeHeading'] }}</h2>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label" for="status_changed_to">{{ formCopy['status_changed_to'] }}</label>
+<input aria-describedby="status_changed_to-feedback" class="form-control" disabled="" id="status_changed_to" name="status_changed_to" type="text"/>
+<div class="invalid-feedback" id="status_changed_to-feedback"></div>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label" for="status_changed_date">{{ formCopy['status_changed_date'] }}</label>
+<input aria-describedby="status_changed_date-feedback" class="form-control" disabled="" id="status_changed_date" name="status_changed_date" type="date"/>
+<div class="invalid-feedback" id="status_changed_date-feedback"></div>
+</div>
+</div>
+</section>
+<fieldset class="mt-6 mb-4">
+<legend class="h4 mb-3">{{ formCopy['copy.text_94'] }}</legend>
+<div class="form-check mb-2">
+<input aria-describedby="applying_number_people-feedback" class="form-check-input" id="applying_number_people_only" name="applying_number_people" type="radio" value="only"/>
+<label class="form-check-label" for="applying_number_people_only">{{ formCopy['applying_number_people_only'] }}</label>
+</div>
+<div class="form-check">
+<input aria-describedby="applying_number_people-feedback" class="form-check-input" id="applying_number_people_family" name="applying_number_people" type="radio" value="family"/>
+<label class="form-check-label" for="applying_number_people_family">{{ formCopy['applying_number_people_family'] }}</label>
+</div>
+<div class="invalid-feedback" id="applying_number_people-feedback"></div>
+</fieldset>
+<div class="mt-6">
+<label class="form-label h4 mb-3" for="total_people">{{ formCopy['total_people'] }}</label>
+<p class="form-text mt-0" id="total_people-help">{{ formCopy['total_people-help'] }}</p>
+<div class="row">
+<div class="col-md-4 mb-3">
+<input aria-describedby="total_people-help total_people-feedback" class="form-control" disabled="" id="total_people" inputmode="numeric" min="1" name="total_people" step="1" type="number"/>
+<div class="invalid-feedback" id="total_people-feedback"></div>
+</div>
+</div>
+</div>
+<div class="mt-6">
+<label class="form-label h4 mb-3" for="name_school">{{ formCopy['name_school'] }}</label>
+<p class="form-text mt-0" id="name_school-help">{{ formCopy['name_school-help'] }}</p>
+<input aria-describedby="name_school-help name_school-feedback" class="form-control" id="name_school" name="name_school" type="text"/>
+<div class="invalid-feedback" id="name_school-feedback"></div>
+</div>
+<div class="mt-6 mb-4">
+<label class="form-label h4 mb-3" for="sevis">{{ formCopy['sevis'] }}</label>
+<p class="form-text mt-0" id="sevis-help">{{ formCopy['sevis-help'] }}</p>
+<input aria-describedby="sevis-help sevis-feedback" class="form-control" id="sevis" maxlength="11" name="sevis" pattern="N[0-9]{10}" type="text"/>
+<div class="invalid-feedback" id="sevis-feedback"></div>
+</div>
+</section>
+<div class="d-flex flex-column flex-md-row justify-content-lg-center gap-3 mt-4 py-5">
+<a class="btn btn-outline-secondary" href="info-about-you.html">{{ formCopy['copy.text_103'] }}</a>
+<button class="btn btn-primary" id="submitBtn" type="submit">{{ formCopy['submitBtn'] }}</button>
+<a class="btn btn-outline-success" href="processing-info.html">{{ formCopy['copy.text_104'] }}</a>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+{% include "footer.njk" %}
+<div class="btn-scroll-top">
+<svg class="progress-square svg-content" height="100%" viewbox="0 0 40 40" width="100%">
+<path d="M8 1H32C35.866 1 39 4.13401 39 8V32C39 35.866 35.866 39 32 39H8C4.13401 39 1 35.866 1 32V8C1 4.13401 4.13401 1 8 1Z"></path>
+</svg>
+</div>
+<script src="{{ rootPath }}form/i-539/i18n-adapter.js"></script>
+<script src="{{ rootPath }}assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ rootPath }}assets/libs/simplebar/dist/simplebar.min.js"></script>
+<script src="{{ rootPath }}assets/libs/headhesive/dist/headhesive.min.js"></script>
+<script src="{{ rootPath }}assets/js/theme.min.js"></script>
+<script src="{{ rootPath }}assets/libs/swiper/swiper-bundle.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/swiper.js"></script>
+<script src="{{ rootPath }}assets/libs/scrollcue/scrollCue.min.js"></script>
+<script src="{{ rootPath }}assets/js/vendors/scrollcue.js"></script>
+
+
+
+<script src="{{ rootPath }}form/i-539/maps/application-type-map.js"></script>
+
+<script src="{{ rootPath }}form/i-539/application-type.js"></script>
+<script src="{{ rootPath }}assets/js/i18n.js?v=path-locale-2" data-language-control="false" data-locales="{{ rootPath }}form/i-539/locales/" data-page-locale="{{ locale }}" data-english-url="{{ englishPath }}" data-spanish-url="{{ spanishPath }}" defer></script>
+</body>
+</html>
