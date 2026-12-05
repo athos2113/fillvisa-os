@@ -51,6 +51,8 @@
 
 <link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>{{ formCopy['meta.title.us-contact'] }}</title><meta content="{{ formCopy['meta.description'] }}" name="description"/><link href="{{ version.canonical }}" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/us-contact.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/us-contact.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>{% include "structured-data.njk" %}
+<script src="{{ rootPath }}form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="{{ rootPath }}form/usa-ds160/maps/us-contact-field-map.js"></script>
 </head>
 <body>
 
@@ -634,65 +636,7 @@
       window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
    </script>
 <script>
-      function submitForm() {
-         const errors = [];
-
-         // === Name & Organization Logic ===
-         const surname = document.getElementById('contactSurname').value.trim();
-         const givenName = document.getElementById('contactGivenName').value.trim();
-         const givenNameUnknown = document.getElementById('givenNameUnknown').checked;
-
-         const orgName = document.getElementById('contactOrgName').value.trim();
-         const orgNameUnknown = document.getElementById('orgNameUnknown').checked;
-
-         if (!givenNameUnknown) {
-            if (!surname) errors.push("Surname is required.");
-            if (!givenName) errors.push("Given Name is required.");
-         }
-
-         if (!orgNameUnknown) {
-            if (!orgName) errors.push("Organization Name is required or toggle 'unknown'.");
-         }
-
-         // === Relation ===
-         const relation = document.getElementById('contactRelation').value;
-         if (!relation) errors.push("Contact Relationship is required.");
-
-         // === Address Fields ===
-         if (relation) {
-            const address1 = document.getElementById('contactAddress1').value.trim();
-            const city = document.getElementById('contactCity').value.trim();
-            const state = document.getElementById('contactState').value.trim();
-            const zip = document.getElementById('contactZip').value.trim();
-            const phone = document.getElementById('contactPhone').value.trim();
-
-            if (!address1) errors.push("Contact Street Address is required.");
-            if (!city) errors.push("Contact City is required.");
-            if (!state) errors.push("Contact State is required.");
-            // if (!zip) errors.push("Contact ZIP Code is required.");
-            if (!phone) errors.push("Contact Phone Number is required.");
-         }
-
-         // === Email or Toggle ===
-         const email = document.getElementById('contactEmail').value.trim();
-         const emailToggle = document.getElementById('contactEmailToggle').checked;
-
-         if (!email && !emailToggle) {
-            errors.push("Either Email Address or 'Email Not Available' toggle must be provided.");
-         }
-
-         // === Final Result ===
-         if (errors.length > 0) {
-            ds160Alert("Please fix the following issues:\n\n" + errors.join("\n"));
-            return;
-         }
-
-         // === Form is correct ===
-         localStorage.setItem("formValid-8", "true");
-         ds160Alert("✅ Form validated successfully.");
-         updateSidebarStatus();
-         updateMobileNavStatus();
-      }
+      function submitForm() { DS160Map.submit(fields, "formValid-8"); }
    </script>
 
 <script>

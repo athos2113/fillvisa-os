@@ -51,6 +51,8 @@
 
 <link href="{{ rootPath }}assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>{{ formCopy['meta.title.personal-2'] }}</title><meta content="{{ formCopy['meta.description'] }}" name="description"/><link href="{{ version.canonical }}" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/personal-2.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/personal-2.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style>{% include "structured-data.njk" %}
+<script src="{{ rootPath }}form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="{{ rootPath }}form/usa-ds160/maps/personal-2-field-map.js"></script>
 </head>
 <body>
 
@@ -1234,27 +1236,7 @@
       window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
    </script>
 <script>
-      function submitForm() {
-         const data = getFormData();
-
-         const isValid =
-            data.nationality &&
-            (data.otherNationality === "no" || (data.otherNationalityCountry && (data.otherPassport === "no" || data
-               .otherPassportNumber))) &&
-            (data.permResident === "no" || data.permResidentCountry) &&
-            (data.nationalIdNA || data.nationalId) &&
-            (data.ssnNA || (data.ssn1 && data.ssn2 && data.ssn3)) &&
-            (data.taxIdNA || data.taxId);
-
-         if (isValid) {
-            localStorage.setItem("formValid-2", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-         } else {
-            ds160Alert("❌ Please fill all required fields before proceeding.");
-         }
-      }
+      function submitForm() { DS160Map.submit(fields, "formValid-2"); }
    </script>
 <script>
       function updateSidebarStatus() {

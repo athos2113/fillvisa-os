@@ -61,6 +61,8 @@
 <link href="../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: U.S. Contact | Fillvisa</title><meta content="Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application." name="description"/><link href="https://fillvisa.com/form/usa-ds160/us-contact.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/us-contact.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/us-contact.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Browser-based tools for preparing immigration forms.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: U.S. Contact | Fillvisa","description":"Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application.","@id":"https://fillvisa.com/form/usa-ds160/us-contact.html#webpage","url":"https://fillvisa.com/form/usa-ds160/us-contact.html","inLanguage":"en","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../form/usa-ds160/maps/us-contact-field-map.js"></script>
 </head>
 <body>
 
@@ -1042,65 +1044,7 @@
       window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
    </script>
 <script>
-      function submitForm() {
-         const errors = [];
-
-         // === Name & Organization Logic ===
-         const surname = document.getElementById('contactSurname').value.trim();
-         const givenName = document.getElementById('contactGivenName').value.trim();
-         const givenNameUnknown = document.getElementById('givenNameUnknown').checked;
-
-         const orgName = document.getElementById('contactOrgName').value.trim();
-         const orgNameUnknown = document.getElementById('orgNameUnknown').checked;
-
-         if (!givenNameUnknown) {
-            if (!surname) errors.push("Surname is required.");
-            if (!givenName) errors.push("Given Name is required.");
-         }
-
-         if (!orgNameUnknown) {
-            if (!orgName) errors.push("Organization Name is required or toggle 'unknown'.");
-         }
-
-         // === Relation ===
-         const relation = document.getElementById('contactRelation').value;
-         if (!relation) errors.push("Contact Relationship is required.");
-
-         // === Address Fields ===
-         if (relation) {
-            const address1 = document.getElementById('contactAddress1').value.trim();
-            const city = document.getElementById('contactCity').value.trim();
-            const state = document.getElementById('contactState').value.trim();
-            const zip = document.getElementById('contactZip').value.trim();
-            const phone = document.getElementById('contactPhone').value.trim();
-
-            if (!address1) errors.push("Contact Street Address is required.");
-            if (!city) errors.push("Contact City is required.");
-            if (!state) errors.push("Contact State is required.");
-            // if (!zip) errors.push("Contact ZIP Code is required.");
-            if (!phone) errors.push("Contact Phone Number is required.");
-         }
-
-         // === Email or Toggle ===
-         const email = document.getElementById('contactEmail').value.trim();
-         const emailToggle = document.getElementById('contactEmailToggle').checked;
-
-         if (!email && !emailToggle) {
-            errors.push("Either Email Address or 'Email Not Available' toggle must be provided.");
-         }
-
-         // === Final Result ===
-         if (errors.length > 0) {
-            ds160Alert("Please fix the following issues:\n\n" + errors.join("\n"));
-            return;
-         }
-
-         // === Form is correct ===
-         localStorage.setItem("formValid-8", "true");
-         ds160Alert("✅ Form validated successfully.");
-         updateSidebarStatus();
-         updateMobileNavStatus();
-      }
+      function submitForm() { DS160Map.submit(fields, "formValid-8"); }
    </script>
 
 <script>

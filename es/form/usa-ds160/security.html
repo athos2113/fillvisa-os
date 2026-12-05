@@ -61,6 +61,8 @@
 <link href="../../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Seguridad y antecedentes | Fillvisa</title><meta content="Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial." name="description"/><link href="https://fillvisa.com/es/form/usa-ds160/security.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/security.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/security.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Herramientas en el navegador para preparar formularios de inmigración.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Seguridad y antecedentes | Fillvisa","description":"Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial.","@id":"https://fillvisa.com/es/form/usa-ds160/security.html#webpage","url":"https://fillvisa.com/es/form/usa-ds160/security.html","inLanguage":"es","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../../form/usa-ds160/maps/security-field-map.js"></script>
 </head>
 <body>
 
@@ -418,7 +420,7 @@
 </div>
 <div class="mb-3 px-5" id="diseaseExplain" style="display: none;">
 <label class="form-label">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="diseaseExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -435,7 +437,7 @@
 </div>
 <div class="mb-3 px-5" id="disorderExplain" style="display: none;">
 <label class="form-label">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="disorderExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -452,7 +454,7 @@
 </div>
 <div class="mb-3 px-5" id="drugsExplain" style="display: none;">
 <label class="form-label">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="drugsExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -469,7 +471,7 @@
 </div>
 <div class="mb-3 px-5" id="arrestedExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="arrestedExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -486,7 +488,7 @@
 </div>
 <div class="mb-3 px-5" id="substancesExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="substancesExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -503,7 +505,7 @@
 </div>
 <div class="mb-3 px-5" id="prostitutionExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="prostitutionExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -520,7 +522,7 @@
 </div>
 <div class="mb-3 px-5" id="launderingExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="launderingExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -537,7 +539,7 @@
 </div>
 <div class="mb-3 px-5" id="trafficCommitExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="trafficCommitExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -554,7 +556,7 @@
 </div>
 <div class="mb-3 px-5" id="trafficAidExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="trafficAidExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -571,7 +573,7 @@
 </div>
 <div class="mb-3 px-5" id="trafficBenefitExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="trafficBenefitExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -588,7 +590,7 @@
 </div>
 <div class="mb-3 px-5" id="espionageExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="espionageExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -605,7 +607,7 @@
 </div>
 <div class="mb-3 px-5" id="terroristActivityExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="terroristActivityExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -622,7 +624,7 @@
 </div>
 <div class="mb-3 px-5" id="terroristSupportExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="terroristSupportExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -639,7 +641,7 @@
 </div>
 <div class="mb-3 px-5" id="terroristOrgExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="terroristOrgExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -656,7 +658,7 @@
 </div>
 <div class="mb-3 px-5" id="terroristRelExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="terroristRelExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -673,7 +675,7 @@
 </div>
 <div class="mb-3 px-5" id="genocideExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="genocideExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -690,7 +692,7 @@
 </div>
 <div class="mb-3 px-5" id="tortureExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="tortureExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -707,7 +709,7 @@
 </div>
 <div class="mb-3 px-5" id="exViolenceExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="exViolenceExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -724,7 +726,7 @@
 </div>
 <div class="mb-3 px-5" id="childSoldierExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="childSoldierExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -741,7 +743,7 @@
 </div>
 <div class="mb-3 px-5" id="religiousFreedomExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="religiousFreedomExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -758,7 +760,7 @@
 </div>
 <div class="mb-3 px-5" id="populationControlsExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="populationControlsExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -775,7 +777,7 @@
 </div>
 <div class="mb-3 px-5" id="transplantExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="transplantExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -792,7 +794,7 @@
 </div>
 <div class="mb-3 px-5" id="deportHearingExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="deportHearingExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -809,7 +811,7 @@
 </div>
 <div class="mb-3 px-5" id="failedHearingExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="failedHearingExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -826,7 +828,7 @@
 </div>
 <div class="mb-3 px-5" id="unlawfulPresenceExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="unlawfulPresenceExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -843,7 +845,7 @@
 </div>
 <div class="mb-3 px-5" id="removedFromCountryExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="removedFromCountryExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -860,7 +862,7 @@
 </div>
 <div class="mb-3 px-5" id="immigrationFraudExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="immigrationFraudExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -877,7 +879,7 @@
 </div>
 <div class="mb-3 px-5" id="childCustodyExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="childCustodyExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -894,7 +896,7 @@
 </div>
 <div class="mb-3 px-5" id="votingViolationExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="votingViolationExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -911,7 +913,7 @@
 </div>
 <div class="mb-3 px-5" id="renounceExpExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="renounceExpExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 <hr class="my-4"/>
@@ -928,7 +930,7 @@
 </div>
 <div class="mb-3 px-5" id="publicSchoolExplain" style="display: none;">
 <label class="form-label d-block">Explique</label>
-<textarea class="form-control" rows="3"></textarea>
+<textarea id="publicSchoolExplanation" class="form-control" rows="3"></textarea>
 </div>
 </div>
 
@@ -1228,143 +1230,7 @@
         }
     </script>
 <script>
-        function submitForm() {
-            const errors = [];
-
-            const formData = {
-                disease: document.querySelector('input[name="disease"][value="yes"]').checked ? "yes" : "no",
-                diseaseExplain: document.querySelector("#diseaseExplain textarea") ?.value || "",
-
-                disorder: document.querySelector('input[name="disorder"][value="yes"]').checked ? "yes" : "no",
-                disorderExplain: document.querySelector("#disorderExplain textarea") ?.value || "",
-
-                drugs: document.querySelector('input[name="drugs"][value="yes"]').checked ? "yes" : "no",
-                drugsExplain: document.querySelector("#drugsExplain textarea") ?.value || "",
-
-                arrested: document.querySelector('input[name="arrested"][value="yes"]').checked ? "yes" : "no",
-                arrestedExplain: document.querySelector("#arrestedExplain textarea") ?.value || "",
-
-                substances: document.querySelector('input[name="substances"][value="yes"]').checked ? "yes" : "no",
-                substancesExplain: document.querySelector("#substancesExplain textarea") ?.value || "",
-
-                prostitution: document.querySelector('input[name="prostitution"][value="yes"]').checked ? "yes" :
-                    "no",
-                prostitutionExplain: document.querySelector("#prostitutionExplain textarea") ?.value || "",
-
-                laundering: document.querySelector('input[name="laundering"][value="yes"]').checked ? "yes" : "no",
-                launderingExplain: document.querySelector("#launderingExplain textarea") ?.value || "",
-
-                trafficCommit: document.querySelector('input[name="trafficCommit"][value="yes"]').checked ? "yes" :
-                    "no",
-                trafficCommitExplain: document.querySelector("#trafficCommitExplain textarea") ?.value || "",
-
-                trafficAid: document.querySelector('input[name="trafficAid"][value="yes"]').checked ? "yes" : "no",
-                trafficAidExplain: document.querySelector("#trafficAidExplain textarea") ?.value || "",
-
-                trafficBenefit: document.querySelector('input[name="trafficBenefit"][value="yes"]').checked ?
-                    "yes" : "no",
-                trafficBenefitExplain: document.querySelector("#trafficBenefitExplain textarea") ?.value || "",
-
-                espionage: document.querySelector('input[name="espionage"][value="yes"]').checked ? "yes" : "no",
-                espionageExplain: document.querySelector("#espionageExplain textarea") ?.value || "",
-
-                terroristActivity: document.querySelector('input[name="terroristActivity"][value="yes"]').checked ?
-                    "yes" : "no",
-                terroristActivityExplain: document.querySelector("#terroristActivityExplain textarea") ?.value ||
-                    "",
-
-                terroristSupport: document.querySelector('input[name="terroristSupport"][value="yes"]').checked ?
-                    "yes" : "no",
-                terroristSupportExplain: document.querySelector("#terroristSupportExplain textarea") ?.value || "",
-
-                terroristOrg: document.querySelector('input[name="terroristOrg"][value="yes"]').checked ? "yes" :
-                    "no",
-                terroristOrgExplain: document.querySelector("#terroristOrgExplain textarea") ?.value || "",
-
-                terroristRel: document.querySelector('input[name="terroristRel"][value="yes"]').checked ? "yes" :
-                    "no",
-                terroristRelExplain: document.querySelector("#terroristRelExplain textarea") ?.value || "",
-
-                genocide: document.querySelector('input[name="genocide"][value="yes"]').checked ? "yes" : "no",
-                genocideExplain: document.querySelector("#genocideExplain textarea") ?.value || "",
-
-                torture: document.querySelector('input[name="torture"][value="yes"]').checked ? "yes" : "no",
-                tortureExplain: document.querySelector("#tortureExplain textarea") ?.value || "",
-
-                exViolence: document.querySelector('input[name="exViolence"][value="yes"]').checked ? "yes" : "no",
-                exViolenceExplain: document.querySelector("#exViolenceExplain textarea") ?.value || "",
-
-                childSoldier: document.querySelector('input[name="childSoldier"][value="yes"]').checked ? "yes" :
-                    "no",
-                childSoldierExplain: document.querySelector("#childSoldierExplain textarea") ?.value || "",
-
-                religiousFreedom: document.querySelector('input[name="religiousFreedom"][value="yes"]').checked ?
-                    "yes" : "no",
-                religiousFreedomExplain: document.querySelector("#religiousFreedomExplain textarea") ?.value || "",
-
-                populationControls: document.querySelector('input[name="populationControls"][value="yes"]')
-                    .checked ? "yes" : "no",
-                populationControlsExplain: document.querySelector("#populationControlsExplain textarea") ?.value ||
-                    "",
-
-                transplant: document.querySelector('input[name="transplant"][value="yes"]').checked ? "yes" : "no",
-                transplantExplain: document.querySelector("#transplantExplain textarea") ?.value || "",
-
-                deportHearing: document.querySelector('input[name="deportHearing"][value="yes"]').checked ? "yes" :
-                    "no",
-                deportHearingExplain: document.querySelector("#deportHearingExplain textarea") ?.value || "",
-
-                failedHearing: document.querySelector('input[name="failedHearing"][value="yes"]').checked ? "yes" :
-                    "no",
-                failedHearingExplain: document.querySelector("#failedHearingExplain textarea") ?.value || "",
-
-                unlawfulPresence: document.querySelector('input[name="unlawfulPresence"][value="yes"]').checked ?
-                    "yes" : "no",
-                unlawfulPresenceExplain: document.querySelector("#unlawfulPresenceExplain textarea") ?.value || "",
-
-                removedFromCountry: document.querySelector('input[name="removedFromCountry"][value="yes"]')
-                    .checked ? "yes" : "no",
-                removedFromCountryExplain: document.querySelector("#removedFromCountryExplain textarea") ?.value ||
-                    "",
-
-                immigrationFraud: document.querySelector('input[name="immigrationFraud"][value="yes"]').checked ?
-                    "yes" : "no",
-                immigrationFraudExplain: document.querySelector("#immigrationFraudExplain textarea") ?.value || "",
-
-                // deport: document.querySelector('input[name="deport"][value="yes"]').checked ? "yes" : "no",
-                // deportExplain: document.querySelector("#deportExplain textarea")?.value || "",
-
-                childCustody: document.querySelector('input[name="childCustody"][value="yes"]').checked ? "yes" :
-                    "no",
-                childCustodyExplain: document.querySelector("#childCustodyExplain textarea") ?.value || "",
-
-                votingViolation: document.querySelector('input[name="votingViolation"][value="yes"]').checked ?
-                    "yes" : "no",
-                votingViolationExplain: document.querySelector("#votingViolationExplain textarea") ?.value || "",
-
-                renounceExp: document.querySelector('input[name="renounceExp"][value="yes"]').checked ? "yes" :
-                    "no",
-                renounceExpExplain: document.querySelector("#renounceExpExplain textarea") ?.value || "",
-
-                publicSchool: document.querySelector('input[name="publicSchool"][value="yes"]').checked ? "yes" :
-                    "no",
-                publicSchoolExplain: document.querySelector("#publicSchool textarea") ?.value || "",
-
-            };
-
-            localStorage.setItem("formData-13", JSON.stringify(formData));
-            console.log("💾 Saved to localStorage:", formData);
-
-
-
-
-
-            // === Form is correct, submit form ===
-            localStorage.setItem("formValid-13", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-        }
+        function submitForm() { DS160Map.submit(fields, "formValid-13"); }
     </script>
 
 <script>

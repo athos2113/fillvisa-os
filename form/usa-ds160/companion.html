@@ -61,6 +61,8 @@
 <link href="../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Travel Companions | Fillvisa</title><meta content="Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application." name="description"/><link href="https://fillvisa.com/form/usa-ds160/companion.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/companion.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/companion.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Browser-based tools for preparing immigration forms.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Travel Companions | Fillvisa","description":"Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application.","@id":"https://fillvisa.com/form/usa-ds160/companion.html#webpage","url":"https://fillvisa.com/form/usa-ds160/companion.html","inLanguage":"en","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../form/usa-ds160/maps/companion-field-map.js"></script>
 </head>
 <body>
 
@@ -908,34 +910,7 @@
       window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
    </script>
 <script>
-      function submitForm() {
-         const data = getFormData();
-         const missingFields = [];
-
-         if (!data.travelingWithOthers) {
-            missingFields.push("Travel Companion selection (Yes/No)");
-         } else if (data.travelingWithOthers === "yes") {
-            if (!data.groupTravel) {
-               missingFields.push("Group Travel selection (Yes/No)");
-            } else if (data.groupTravel === "yes") {
-               if (!data.groupName) missingFields.push("Group Name");
-            } else if (data.groupTravel === "no") {
-               if (!data.companionSurname) missingFields.push("Companion Surname");
-               if (!data.companionGivenName) missingFields.push("Companion Given Name");
-               if (!data.companionRelationship) missingFields.push("Relationship with Companion");
-            }
-         }
-
-         if (missingFields.length > 0) {
-            ds160Alert("Please fill in the following required fields:\n\n" + missingFields.join("\n"));
-            return;
-         }
-
-         localStorage.setItem("formValid-4", "true");
-         ds160Alert("✅ Form validated successfully.");
-         updateSidebarStatus();
-         updateMobileNavStatus();
-      }
+      function submitForm() { DS160Map.submit(fields, "formValid-4"); }
    </script>
 
 <script>

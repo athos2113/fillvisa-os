@@ -44,6 +44,8 @@
 <link href="../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Spouse | Fillvisa</title><meta content="Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application." name="description"/><link href="https://fillvisa.com/form/usa-ds160/spouse.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/spouse.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/spouse.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Browser-based tools for preparing immigration forms.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Spouse | Fillvisa","description":"Prepare your DS-160 answers in your browser and use the bookmarklet to transfer them to the official application.","@id":"https://fillvisa.com/form/usa-ds160/spouse.html#webpage","url":"https://fillvisa.com/form/usa-ds160/spouse.html","inLanguage":"en","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../form/usa-ds160/maps/spouse-field-map.js"></script>
 </head>
 <body>
 
@@ -3211,110 +3213,7 @@
         window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
     </script>
 <script>
-        function submitForm() {
-            const errors = [];
-
-            const getValue = id => document.getElementById(id)?.value.trim() || "";
-            const isChecked = id => document.getElementById(id)?.checked || false;
-            const requireField = (id, message) => {
-                if (!getValue(id)) errors.push(message);
-            };
-            const requireYear = (id, message) => {
-                const value = getValue(id);
-                if (!/^\d{4}$/.test(value)) errors.push(message);
-            };
-            const requireDate = (dayId, monthId, yearId, label) => {
-                if (!getValue(dayId) || !getValue(monthId) || !getValue(yearId)) {
-                    errors.push(`${label} is required.`);
-                    return;
-                }
-
-                requireYear(yearId, `${label} year must be four digits.`);
-            };
-            const requireBirthCity = (cityId, unknownId, label) => {
-                if (!getValue(cityId) && !isChecked(unknownId)) {
-                    errors.push(`${label} city is required or mark 'Do not know'.`);
-                }
-            };
-
-            const maritalStatus = getValue("marital_status");
-
-            if (!maritalStatus) {
-                errors.push("Please select your marital status.");
-            }
-
-            if (["M", "C", "P", "L"].includes(maritalStatus)) {
-                requireField("spouseSurname", "Spouse's/Partner's Surname is required.");
-                requireField("spouseGivenName", "Spouse's/Partner's Given Names are required.");
-                requireDate("spouseDobDay", "spouseDobMonth", "spouseDobYear", "Spouse's/Partner's Date of Birth");
-                requireField("spouseNationality", "Spouse's/Partner's Country/Region of Origin is required.");
-                requireBirthCity("spouseBirthCity", "spouseBirthCityUnknown", "Spouse's/Partner's place of birth");
-                requireField("spouseBirthCountry", "Spouse's/Partner's Country/Region of Birth is required.");
-
-                const spouseAddress = getValue("spouseAddressSelect");
-                if (!spouseAddress) {
-                    errors.push("Please select your spouse's/partner's address.");
-                }
-
-                if (spouseAddress === "O") {
-                    requireField("spouseAddrLine1", "Spouse's/Partner's Street Address Line 1 is required.");
-                    requireField("spouseAddrCity", "Spouse's/Partner's City is required.");
-
-                    if (!getValue("spouseAddrState") && !isChecked("spouseAddrStateNA")) {
-                        errors.push("Either Spouse's/Partner's State/Province or 'Does not apply' must be filled.");
-                    }
-
-                    if (!getValue("spouseAddrZip") && !isChecked("spouseAddrZipNA")) {
-                        errors.push("Either Spouse's/Partner's Postal Zone/ZIP Code or 'Does not apply' must be filled.");
-                    }
-
-                    requireField("spouseAddrCountry", "Spouse's/Partner's Address Country/Region is required.");
-                }
-            }
-
-            if (maritalStatus === "W") {
-                requireField("spouseSurname_deceased", "Deceased Spouse's Surname is required.");
-                requireField("spouseGivenName_deceased", "Deceased Spouse's Given Names are required.");
-                requireDate("spouseDobDay_deceased", "spouseDobMonth_deceased", "spouseDobYear_deceased", "Deceased Spouse's Date of Birth");
-                requireField("spouseNationality_deceased", "Deceased Spouse's Country/Region of Origin is required.");
-                requireBirthCity("spouseBirthCity_deceased", "spouseBirthCityUnknown_deceased", "Deceased Spouse's place of birth");
-                requireField("spouseBirthCountry_deceased", "Deceased Spouse's Country/Region of Birth is required.");
-            }
-
-            if (maritalStatus === "D") {
-                const spouseNumber = getValue("spouseNumber_divorced");
-                if (!/^\d+$/.test(spouseNumber) || Number(spouseNumber) < 1) {
-                    errors.push("Number of Previous Spouses is required.");
-                }
-
-                requireField("spouseSurname_divorced", "Former Spouse's Surname is required.");
-                requireField("spouseGivenName_divorced", "Former Spouse's Given Names are required.");
-                requireDate("spouseDobDay_divorced", "spouseDobMonth_divorced", "spouseDobYear_divorced", "Former Spouse's Date of Birth");
-                requireField("spouseNationality_divorced", "Former Spouse's Country/Region of Origin is required.");
-                requireBirthCity("spouseBirthCity_divorced", "spouseBirthCityUnknown_divorced", "Former Spouse's place of birth");
-                requireField("spouseBirthCountry_divorced", "Former Spouse's Country/Region of Birth is required.");
-                requireDate("marriageDay_started", "marriageMonth_started", "marriageYear_started", "Date of Marriage");
-                requireDate("marriageDay_ended", "marriageMonth_ended", "marriageYear_ended", "Date Marriage Ended");
-                requireField("marriage_ended_explain", "Please explain how the marriage ended.");
-                requireField("marriage_ended_nationality", "Country/Region where the marriage was terminated is required.");
-            }
-
-            if (maritalStatus === "O") {
-                requireField("other_spouse_explain", "Please explain your marital status.");
-            }
-
-            // === Final Result ===
-            if (errors.length > 0) {
-                ds160Alert("Please fix the following issues:\n\n" + errors.join("\n"));
-                return;
-            }
-
-            // === Form is correct ===
-            localStorage.setItem("formValid-14", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-        }
+        function submitForm() { DS160Map.submit(fields, "formValid-14"); }
     </script>
 
 <script>

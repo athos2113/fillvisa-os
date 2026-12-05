@@ -61,6 +61,8 @@
 <link href="../../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Trabajo y educación anteriores | Fillvisa</title><meta content="Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial." name="description"/><link href="https://fillvisa.com/es/form/usa-ds160/previous-work.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/previous-work.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/previous-work.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Herramientas en el navegador para preparar formularios de inmigración.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Trabajo y educación anteriores | Fillvisa","description":"Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial.","@id":"https://fillvisa.com/es/form/usa-ds160/previous-work.html#webpage","url":"https://fillvisa.com/es/form/usa-ds160/previous-work.html","inLanguage":"es","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../../form/usa-ds160/maps/previous-work-field-map.js"></script>
 </head>
 <body>
 
@@ -1740,134 +1742,7 @@
         window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
     </script>
 <script>
-        function submitForm() {
-            const errors = [];
-
-            // === EMPLOYMENT ===
-            const prevYes = document.getElementById("prevEmployedYes").checked;
-            const prevNo = document.getElementById("prevEmployedNo").checked;
-
-            if (!prevYes && !prevNo) {
-                errors.push("Please indicate whether you were previously employed.");
-            }
-
-            if (prevYes) {
-                const valOrNA = (val, na) => val.trim() || document.getElementById(na).checked;
-
-                if (!document.getElementById("employerName").value.trim())
-                    errors.push("Employer name is required.");
-
-                if (!document.getElementById("employerAddress1").value.trim())
-                    errors.push("Employer address line 1 is required.");
-
-                if (!document.getElementById("employercity").value.trim())
-                    errors.push("Employer city is required.");
-
-                if (!valOrNA("employerState", "employerStateNA"))
-                    errors.push("Either employer state or 'Does not apply' must be selected.");
-
-                if (!valOrNA("employerZip", "employerZipNA"))
-                    errors.push("Either employer ZIP or 'Does not apply' must be selected.");
-
-                if (!document.getElementById("employerCountry").value.trim())
-                    errors.push("Employer country is required.");
-
-                if (!document.getElementById("employerTelephone").value.trim())
-                    errors.push("Employer telephone number is required.");
-
-                if (!document.getElementById("employerJob").value.trim())
-                    errors.push("Job title is required.");
-
-                if (
-                    !document.getElementById("superSurname").value.trim() &&
-                    !document.getElementById("superSurnameUnknown").checked
-                ) {
-                    errors.push("Supervisor surname or 'Do not know' must be provided.");
-                }
-
-                if (
-                    !document.getElementById("superGivenname").value.trim() &&
-                    !document.getElementById("superGivennameUnknown").checked
-                ) {
-                    errors.push("Supervisor given name or 'Do not know' must be provided.");
-                }
-
-                if (!document.getElementById("employerStartDay").value)
-                    errors.push("Employment start day is required.");
-                if (!document.getElementById("employerStartMonth").value)
-                    errors.push("Employment start month is required.");
-                if (!document.getElementById("employerStartYear").value.trim())
-                    errors.push("Employment start year is required.");
-
-                if (!document.getElementById("employerEndDay").value)
-                    errors.push("Employment end day is required.");
-                if (!document.getElementById("employerEndMonth").value)
-                    errors.push("Employment end month is required.");
-                if (!document.getElementById("employerEndYear").value.trim())
-                    errors.push("Employment end year is required.");
-
-                if (!document.getElementById("employerDuty").value.trim())
-                    errors.push("Job duty description is required.");
-            }
-
-            // === EDUCATION ===
-            const schoolYes = document.getElementById("schoolYes").checked;
-            const schoolNo = document.getElementById("schoolNo").checked;
-
-            if (!schoolYes && !schoolNo) {
-                errors.push("Please indicate whether you attended school.");
-            }
-
-            if (schoolYes) {
-                const valOrNA = (val, na) => val.trim() || document.getElementById(na).checked;
-
-                if (!document.getElementById("schoolName").value.trim())
-                    errors.push("School name is required.");
-
-                if (!document.getElementById("schoolAddress1").value.trim())
-                    errors.push("School address line 1 is required.");
-
-                if (!document.getElementById("schoolCity").value.trim())
-                    errors.push("School city is required.");
-
-                if (!valOrNA("schoolState", "schoolStateNA"))
-                    errors.push("Either school state or 'Does not apply' must be selected.");
-
-                if (!valOrNA("schoolZip", "schoolZipNA"))
-                    errors.push("Either school ZIP or 'Does not apply' must be selected.");
-
-                if (!document.getElementById("schoolCountry").value.trim())
-                    errors.push("School country is required.");
-
-                if (!document.getElementById("schoolCourse").value.trim())
-                    errors.push("Course of study is required.");
-
-                if (!document.getElementById("schoolStartDay").value)
-                    errors.push("School start day is required.");
-                if (!document.getElementById("startschoolStartMonth").value)
-                    errors.push("School start month is required.");
-                if (!document.getElementById("schoolStartYear").value.trim())
-                    errors.push("School start year is required.");
-
-                if (!document.getElementById("schoolEndDay").value)
-                    errors.push("School end day is required.");
-                if (!document.getElementById("schoolEndMonth").value)
-                    errors.push("School end month is required.");
-                if (!document.getElementById("schoolEndYear").value.trim())
-                    errors.push("School end year is required.");
-            }
-
-            // === Final Result ===
-            if (errors.length > 0) {
-                ds160Alert("Please fix the following issues:\n\n" + errors.join("\n"));
-                return;
-            }
-
-            localStorage.setItem("formValid-11", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-        }
+        function submitForm() { DS160Map.submit(fields, "formValid-11"); }
     </script>
 
 <script>

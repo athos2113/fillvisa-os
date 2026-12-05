@@ -61,6 +61,8 @@
 <link href="../../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Pasaporte | Fillvisa</title><meta content="Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial." name="description"/><link href="https://fillvisa.com/es/form/usa-ds160/passport.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/passport.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/passport.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Herramientas en el navegador para preparar formularios de inmigración.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Pasaporte | Fillvisa","description":"Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial.","@id":"https://fillvisa.com/es/form/usa-ds160/passport.html#webpage","url":"https://fillvisa.com/es/form/usa-ds160/passport.html","inLanguage":"es","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../../form/usa-ds160/maps/passport-field-map.js"></script>
 </head>
 <body>
 
@@ -1823,102 +1825,7 @@
         window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
     </script>
 <script>
-        function submitForm() {
-            const errors = [];
-
-            // === Passport Type ===
-            const passportType = document.getElementById("passportType").value;
-            if (!passportType) {
-                errors.push("Please select Passport Type.");
-            }
-
-            // === Passport Number / Explanation ===
-            if (passportType === "T") {
-                const explain = document.getElementById("passportExplain").value.trim();
-                if (!explain) {
-                    errors.push("Please provide explanation for Temporary Passport.");
-                }
-            } else if (passportType) {
-                const number = document.getElementById("passportNumber").value.trim();
-                if (!number) {
-                    errors.push("Please enter Passport Number.");
-                }
-            }
-
-            // === Book Number or Toggle ===
-            const bookNumber = document.getElementById("passportBookNumber").value.trim();
-            const bookNA = document.getElementById("bookNumberDoesNotApply").checked;
-            if (!bookNumber && !bookNA) {
-                errors.push("Please enter Passport Book Number or select 'Does not apply'.");
-            }
-
-            // === Passport Country ===
-            const passportCountry = document.getElementById("passportCountry").value;
-            if (!passportCountry) {
-                errors.push("Please select Passport Country.");
-            }
-
-            // === Issued At ===
-            if (!document.getElementById("passportIssuedCity").value.trim()) {
-                errors.push("Please enter Passport Issued City.");
-            }
-            // State is optional
-            if (!document.getElementById("passportIssuedCountry").value) {
-                errors.push("Please select Passport Issued Country.");
-            }
-
-            // === Issuance Date ===
-            if (!document.getElementById("issueDay").value ||
-                !document.getElementById("issueMonth").value ||
-                !document.getElementById("issueYear").value) {
-                errors.push("Please enter full Issuance Date.");
-            }
-
-            // === Expiration Date or No Expiry ===
-            const noExpiry = document.getElementById("noExpiry").checked;
-            const expDay = document.getElementById("expDay").value;
-            const expMonth = document.getElementById("expMonth").value;
-            const expYear = document.getElementById("expYear").value;
-
-            if (!noExpiry && (!expDay || !expMonth || !expYear)) {
-                errors.push("Please enter full Expiration Date or select 'No Expiry'.");
-            }
-
-            // === Lost Passport Radio ===
-            const lost = document.querySelector("input[name='lostPassport']:checked") ?.value || "";
-            if (!lost) {
-                errors.push("Please answer whether you lost a passport.");
-            }
-
-            if (lost === "yes") {
-                const lostNumber = document.getElementById("lostPassportNumber").value.trim();
-                const lostDoNotKnow = document.getElementById("lostDoNotKnow").checked;
-
-                if (!lostNumber && !lostDoNotKnow) {
-                    errors.push("Please enter Lost Passport Number or select 'Do not know'.");
-                }
-
-                if (!document.getElementById("lostPassportCountry").value) {
-                    errors.push("Please select Lost Passport Country.");
-                }
-
-                if (!document.getElementById("lostPassportExplanation").value.trim()) {
-                    errors.push("Please provide explanation for Lost Passport.");
-                }
-            }
-
-            // === Final Result ===
-            if (errors.length > 0) {
-                ds160Alert("Please fix the following issues:\n\n" + errors.join("\n"));
-                return;
-            }
-
-            // === Form is correct ===
-            localStorage.setItem("formValid-7", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-        }
+        function submitForm() { DS160Map.submit(fields, "formValid-7"); }
     </script>
 
 <script>

@@ -61,6 +61,8 @@
 <link href="../../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Información personal 2 | Fillvisa</title><meta content="Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial." name="description"/><link href="https://fillvisa.com/es/form/usa-ds160/personal-2.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/personal-2.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/personal-2.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Herramientas en el navegador para preparar formularios de inmigración.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Información personal 2 | Fillvisa","description":"Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial.","@id":"https://fillvisa.com/es/form/usa-ds160/personal-2.html#webpage","url":"https://fillvisa.com/es/form/usa-ds160/personal-2.html","inLanguage":"es","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../../form/usa-ds160/maps/personal-2-field-map.js"></script>
 </head>
 <body>
 
@@ -1642,27 +1644,7 @@
       window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
    </script>
 <script>
-      function submitForm() {
-         const data = getFormData();
-
-         const isValid =
-            data.nationality &&
-            (data.otherNationality === "no" || (data.otherNationalityCountry && (data.otherPassport === "no" || data
-               .otherPassportNumber))) &&
-            (data.permResident === "no" || data.permResidentCountry) &&
-            (data.nationalIdNA || data.nationalId) &&
-            (data.ssnNA || (data.ssn1 && data.ssn2 && data.ssn3)) &&
-            (data.taxIdNA || data.taxId);
-
-         if (isValid) {
-            localStorage.setItem("formValid-2", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-         } else {
-            ds160Alert("❌ Please fill all required fields before proceeding.");
-         }
-      }
+      function submitForm() { DS160Map.submit(fields, "formValid-2"); }
    </script>
 <script>
       function updateSidebarStatus() {

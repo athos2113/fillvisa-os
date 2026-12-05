@@ -61,6 +61,8 @@
 <link href="../../../assets/css/site-navbar.css?v=1" rel="stylesheet"/>
 <title>DS-160: Trabajo y educación adicionales | Fillvisa</title><meta content="Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial." name="description"/><link href="https://fillvisa.com/es/form/usa-ds160/additional-work.html" rel="canonical"/><link href="https://fillvisa.com/form/usa-ds160/additional-work.html" hreflang="en" rel="alternate"/><link href="https://fillvisa.com/es/form/usa-ds160/additional-work.html" hreflang="es" rel="alternate"/><style>.navbar .language-switcher > .dropdown-menu.show {display:block;}</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fillvisa.com/#organization","name":"Fillvisa","url":"https://fillvisa.com/","logo":"https://fillvisa.com/assets/images/logo/logo.svg","email":"junaid@fillvisa.com","sameAs":["https://github.com/athos2113/fillvisa-os"]},{"@type":"WebSite","@id":"https://fillvisa.com/#website","name":"Fillvisa","url":"https://fillvisa.com/","description":"Herramientas en el navegador para preparar formularios de inmigración.","inLanguage":["en","es"],"publisher":{"@id":"https://fillvisa.com/#organization"}},{"@type":"WebPage","name":"DS-160: Trabajo y educación adicionales | Fillvisa","description":"Prepare sus respuestas del DS-160 en su navegador y use el marcador para transferirlas a la solicitud oficial.","@id":"https://fillvisa.com/es/form/usa-ds160/additional-work.html#webpage","url":"https://fillvisa.com/es/form/usa-ds160/additional-work.html","inLanguage":"es","isPartOf":{"@id":"https://fillvisa.com/#website"}}]}</script>
 
+<script src="../../../form/usa-ds160/maps/field-map-utils.js"></script>
+<script src="../../../form/usa-ds160/maps/additional-work-field-map.js"></script>
 </head>
 <body>
 
@@ -1816,104 +1818,7 @@
         window.addEventListener("DOMContentLoaded", loadFormFromLocalStorage);
     </script>
 <script>
-        function submitForm() {
-            const errors = [];
-
-            // === Clan/Tribe
-            const clanTribeYes = document.getElementById("clanYes").checked;
-            const clanTribeNo = document.getElementById("clanNo").checked;
-            if (!clanTribeYes && !clanTribeNo) {
-                errors.push("Select whether you belong to a clan/tribe.");
-            } else if (clanTribeYes && document.getElementById("clanName").value.trim() === "") {
-                errors.push("Enter the name of your clan/tribe.");
-            }
-
-            // === Language
-            const languageValues = getLanguageValues();
-            if (languageValues.length === 0) {
-                errors.push("Enter at least one language you speak.");
-            }
-
-            // === Travel
-            const travelYes = document.getElementById("travelYes").checked;
-            const travelNo = document.getElementById("travelNo").checked;
-            const countriesVisited = getCountryVisitedValues();
-            if (!travelYes && !travelNo) {
-                errors.push("Select whether you have recently traveled.");
-            } else if (travelYes && countriesVisited.length === 0) {
-                errors.push("Enter at least one country/region you have recently visited.");
-            } else if (travelYes && hasDuplicates(countriesVisited)) {
-                errors.push("Remove duplicate countries/regions from recent travel.");
-            }
-
-            // === Organizations
-            const orgYes = document.getElementById("orgYes").checked;
-            const orgNo = document.getElementById("orgNo").checked;
-            if (!orgYes && !orgNo) {
-                errors.push("Select whether you have belonged to any organizations.");
-            } else if (orgYes && document.getElementById("organizationName").value.trim() === "") {
-                errors.push("Enter the name of the organization.");
-            }
-
-            // === Skills
-            const skillsYes = document.getElementById("skillsYes").checked;
-            const skillsNo = document.getElementById("skillsNo").checked;
-            if (!skillsYes && !skillsNo) {
-                errors.push("Select whether you have special skills.");
-            } else if (skillsYes && document.getElementById("skillsExplain").value.trim() === "") {
-                errors.push("Explain your special skills.");
-            }
-
-            // === Military Service
-            const militaryYes = document.getElementById("militaryYes").checked;
-            const militaryNo = document.getElementById("militaryNo").checked;
-            if (!militaryYes && !militaryNo) {
-                errors.push("Select whether you served in the military.");
-            } else if (militaryYes) {
-                if (document.getElementById("militaryCountry").value.trim() === "") {
-                    errors.push("Enter country of military service.");
-                }
-                if (document.getElementById("militaryBranch").value.trim() === "") {
-                    errors.push("Enter branch of service.");
-                }
-                if (document.getElementById("militaryRank").value.trim() === "") {
-                    errors.push("Enter your military rank.");
-                }
-                if (document.getElementById("militarySpecialty").value.trim() === "") {
-                    errors.push("Enter your military specialty.");
-                }
-                if (document.getElementById("serviceStartDay").value === "" || document.getElementById(
-                        "serviceStartMonth").value === "" || document.getElementById("serviceStartYear").value
-                .trim() === "") {
-                    errors.push("Enter complete service start date.");
-                }
-                if (document.getElementById("serviceEndDay").value === "" || document.getElementById("serviceEndMonth")
-                    .value === "" || document.getElementById("serviceEndYear").value.trim() === "") {
-                    errors.push("Enter complete service end date.");
-                }
-            }
-
-            // === Paramilitary
-            const paraYes = document.getElementById("paramilitaryYes").checked;
-            const paraNo = document.getElementById("paramilitaryNo").checked;
-            if (!paraYes && !paraNo) {
-                errors.push("Select whether you were part of a paramilitary unit.");
-            } else if (paraYes && document.getElementById("paramilitaryExplain").value.trim() === "") {
-                errors.push("Explain your paramilitary involvement.");
-            }
-
-            // === Final Result ===
-            if (errors.length > 0) {
-                ds160Alert("Please fix the following issues:\n\n" + errors.join("\n"));
-                return;
-            }
-
-            // === Form is correct ===
-            localStorage.setItem("formValid-12", "true");
-            ds160Alert("✅ Form validated successfully.");
-            updateSidebarStatus();
-            updateMobileNavStatus();
-        }
+        function submitForm() { DS160Map.submit(fields, "formValid-12"); }
     </script>
 
 <script>
