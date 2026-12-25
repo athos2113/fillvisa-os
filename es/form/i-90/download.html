@@ -865,6 +865,7 @@
    </script>
 
 <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="../../../assets/js/pdf-unicode.js"></script>
 <script src="https://unpkg.com/downloadjs@1.4.7"></script>
 <script src="../../../assets/js/catchError.js?v=20261127-i18n-1"></script>
 <script src="../../../assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="../../../es/privacy.html"></script>
@@ -1152,7 +1153,7 @@
                   .physical_province);
                if (i90Data_1.physical_postal_code) form.getTextField("physical_postal_code").setText(i90Data_1
                   .physical_postal_code);
-               if (i90Data_1.physical_country) form.getTextField("physical_country").setText(i90Data_1.mailing_country);
+               if (i90Data_1.physical_country) form.getTextField("physical_country").setText(i90Data_1.physical_country);
 
 
             }
@@ -1221,7 +1222,8 @@
                } else if (i90Data_2.reason_2h1) {
                   form.getCheckBox("reason_2h1").check();
                } else if (i90Data_2.reason_2h1_a) {
-                  //form.getCheckBox("reason_2h1").check();
+                  // The port of entry belongs to reason 2.h.1, so that box must be ticked too.
+                  form.getCheckBox("reason_2h1").check();
                   form.getTextField("reason_2h1_a_city").setText(i90Data_2.reason_2h1_a_city);
                } else if (i90Data_2.reason_2h2) {
                   form.getCheckBox("reason_2h2").check();
@@ -1245,6 +1247,8 @@
                   form.getCheckBox("reason_3c").check();
                } else if (i90Data_2.reason_3d) {
                   form.getCheckBox("reason_3d").check();
+               } else if (i90Data_2.reason_3e) {
+                  form.getCheckBox("reason_3e").check();
                }
 
             }
