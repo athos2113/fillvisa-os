@@ -957,6 +957,7 @@
    </script>
 
 <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="../../assets/js/pdf-unicode.js"></script>
 <script src="https://unpkg.com/downloadjs@1.4.7"></script>
 <script src="../../assets/js/catchError.js?v=20261127-i18n-1"></script>
 <script src="../../assets/js/review-invite.js?v=20261127-language-2" data-privacy-url="../../privacy.html"></script>
@@ -2159,6 +2160,7 @@
                      const formatted = `${mm}/${dd}/${yyyy}`;
                      form.getTextField("priorspouse_dob").setText(formatted);
                   }
+                  form.getTextField("priorspouse_country_birth").setMaxLength(undefined); // the PDF cuts country names at 9 letters
                   if (i485Data_6.priorspouse_country_birth) form.getTextField("priorspouse_country_birth").setText(i485Data_6.priorspouse_country_birth);
                   if (i485Data_6.priorspouse_nationality) form.getTextField("priorspouse_nationality").setText(i485Data_6.priorspouse_nationality);
                   if (i485Data_6.priorspouse_marriage_date) {
@@ -2339,7 +2341,7 @@
                      form.getCheckBox("hair_color_Red").check();
                   }
                   if (i485Data_8.hair_color == "Sandy"){
-                     form.getCheckBox("hair_color_Sandy").check();
+                     form.getCheckBox("hair_color_Sand").check();
                   }
                   if (i485Data_8.hair_color == "White"){
                      form.getCheckBox("hair_color_White").check();

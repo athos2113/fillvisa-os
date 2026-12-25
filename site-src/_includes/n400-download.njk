@@ -491,6 +491,7 @@
    </script>
 
 <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="{{ rootPath }}assets/js/pdf-unicode.js"></script>
 <script src="https://unpkg.com/downloadjs@1.4.7"></script>
 <script src="{{ rootPath }}assets/js/donate-flow.js"></script>
 <script>
@@ -708,6 +709,17 @@
 
                // 4️⃣ Access the AcroForm
                const form = pdfDoc.getForm();
+               const extraExplanations = [];
+
+               // The PDF's own limits do not match the number of printed boxes. An
+               // overlong entry still prints rather than stopping the whole PDF.
+               const setDigits = (name, boxes, value) => {
+                  const digits = String(value).replace(/\D/g, "");
+                  const field = form.getTextField(name);
+                  field.setMaxLength(Math.max(boxes, digits.length));
+                  field.setText(digits);
+               };
+               for (let i = 1; i <= 16; i++) form.getTextField(`a-number-${i}`).setMaxLength(9);
 
                // Access each saved part separately
                const n400Data_1 = JSON.parse(localStorage.getItem("n400-1") || "{}");
@@ -806,7 +818,7 @@
                      form.getCheckBox("changename_no").check();
                   }
 
-                  if (n400Data_2.uscis_number) form.getTextField("uscis_number").setText(n400Data_2.uscis_number);
+                  if (n400Data_2.uscis_number) setDigits("uscis_number", 12, n400Data_2.uscis_number);
                   
                   if (n400Data_2.sex_male){
                      form.getRadioGroup("sex_male").select("sex_male");
@@ -965,7 +977,7 @@
                         "Brown": "Brown",
                         "Gray": "Gray",
                         "Red": "Red",
-                        "Sandy": "Sandy",
+                        "Sandy": "Sand",
                         "White": "White",
                         "Unknown/Other": "Unknown/Other"
                      };
@@ -1188,7 +1200,7 @@
 
                         }
 
-                        if (n400Data_5.current_spouse_a_number) form.getTextField("current_spouse_a_number").setText(n400Data_5.current_spouse_a_number);
+                        if (n400Data_5.current_spouse_a_number) setDigits("current_spouse_a_number", 9, n400Data_5.current_spouse_a_number);
                         if (n400Data_5.current_spouse_marriages) form.getTextField("current_spouse_number_marriages").setText(n400Data_5.current_spouse_marriages);
 
                         if(n400Data_1.eligibility_spouse_outside){
@@ -2848,38 +2860,61 @@
 
 
                // Helper Function
+               // Part 14 has room for 12 explanations. The rest go on extra sheets.
                function fillAdditionalInfo(form, pageNo, partNo, itemNo, description) {
-                  let filled = false;
-
                   for (let i = 1; i <= 12; i++) {
-                     const pgField = form.getTextField(`additional_info_pgno_${i}`);
-                     const ptField = form.getTextField(`additional_info_ptno_${i}`);
-                     const itField = form.getTextField(`additional_info_itno_${i}`);
                      const descField = form.getTextField(`additional_info_description_${i}`);
+                     if (descField.getText()?.trim()) continue;
 
-                     const existingDesc = descField.getText() ?.trim();
-                     if (!existingDesc) {
-                        pgField.setText(String(pageNo));
-                        ptField.setText(String(partNo));
-                        itField.setText(String(itemNo));
-                        descField.setText(description);
-                        filled = true;
-                        break;
-                     }
+                     form.getTextField(`additional_info_pgno_${i}`).setText(String(pageNo));
+                     form.getTextField(`additional_info_ptno_${i}`).setText(String(partNo));
+                     form.getTextField(`additional_info_itno_${i}`).setText(String(itemNo));
+                     descField.setText(description);
+                     return;
                   }
-
-                  if (filled) {
-                     // form.getTextField("additional_info_lastname").setText(n400Data_1.family_name);
-                     // form.getTextField("additional_info_givenname").setText(n400Data_1.given_name);
-
-                     console.log("✅ Preparer contact details filled.");
-                  } else {
-                     console.warn("⚠️ No empty sections left in Part 8!");
-                  }
+                  extraExplanations.push({ pageNo, partNo, itemNo, description });
                }
 
+               // The N-400 allows separate sheets that carry the name, A-Number, page,
+               // part and item numbers, and that are signed and dated.
+               function addExtraSheets() {
+                  const left = 54, width = 504, bottom = 120;
+                  const fullName = [n400Data_2.last_name, [n400Data_2.first_name, n400Data_2.middle_name].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+                  const sheets = [];
+                  let page, y;
+                  const line = (text, x, at, size = 10.5, room = width) => FillvisaPdfText.drawLine(pdfDoc, page, text, { x, y: at, size, font: helvetica, width: room });
 
+                  const newSheet = () => {
+                     page = pdfDoc.addPage([612, 792]);
+                     sheets.push(page);
+                     line("Form N-400 - Part 14. Additional Information (continued)", left, 732, 13);
+                     line(`Name: ${fullName}`, left, 706, 10.5, 300);
+                     line(`A-Number: ${n400Data_2.a_number ? `A-${n400Data_2.a_number}` : "____________________"}`, 370, 706, 10.5, 188);
+                     y = 676;
+                  };
 
+                  newSheet();
+                  extraExplanations.forEach(({ pageNo, partNo, itemNo, description }) => {
+                     if (y - 34 < bottom) newSheet();
+                     line(`Page Number: ${pageNo}     Part Number: ${partNo}     Item Number: ${itemNo}`, left, y);
+                     y -= 16;
+                     FillvisaPdfText.wrapText(description, 10.5, width).forEach(text => {
+                        if (y < bottom) newSheet();
+                        if (text) line(text, left, y);
+                        y -= 14;
+                     });
+                     y -= 12;
+                  });
+
+                  sheets.forEach((sheet, index) => {
+                     page = sheet;
+                     line("Signature: ________________________________________", left, 84, 10.5, 300);
+                     line("Date (mm/dd/yyyy): ________________", 370, 84, 10.5, 188);
+                     line(`Attached sheet ${index + 1} of ${sheets.length}`, left, 52, 9);
+                  });
+               }
+
+               if (extraExplanations.length) addExtraSheets();
 
                // 8️⃣ Ensure all text appears visibly
                form.updateFieldAppearances(helvetica);

@@ -1137,6 +1137,16 @@
             });
         }
 
+        function resetCrimeRows() {
+            for (let row = 1; row <= 5; row++) {
+                clearCrimeRow(row);
+                if (row > 1) document.getElementById(`crime_row_${row}`)?.classList.add("d-none");
+            }
+            currentCrimeRow = 1;
+            removeCrimeBtn.classList.add("d-none");
+            addCrimeBtn.classList.remove("d-none");
+        }
+
         addCrimeBtn.addEventListener("click", () => {
             if (currentCrimeRow < 5) {
             currentCrimeRow++;
